@@ -1,9 +1,20 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GitHub Trending · 2026-12-15</title>
-<meta name="description" content="每日 GitHub Trending 排行：今日新增星數、新上榜與連續上榜天數。">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap">
+<title>GitHub Trending 每日排行 2026-12-15｜今日熱門開源專案</title>
+<meta name="description" content="2026-12-15 GitHub Trending 熱門開源專案 30 個：hyperframes、context-mode、libredesk 等，附中文摘要、今日新增星數與使用語言比例。">
+<meta name="theme-color" content="#0b1433">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1433'/%3E%3Crect x='6' y='18' width='5' height='8' rx='1' fill='%234fc1c6'/%3E%3Crect x='13.5' y='12' width='5' height='14' rx='1' fill='%23f7e463'/%3E%3Crect x='21' y='6' width='5' height='20' rx='1' fill='%23e8452c'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GitHub Trending 每日排行">
+<meta property="og:title" content="GitHub Trending 每日排行 2026-12-15｜今日熱門開源專案">
+<meta property="og:description" content="2026-12-15 GitHub Trending 熱門開源專案 30 個：hyperframes、context-mode、libredesk 等，附中文摘要、今日新增星數與使用語言比例。">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://github-trend.allenmingstudio.com/">
+<meta property="og:url" content="https://github-trend.allenmingstudio.com/">
+<script type="speculationrules">{"prefetch": [{"source": "list", "urls": ["archive.html"], "eagerness": "moderate"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;600&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0b1433;--panel:#121c44;--panel2:#18245a;--ink:#eef1fb;--muted:#9ba5cc;
 --line:#26326a;--c1:#3b4fd8;--c2:#4fc1c6;--c3:#f7e463;--c4:#e8452c}
@@ -44,6 +55,7 @@ padding:4px 0;font-size:14px}
 .legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
 .legend em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
 b.one{font-weight:600}
+a.more{display:inline-block;margin-top:8px;font-size:14px;color:var(--c2)}a.more:hover{color:var(--c3)}
 .tag.sup{background:var(--panel2);color:var(--c2);border:1px solid var(--c2)}
 .stack span{display:block;height:100%}
 h2{font-size:22px;font-weight:700;margin:0 0 14px}
@@ -62,11 +74,11 @@ border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}
 .ch .rk{font-size:30px;font-weight:800;line-height:1;min-width:1.3em}
 .ch .t{flex:1}
 .own{color:var(--muted);font-size:14px;display:block}
-.nm2{font-size:19px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
-.nm2:hover{color:var(--c3)}
+.nm2{font-size:19px;font-weight:600;line-height:1.25;overflow-wrap:anywhere;margin:0}
+.nm2 a:hover{color:var(--c3)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
 .tag{font-size:12px;font-weight:600;border-radius:6px;padding:1px 8px}
-.tag.new{background:var(--c4);color:#fff}
+.tag.new{background:#c93a22;color:#fff}
 .tag.hot{background:var(--c3);color:#231d00}
 .blk{background:var(--panel2);border-radius:10px;padding:10px 14px}
 .lb{display:block;color:var(--muted);font-size:13px;margin-bottom:2px}
@@ -91,7 +103,7 @@ svg.spark line.base{stroke:var(--line);stroke-width:1;stroke-dasharray:2 3}
 .scroll{overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
-th{color:var(--muted);font-weight:500;font-size:13px}
+th{color:var(--muted);font-weight:400;font-size:13px}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
 td a:hover{color:var(--c3)}
 .empty{color:var(--muted);padding:30px 0}
@@ -144,60 +156,33 @@ ul.archive span{color:var(--muted)}
 <a class="bar" href="#r29"><span class="rk">29</span><span class="nm">openai/codex</span><span class="tr"><span class="fl" style="display:block;width:7.5%;background:#4069d4"></span></span><span class="n">+255</span></a>
 <a class="bar" href="#r30"><span class="rk">30</span><span class="nm">addyosmani/agent-skills</span><span class="tr"><span class="fl" style="display:block;width:7.0%;background:#3f67d4"></span></span><span class="n">+237</span></a>
 <p class="note">依 GitHub Trending 排名排列；點一列跳到該專案。</p></section>
-<section><div class="head"><h2>今日排行</h2><div class="chips" role="group" aria-label="語言篩選"><button class="chip on" data-lang="*">全部 30</button>
-<button class="chip" data-lang="TypeScript">TypeScript 8</button>
-<button class="chip" data-lang="Python">Python 7</button>
-<button class="chip" data-lang="JavaScript">JavaScript 5</button>
-<button class="chip" data-lang="Rust">Rust 5</button>
-<button class="chip" data-lang="Go">Go 2</button>
-<button class="chip" data-lang="C">C 1</button>
-<button class="chip" data-lang="C++">C++ 1</button>
-<button class="chip" data-lang="Jupyter Notebook">Jupyter Notebook 1</button>
+<section><div class="head"><h2>今日排行</h2><div class="chips" role="group" aria-label="語言篩選"><button class="chip on" aria-pressed="true" data-lang="*">全部 30</button>
+<button class="chip" aria-pressed="false" data-lang="TypeScript">TypeScript 8</button>
+<button class="chip" aria-pressed="false" data-lang="Python">Python 7</button>
+<button class="chip" aria-pressed="false" data-lang="JavaScript">JavaScript 5</button>
+<button class="chip" aria-pressed="false" data-lang="Rust">Rust 5</button>
+<button class="chip" aria-pressed="false" data-lang="Go">Go 2</button>
+<button class="chip" aria-pressed="false" data-lang="C">C 1</button>
+<button class="chip" aria-pressed="false" data-lang="C++">C++ 1</button>
+<button class="chip" aria-pressed="false" data-lang="Jupyter Notebook">Jupyter Notebook 1</button>
 </div></div><ol class="grid">
 <li class="card" id="r1" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#e8452c">1</span><div class="t"><span class="own">heygen-com /</span><a class="nm2" href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">hyperframes</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#e8452c">1</span><div class="t"><span class="own">heygen-com /</span><h3 class="nm2"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">hyperframes</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">HeyGen 開源的 AI 影片編輯器：用 HTML 寫畫面、直接輸出 MP4，可以剪自己的素材，也能讓 Claude Code、Codex 幫你生成或重做影片。大廠開源加上「用寫網頁的方式做影片」，很受開發者注目。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,923</b></div><div><span class="lb">總星數</span><b>103,954</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:90.79%;background:#3178c6" title="TypeScript 90.8%"></span><span style="width:8.75%;background:#f1e05a" title="JavaScript 8.7%"></span><span style="width:0.47%;background:#5b6694" title="其他 0.5%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>90.8%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>8.7%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.5%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/logo/dark.svg&quot;&gt;
-    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;docs/logo/light.svg&quot;&gt;
-    &lt;img alt=&quot;HyperFrames&quot; src=&quot;docs/logo/light.svg&quot; width=&quot;300&quot;&gt;
-  &lt;/picture&gt;
-&lt;/p&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">The open-source AI video editor: create, edit, remake.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://skills.sh/heygen-com/hyperframes&quot;&gt;&lt;img src=&quot;https://img.shields.io/endpoint?style=flat&amp;url=https%3A%2F%2Fskills.sh%2Fapi%2Fbadge%2Fheygen-com%2Fhyperframes&quot; alt=&quot;Skills downloads&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://www.star-history.com/heygen-com/hyperframes&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/badge?repo=heygen-com/hyperframes&amp;type=rank&amp;theme=dark&quot;&gt;&lt;img alt=&quot;GitHub top repository global rank&quot; src=&quot;https://api.star-history.com/badge?repo=heygen-com/hyperframes&amp;type=rank&quot; height=&quot;36&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://www.npmjs.com/package/hyperframes&quot;&gt;&lt;img src=&quot;https://img.shields.io/npm/v/hyperframes.svg?style=flat&quot; alt=&quot;npm version&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://www.npmjs.com/package/hyperframes&quot;&gt;&lt;img src=&quot;https://img.shields.io/npm/dm/hyperframes.svg?style=flat&quot; alt=&quot;npm downloads&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-Apache%202.0-blue.svg&quot; alt=&quot;License&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://nodejs.org&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/node-%3E%3D22.19-brightgreen&quot; alt=&quot;Node.js&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://discord.gg/fzbdWyjphr&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&amp;logoColor=white&quot; alt=&quot;Discord&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+Write HTML. Render video. Built for agents.
 
-&lt;p align=&quot;center&quot;&gt;&lt;b&gt;The open-source AI video editor: create, edit, remake.&lt;/b&gt;&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;Write HTML. Render video. Built for agents.&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://hyperframes.studio/agent?src=github-readme-top&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=top&quot;&gt;&lt;img src=&quot;docs/readme/try-in-browser.svg&quot; height=&quot;56&quot; alt=&quot;Try it free in your browser&quot;&gt;&lt;/a&gt;&amp;nbsp;&amp;nbsp;
-  &lt;a href=&quot;https://hyperframes.studio/studio/download?src=github-readme-download-top&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=download-top&quot;&gt;&lt;img src=&quot;docs/readme/download-app.svg&quot; height=&quot;56&quot; alt=&quot;Download for Mac, Windows and Linux&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://hyperframes.heygen.com/quickstart?utm_source=github&amp;utm_medium=readme&quot;&gt;Quickstart&lt;/a&gt; ·
-  &lt;a href=&quot;https://hyperframes.heygen.com/examples?utm_source=github&amp;utm_medium=readme&quot;&gt;Showcase&lt;/a&gt; ·
-  &lt;a href=&quot;https://hyperframes.heygen.com/catalog/blocks/data-chart?utm_source=github&amp;utm_medium=readme&quot;&gt;Catalog&lt;/a&gt; ·
-  &lt;a href=&quot;https://hyperframes.heygen.com/introduction?utm_source=github&amp;utm_medium=readme&quot;&gt;Docs&lt;/a&gt; ·
-  &lt;a href=&quot;https://discord.gg/fzbdWyjphr&quot;&gt;Discord&lt;/a&gt; ·
-  &lt;a href=&quot;https://x.com/HyperFrames_&quot;&gt;X&lt;/a&gt; ·
-  &lt;a href=&quot;https://www.youtube.com/@HyperFrames_Official&quot;&gt;YouTube&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;https://static.heygen.ai/hyperframes-oss/site/studio-launch-nib-sf-audio.mp4&quot;&gt;&lt;picture&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-26s-v3.avif&quot;&gt;&lt;img src=&quot;https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp&quot; width=&quot;800&quot; alt=&quot;HyperFrames Studio, the AI video editor: ask for a launch video, get an editable project, then mark one word and the agent changes just that&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/p&gt;
+  Quickstart ·
+  Showcase ·
+  Catalog ·
+  Docs ·
+  Discord ·
+  X ·
+  YouTube
 
 HyperFrames is HeyGen&#x27;s AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that.
 
@@ -205,10 +190,10 @@ Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turnin
 
 ## Four ways to use it
 
-|                                        |</pre></details>
+|                                        |</pre><a class="more" href="https://github.com/heygen-com/hyperframes#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r2" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#ea5532">2</span><div class="t"><span class="own">mksglu /</span><a class="nm2" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#ea5532">2</span><div class="t"><span class="own">mksglu /</span><h3 class="nm2"><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">給 Claude Code、Codex 等 AI 寫程式助手用的免費本機外掛：把工具執行結果先存進本機 SQLite、只把需要的部分放回對話，大幅節省 context。AI agent 很容易被長輸出塞爆，這個痛點正熱門。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,524</b></div><div><span class="lb">總星數</span><b>40,247</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
@@ -217,63 +202,24 @@ Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turnin
 
 **A free, local plugin for 11 coding agents. It keeps tool output out of your agent&#x27;s context window and keeps all usage data on your machine. The plugin is free forever.**
 
-[![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&amp;color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&amp;logo=discord&amp;color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)
-
 **39K GitHub stars · 1.1M npm downloads** (read 2026-12-14, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)
 
 &gt; The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&amp;utm_medium=readme&amp;utm_content=quote)
-
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/hero-dark.png&quot;&gt;
-  &lt;img src=&quot;docs/assets/readme/hero-light.png&quot; alt=&quot;Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of output bytes saved (median of 36 rows with 10 KB or more of raw output). A full debugging session (row g-session-total): 281,261 B raw to 3,266 B in context, about 70K to 817 tokens (an estimate at 4 B per token). Resume after compaction (row e-long-session): a 442,893 B transcript to a 2,019 B block, about 111K to 505 tokens (an estimate). Runs in 10 coding agents with 9 MCP tools.&quot;&gt;
-&lt;/picture&gt;
 
 **Contents:** [Why](#why) · [Adoption](#adoption-stars-and-npm-downloads) · [Install](#install) · [Try it](#try-it) · [Use cases](#use-cases) · [Benchmarks](#benchmarks) · [How it works](#how-it-works) · [Tools](#tools) · [Security and privacy](#security-and-privacy) · [Context Mode Gateway](#context-mode-gateway) · [License](#license) · [Community](#community)
 
 ## Why
 
 A coding agent reads files, runs commands and fetches pages, and every result goes into its context window.
-The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.
-
-- **The plugin is free forever.** Use it at home and at work, free of charge, under a source-available license.
-- **Runs on your machine.** The hooks, the sandbox and search run as local processes next to your agent.
-- **The plugin keeps your data on your machine.** Every index lives in `~/.context-mode`: one `context.db` per project.
-- **Zero telemetry.** The plugin keeps all usage data on your machine. [Security and privacy](#security-and-privacy) lists each network call it makes.
-- **Works offline after install.** Sandbox runs, file indexing and search use local SQLite and your own runtimes.
-- **Code Mode.** The agent writes a short script instead of reading the data, and only what the script prints reaches the context: see [How it works, step 5](#code-mode).
-- **Small replies.** On the 36 bench rows with 10 KB or more of raw output, the plugin&#x27;s median reply is 99.4% smaller than the raw output.
-
-## Adoption: stars and npm downloads
-
-&lt;table&gt;&lt;tr&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;https://contextmode.ai/open-source/stats?utm_source=github&amp;utm_medium=readme&amp;utm_content=adoption#stars&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/star-history-dark.png&quot;&gt;&lt;img src=&quot;docs/assets/readme/star-history-light.png&quot; alt=&quot;Line chart of cumulative GitHub stars for mksglu/context-mode sin</pre></details>
+The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part …</pre><a class="more" href="https://github.com/mksglu/context-mode#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r3" data-lang="Go">
-<div class="ch"><span class="rk" style="color:#eb6637">3</span><div class="t"><span class="own">abhinavxd /</span><a class="nm2" href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">libredesk</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#eb6637">3</span><div class="t"><span class="own">abhinavxd /</span><h3 class="nm2"><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">libredesk</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">可以自己架設的開源客服系統，單一執行檔就能跑，整合 Email、網站即時聊天和 WhatsApp 到同一個收件匣。定位是 Intercom、Zendesk 的免費替代品。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+773</b></div><div><span class="lb">總星數</span><b>4,903</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:45.60%;background:#00ADD8" title="Go 45.6%"></span><span style="width:26.37%;background:#41b883" title="Vue 26.4%"></span><span style="width:24.17%;background:#f1e05a" title="JavaScript 24.2%"></span><span style="width:1.45%;background:#e34c26" title="HTML 1.4%"></span><span style="width:1.13%;background:#663399" title="CSS 1.1%"></span><span style="width:1.29%;background:#5b6694" title="其他 1.3%"></span></div><div class="legend"><span><i class="dot" style="background:#00ADD8"></i>Go <em>45.6%</em></span><span><i class="dot" style="background:#41b883"></i>Vue <em>26.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>24.2%</em></span><span><i class="dot" style="background:#e34c26"></i>HTML <em>1.4%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>1.1%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;a href=&quot;https://zerodha.tech&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/github-badge.svg&quot; align=&quot;right&quot; alt=&quot;Zerodha Tech Badge&quot; /&gt;&lt;/a&gt;
-
-&lt;br&gt;
-&lt;picture&gt;
-  &lt;source
-    media=&quot;(prefers-color-scheme: dark)&quot;
-    srcset=&quot;https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_white.png?v=2&quot;&gt;
-  &lt;source
-    media=&quot;(prefers-color-scheme: light)&quot;
-    srcset=&quot;https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_black.png?v=3&quot;&gt;
-  &lt;img
-    alt=&quot;LibreDesk&quot;
-    src=&quot;https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_white.png?v=4&quot;
-    width=&quot;250&quot;&gt;
-&lt;/picture&gt;
-
-&lt;br&gt; Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.
-
-![image](https://libredesk.io/hero-dark.png?v=1)
-
+<details class="blk"><summary>README 節錄</summary><pre class="readme">Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.
 
 Visit [libredesk.io](https://libredesk.io) for more info. Check out the [**live demo**](https://demo.libredesk.io/).
 
@@ -302,97 +248,27 @@ Visit [libredesk.io](https://libredesk.io) for more info. Check out the [**live 
 
 ### Administration and integrations
 
-- **Permissions and SSO:** Create roles with per-action permissions and sign in through Google, Microsoft, or another OIDC provider.
-- **Activity logs:** Review actions performed by agents and admins.
-- **API and webhooks:** Connect LibreDesk to other systems and workflows.
-
-See [libredesk.io](https://libredesk.io) for the full feature set, or try the [live demo](https://demo.libredesk.io/).
-
-
-## Installation
-
-### Railway (1-click deploy)
-
-The fastest way to get a libredesk instance running. Railway provisions the app, Postgres, and Redis for you.
-
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/libredesk?referralCode=4gdm5b&amp;utm_medium=integration&amp;utm_source=template&amp;utm_campaign=generic)
-
-__________________
-
-### Docker
-
-The latest image is available on DockerHub at [`libredesk/libredesk:latest`](https://hub.docker.com/r/libredesk/libredesk/tags?page=1&amp;ordering=last_updated&amp;name=latest)
-
-```shell
-# Download the compose file and sample config file in the current directory.
-curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml
-curl -LO https://github.com/abhinavxd/libredesk/raw/main/config.sample.toml
-
-# Copy the config.sample.toml to config.toml and edit it as needed.
-cp config.sample.toml config.toml
-
-# Run the services in the background.
-docker compose up -d
-
-# Setting System user password.
-docker exec -it libredesk_app ./libredesk --set-system-user-password
-```
-
-Go to `http://localhost:9000` and login with username `System` and the password you set using the `--set-system-user-password` command.
-
-See [installation docs](https://docs.libredesk.io/getting-started/installation)
-
-__________________
-
-### Binary
-- Download the [latest release](https://github.com/abhinavxd/libredesk/releases) and extract the libredesk binary.
-- Edit config.toml as needed.
-- `./libredesk --install` to setup the Postgres DB.
-- Run `./libredesk --set-system-us</pre></details>
+- **Permissions and SSO:** Create roles with per-ac …</pre><a class="more" href="https://github.com/abhinavxd/libredesk#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r4" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#ed763d">4</span><div class="t"><span class="own">horizon-rust /</span><a class="nm2" href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#ed763d">4</span><div class="t"><span class="own">horizon-rust /</span><h3 class="nm2"><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">用 Rust 從頭重寫的 Minecraft Java 版用戶端，可以直接玩既有的世界和伺服器（需要自己有正版）。重寫經典遊戲、追求效能，一直很吸引人。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Minecraft 26.3 rewritten in Rust.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+131</b></div><div><span class="lb">總星數</span><b>12,793</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:86.27%;background:#dea584" title="Rust 86.3%"></span><span style="width:10.43%;background:#3572A5" title="Python 10.4%"></span><span style="width:2.77%;background:#b07219" title="Java 2.8%"></span><span style="width:0.53%;background:#5b6694" title="其他 0.5%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>86.3%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>10.4%</em></span><span><i class="dot" style="background:#b07219"></i>Java <em>2.8%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.5%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/media/readme/title-dark.png&quot;&gt;
-    &lt;img src=&quot;docs/media/readme/title-light.png&quot; alt=&quot;Horizon&quot; width=&quot;320&quot;&gt;
-  &lt;/picture&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;b&gt;Minecraft 26.3, rewritten from scratch in Rust.&lt;/b&gt;&lt;br&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">Minecraft 26.3, rewritten from scratch in Rust.
   Play on existing worlds and servers.
-&lt;/p&gt;
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://playhorizon.dev/download&quot;&gt;&lt;img src=&quot;docs/media/readme/download-button.png&quot; alt=&quot;Download the Horizon launcher for Windows, macOS and Linux&quot; width=&quot;400&quot;&gt;&lt;/a&gt;&lt;br&gt;
-  &lt;sub&gt;You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository&#x27;s &lt;a href=&quot;https://github.com/horizon-rust/horizon/releases&quot;&gt;Releases&lt;/a&gt;. Other sources are not Horizon. See &lt;a href=&quot;docs/security.md#official-download-sources&quot;&gt;official download sources&lt;/a&gt;.&lt;/sub&gt;
-&lt;/p&gt;
+  You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository&#x27;s Releases. Other sources are not Horizon. See official download sources.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://playhorizon.dev/docs/install&quot;&gt;&lt;b&gt;Install guide&lt;/b&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;https://playhorizon.dev/docs/&quot;&gt;&lt;b&gt;Docs&lt;/b&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;https://playhorizon.dev/mods&quot;&gt;&lt;b&gt;Mods&lt;/b&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;https://discord.gg/playhorizon&quot;&gt;&lt;b&gt;Discord&lt;/b&gt;&lt;/a&gt;
-&lt;/p&gt;
+  Install guide ·
+  Docs ·
+  Mods ·
+  Discord
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;docs/media/readme/hero-lookout.webp&quot; alt=&quot;A player&#x27;s view from a wooden lookout over a village: a friend in diamond armour sneaks at the edge while a creeper flashes white behind her, another friend rides a horse between the houses below, and forest, snowy peaks and the sea run to the horizon&quot; width=&quot;100%&quot;&gt;
-&lt;/p&gt;
+  *Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;docs/media/readme/signs.webp&quot; alt=&quot;Three wooden signs: 3.5x faster start than modded Java, 38 percent more FPS than Java with Sodium, and a mod API to port your mods to Rust&quot; width=&quot;100%&quot;&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;sub&gt;*Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the &lt;a href=&quot;https://playhorizon.dev/benchmarks&quot;&gt;benchmarks page&lt;/a&gt;.&lt;/sub&gt;
-&lt;/p&gt;
-
-&lt;h2 align=&quot;center&quot;&gt;What you get&lt;/h2&gt;
+What you get
 
 - **Vanilla Minecraft:** survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are.
 - **Multiplayer:** play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can [host a server](https://playhorizon.dev/docs/hosting) too.
@@ -400,23 +276,12 @@ __________________
 - **Beyond vanilla:** terrain up to 1,024 chunks away, HDR, controller support, graphics presets and dynamic lights.
 - **Dedicated server:** Server software for high performance, low memory usage, and near instant startup. See [the server benchmark](docs/performance/server-benchmarks.md).
 
-&lt;h2 align=&quot;center&quot;&gt;What you need&lt;/h2&gt;
+What you need
 
-- **Your own copy of Minecraft: Java Edition.** Horizon ships no Minecraft files. It builds them from the game you bought, so install version 26.3 and start it once.
-- **Windows, macOS or Linux:** Windows on x64 or ARM64, macOS 12 or later, Linux on x86-64.
-
-&lt;h2 align=&quot;center&quot;&gt;Made by the Horizon Team&lt;/h2&gt;
-
-&lt;table align=&quot;center&quot;&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/kacpherek&quot;&gt;&lt;img src=&quot;https://github.com/kacpherek.png?size=160&quot; width=&quot;80&quot; alt=&quot;Kacper&quot;&gt;&lt;br&gt;&lt;b&gt;Kacper&lt;/b&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/Online5277&quot;&gt;&lt;img src=&quot;https://github.com/Online5277.png?size=160&quot; width=&quot;80&quot; alt=&quot;Cosmic&quot;&gt;&lt;br&gt;&lt;b&gt;Cosmic&lt;/b&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/levzzz5154&quot;&gt;&lt;img src=&quot;https://github.com/levzzz5154.png?size=160&quot; width=&quot;80&quot; alt=&quot;levzzz&quot;&gt;&lt;br&gt;&lt;b&gt;levzzz&lt;/b&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/rdbtCVS&quot;&gt;&lt;img src=&quot;https://github.com/rdbtCVS.png?size=160&quot; width=&quot;80&quot; alt=&quot;rdbt&quot;&gt;&lt;br&gt;&lt;b&gt;rdbt&lt;/b&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/dezer-x&quot;&gt;&lt;img </pre></details>
+- **Your own copy of Minecraft: Java Edition.** Horizon ships no Minecraft files. It builds them from the game you bought, so install version 26.3 and st …</pre><a class="more" href="https://github.com/horizon-rust/horizon#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r5" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#ee8743">5</span><div class="t"><span class="own">openai /</span><a class="nm2" href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">skills</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#ee8743">5</span><div class="t"><span class="own">openai /</span><h3 class="nm2"><a href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">skills</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">OpenAI 為 Codex 整理的「技能」目錄：把指令、腳本和資源打包成資料夾，讓 AI agent 需要時自己取用。README 已標示停止維護，新內容移到 openai/plugins。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Skills Catalog for Codex</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+185</b></div><div><span class="lb">總星數</span><b>29,824</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
@@ -453,49 +318,17 @@ For experimental skills, specify the skill folder. For example:
 $skill-installer install the create-plan skill from the .experimental folder
 ```
 
-Or provide the GitHub directory URL:
-
-```
-$skill-installer install https://github.com/openai/skills/tree/main/skills/.experimental/create-plan
-```
-
-After installing a skill, restart Codex to pick up new skills.
-
-## License
-
-The license of an individual skill can be found directly inside the skill&#x27;s directory inside the `LICENSE.txt` file.
-</pre></details>
+O …</pre><a class="more" href="https://github.com/openai/skills#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r6" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#f09748">6</span><div class="t"><span class="own">Alishahryar1 /</span><a class="nm2" href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">free-claude-code</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#f09748">6</span><div class="t"><span class="own">Alishahryar1 /</span><h3 class="nm2"><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">free-claude-code</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">宣稱能讓 Claude Code、Codex、OpenCode 等十多種 AI 寫程式工具免費使用的轉接工具，可在終端機、IDE、手機和瀏覽器操作。「免費用付費 AI 工具」話題性高；使用前請自行確認是否符合各服務條款。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+500</b></div><div><span class="lb">總星數</span><b>79,960</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:95.37%;background:#3572A5" title="Python 95.4%"></span><span style="width:1.87%;background:#f1e05a" title="JavaScript 1.9%"></span><span style="width:1.34%;background:#012456" title="PowerShell 1.3%"></span><span style="width:1.41%;background:#5b6694" title="其他 1.4%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>95.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>1.9%</em></span><span><i class="dot" style="background:#012456"></i>PowerShell <em>1.3%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.4%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;div align=&quot;center&quot;&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">[Quick Start](#quick-start) · [Providers](#choose-a-provider) · [Integrations](#integrations) · [API](#use-the-api-directly) · [Phone](#use-from-your-phone) · [Manage](#manage-your-installation)
 
-&lt;h1&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;assets/free-claude-code-wordmark-light.svg&quot;&gt;
-    &lt;img src=&quot;assets/free-claude-code-wordmark-dark.svg&quot; alt=&quot;Free Claude Code&quot; width=&quot;610&quot;&gt;
-  &lt;/picture&gt;
-&lt;/h1&gt;
-
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-2e7d32.svg?style=for-the-badge)](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE)
-[![Python 3.14](https://img.shields.io/badge/python-3.14-3776ab.svg?style=for-the-badge&amp;logo=python&amp;logoColor=white)](https://www.python.org/downloads/)
-[![Package Manager: uv](assets/package-manager-uv.svg)](https://github.com/astral-sh/uv)
-[![Testing: Pytest](https://img.shields.io/badge/Testing-Pytest-ad1457.svg?style=for-the-badge)](https://github.com/pytest-dev/pytest)
-[![Type Checker: Pyrefly](https://img.shields.io/badge/Type%20Checker-pyrefly-fdd835.svg?style=for-the-badge)](https://github.com/pyrefly-org/pyrefly)
-[![Formatter: Ruff](https://img.shields.io/badge/Formatter-ruff-bf4b00.svg?style=for-the-badge)](https://github.com/astral-sh/ruff)
-[![Logging: Loguru](https://img.shields.io/badge/logging-loguru-00695c.svg?style=for-the-badge)](https://github.com/Delgan/loguru)
-
-[Quick Start](#quick-start) · [Providers](#choose-a-provider) · [Integrations](#integrations) · [API](#use-the-api-directly) · [Phone](#use-from-your-phone) · [Manage](#manage-your-installation)
-
-&lt;/div&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;em&gt;Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.&lt;/em&gt;
-&lt;/p&gt;
+  Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.
 
 ## Features
 
@@ -503,34 +336,21 @@ The license of an individual skill can be found directly inside the skill&#x27;s
 - 12 supported harnesses: [Claude Code](https://code.claude.com/docs/en/overview), [Codex](https://github.com/openai/codex), [Pi](https://github.com/earendil-works/pi), [OpenCode](https://github.com/anomalyco/opencode), [Cline](https://github.com/cline/cline), [Hermes](https://github.com/NousResearch/hermes-agent), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [Grok Build](https://github.com/xai-org/grok-build), [Muse Code](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2/), [Aider](https://aider.chat/), [Antigravity CLI](https://antigravity.google/docs/getting-started/), or [VS Code Chat](https://code.visualstudio.com/).
   - Preserved native streaming, tool use, and interleaved thinking for maximum performance.
   - For Claude Code, route [Fable](https://www.anthropic.com/claude/fable), [Opus](https://www.anthropic.com/claude/opus), [Sonnet](https://www.anthropic.com/claude/sonnet), and [Haiku](https://www.anthropic.com/claude/haiku) to supported models.
-- Use any model through any of four APIs: [Anthropic Messages](https://platform.claude.com/docs/en/api/messages) (`/v1/messages`), [OpenAI Chat Completions](https://platform.openai.com/docs/api-reference/chat/create) (`/v1/chat/completions`), [OpenAI Responses](https://platform.openai.com/docs/api-reference/responses/create) (`/v1/responses`), or [Gemini](https://ai.google.dev/api/generate-content) (`generateContent`). See [Use The API Directly](#use-the-api-directly).
-- 61 supported providers, including free, paid, subscription, and local providers.
-  - 1.3B+ free tokens per month.
-  - FCC follows provider TOS and removes integrations if they stop being allowed.
-- Use through the terminal, desktop apps ([Codex App](https://learn.chatgpt.com/docs/app), [Claude Desktop](https://claude.ai/download), and [DeepSeek Desktop](https://github.com/deepseek-ai/deepseek-harness)), IDE extensions ([VS Code](https://code.visualstudio.com/) and [JetBrains](https://www.jetbrains.com/)), [your phone](#use-from-your-phone) ([Discord](https://discord.com/) and [Telegram](https://telegram.org/)), or your browser through native Code sessions.
-  - Voice notes supported for Discord and Telegram using local [Whisper](https://github.com/openai/whisper) or [NVIDIA NIM](https://docs.nvidia.com/nim/speech/latest/asr/deploy-a</pre></details>
+- Use any model through any of four APIs: [Anthropic Messages](https://pla …</pre><a class="more" href="https://github.com/Alishahryar1/free-claude-code#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r7" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#f1a84e">7</span><div class="t"><span class="own">twobirdsfly /</span><a class="nm2" href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">Hentai-Park</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#f1a84e">7</span><div class="t"><span class="own">twobirdsfly /</span><h3 class="nm2"><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">Hentai-Park</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">跨平台的成人內容聚合客戶端，整合圖集、影片、小說等多個來源，提供搜尋、排行、訂閱與離線下載。（成人內容）</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+3,388</b></div><div><span class="lb">總星數</span><b>14,849</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:23.30%;background:#3178c6" title="TypeScript 23.3%"></span><span style="width:18.43%;background:#f1e05a" title="JavaScript 18.4%"></span><span style="width:17.41%;background:#dea584" title="Rust 17.4%"></span><span style="width:16.40%;background:#A97BFF" title="Kotlin 16.4%"></span><span style="width:11.16%;background:#F05138" title="Swift 11.2%"></span><span style="width:11.08%;background:#178600" title="C# 11.1%"></span><span style="width:1.61%;background:#663399" title="CSS 1.6%"></span><span style="width:0.61%;background:#5b6694" title="其他 0.6%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>23.3%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>18.4%</em></span><span><i class="dot" style="background:#dea584"></i>Rust <em>17.4%</em></span><span><i class="dot" style="background:#A97BFF"></i>Kotlin <em>16.4%</em></span><span><i class="dot" style="background:#F05138"></i>Swift <em>11.2%</em></span><span><i class="dot" style="background:#178600"></i>C# <em>11.1%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>1.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.6%</em></span></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">[简体中文](README.md) · [繁體中文](docs/i18n/zh-Hant/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Español](docs/i18n/es/README.md) · [Русский](docs/i18n/ru/README.md) · [العربية](docs/i18n/ar/README.md)
 
-&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;docs/images/banner.svg&quot; alt=&quot;HentaiPark · 18+&quot; width=&quot;100%&quot;&gt;&lt;/p&gt;
+成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。
 
-&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。&lt;/strong&gt;&lt;/p&gt;
+汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。
 
-&lt;p align=&quot;center&quot;&gt;汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/twobirdsfly/Hentai-Park/releases/latest&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/v/release/twobirdsfly/Hentai-Park?label=Download&amp;amp;color=C96442&quot; alt=&quot;Download&quot;&gt;&lt;/a&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/18%2B-Adult_content-C96442&quot; alt=&quot;18+&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Android_7.0%2B-333333&quot; alt=&quot;Android 7.0+&quot;&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;https://github.com/twobirdsfly/Hentai-Park/releases/latest&quot;&gt;下载&lt;/a&gt; · &lt;a href=&quot;#screenshots&quot;&gt;产品演示&lt;/a&gt; · &lt;a href=&quot;#features&quot;&gt;功能&lt;/a&gt; · &lt;a href=&quot;#faq&quot;&gt;常见问题&lt;/a&gt; · &lt;a href=&quot;https://github.com/twobirdsfly/Hentai-Park/issues&quot;&gt;反馈&lt;/a&gt;&lt;/p&gt;
+下载 · 产品演示 · 功能 · 常见问题 · 反馈
 
 &gt; **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。
 
@@ -549,8 +369,6 @@ HentaiPark 最初只为 Android 手机开发。**目前唯一推荐日常使用�
 
 [平台说明与安装方法](docs/PLATFORMS.md)
 
-&lt;a id=&quot;screenshots&quot;&gt;&lt;/a&gt;
-
 ## 产品演示
 
 https://github.com/user-attachments/assets/165f1524-9084-4437-bebb-fa9e23ebd316
@@ -563,8 +381,6 @@ https://github.com/user-attachments/assets/165f1524-9084-4437-bebb-fa9e23ebd316
 
 需要登录或代理的站点，可在「我的 → 站点」与「我的 → 网络」中设置。
 
-&lt;a id=&quot;features&quot;&gt;&lt;/a&gt;
-
 ## 功能概览
 
 | 功能 | 使用体验 |
@@ -572,116 +388,33 @@ https://github.com/user-attachments/assets/165f1524-9084-4437-bebb-fa9e23ebd316
 | 跨站检索 | 按二次元、三次元和媒体类型筛选，多站搜索；粘贴链接或番号直达作品。 |
 | 阅读与观看 | 吃瓜图文与视频；漫画滚动、翻页与双页阅读；视频选集、倍速和续播；小说书签、标注与朗读。 |
 | 收藏与追更 | 分组整理收藏，保留阅读进度，查看新章节，订阅作者、频道与关键词。 |
-| 在线游戏 | 免下载安装包游玩网页游戏，可切换全屏与虚拟按键。 |
-| 离线与导出 | 下载漫画、视频、音声、小说、帖子与文章附件和游戏资源；导入导出 CBZ，将已完成的图集章节导出 PDF。 |
-| 榜单与反搜 | 浏览本子、里番与 JAV 榜单，用图片查找作品线索。 |
-| 作品资料 | 浏览、搜索与筛选作品资料，查看榜单原站详情，选择详情与搜索站点。 |
-| 原站互动信息 | 查看支持站点的评论、回复与图片，在支持的直播间显示弹幕。 |
-| 翻译与过滤 | 翻译标题、章节名、简介、标签、评论、正文、文本字幕和弹幕；当前语言词包优先，按标签屏蔽内容。 |
-| 隐私与备份 | 应用锁、无痕浏览、封面模糊，以及支持平台上的防截屏；备份收藏、进度、订阅与设置。 |
-
-## 支持的站点与服务
-
-[查看完整站点清单、排行榜与图片反搜服务](docs/SITES.md)
-
-**第三方插件**由各自的作者独立发布和维护。README 中的仓库推荐仅供参考，安装插件或更新前，请自行判断其安全性。
-
-&lt;a id=&quot;faq&quot;&gt;&lt;/a&gt;
-
-## 必要限制与常见问题
-
-酒馆会把消息、对话历史、角色设定、用户人格及匹配的世界书内容发送给所选 AI 服务，可能产生费用。无痕对话不自动保存，生成回复时仍会发送这些内容。参见[酒馆与世界书](docs/SITES.md)。
-
-在线搜索联想默认关闭。开启后，站点可能在你提交搜索前收到输入内容。无痕模式会关闭在线联想，暂停自动检查订阅、书库、应用和插件更新。
-
-不同站点提供的阅读、播放、评论、订阅和下载能力各不相同，以应用内实际显示为准。站点更新可能要求先升级应用。
-
-图片反搜会将图片发送至所选服务；本机反搜历史未加密。手动登录时密码与 Cookie 可见，请留意屏幕分享。
-
-**站点打不开或内容不可用？**
-
-先检查网络，再按应用提示登录、完成年龄确认或站点验证。部分地区可能需要 VPN 或代理；内容与权限由原站决定。 可自动处理的生日验证只在本机已确认成年后填写固定日期 1999-12-31，不读取真实生日。
-
-**评论和弹幕可以发送吗？**
-
-评论、回复与直播弹幕仅供阅读。部分游戏资源站需要回复解锁时，会先显示回复内容，经你确认后才发送。
-
-**如何保留收藏和进度？**
-
-在「我的 → 备份」导出或恢复 .parkbak。恢复时会合并数据。备份不含下载文件，可选择携带 Cookie 等站点登录与确认状态，供其他设备复用，过期或绑定设备的会话可能需要重新验证。含站点账号或 Cookie 的备份必须加密。
-
-手动备份默认使用密码加密。仅在不含凭据时才可选择明文，备份仍可能包含角色和聊天记录。自动备份使用本机密钥加密。旧版明文文件不会随升级加密，请妥善保管。
-
-Web 备份默认包含模型连接设置和参数。导出模型 API 密钥需明确勾选并加密。原生端的书库备份不包含模型密钥。
-
-在线游戏存档不包含在 .parkbak 中；游戏内单独导入导出仅覆盖 localStorage，不含 IndexedDB，导出文件未加密。
-
-**如何反馈问题？**
-
-通过 Issues 提供应用版本、站点名称和复现步骤。请隐藏账号、Cookie、Token、备份文件与完整签名链接。
-
-[日志说明](docs/DIAGNOSTICS.md)
-
-## Star History
-
-&lt;a href=&quot;https://www.star-history.com/#twobirdsfly/Hentai-Park&amp;amp;Date&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;amp;type=Date&amp;amp;theme=dark&quot;&gt;
-    &lt;source media=&quot;(prefers-color-sc</pre></details>
+| 在 …</pre><a class="more" href="https://github.com/twobirdsfly/Hentai-Park#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r8" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#f3b854">8</span><div class="t"><span class="own">AlexsJones /</span><a class="nm2" href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">llmfit</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#f3b854">8</span><div class="t"><span class="own">AlexsJones /</span><h3 class="nm2"><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">llmfit</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">一行指令幫你判斷：自己這台電腦的硬體能跑哪些大型語言模型，涵蓋數百種模型和供應商。想在本機跑 AI 的人越來越多，選模型是第一道門檻。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Hundreds of models &amp; providers. One command to find what runs on your hardware.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+553</b></div><div><span class="lb">總星數</span><b>40,706</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:86.25%;background:#dea584" title="Rust 86.2%"></span><span style="width:7.49%;background:#3572A5" title="Python 7.5%"></span><span style="width:4.58%;background:#f1e05a" title="JavaScript 4.6%"></span><span style="width:1.69%;background:#5b6694" title="其他 1.7%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>86.2%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>7.5%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>4.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.7%</em></span></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme"># llmfit
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/icon.svg&quot; alt=&quot;llmfit icon&quot; width=&quot;128&quot; height=&quot;128&quot;&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;b&gt;English&lt;/b&gt; ·
-  &lt;a href=&quot;README.zh.md&quot;&gt;中文&lt;/a&gt; ·
-  &lt;a href=&quot;README.ja.md&quot;&gt;日本語&lt;/a&gt; ·
-  &lt;a href=&quot;README.de.md&quot;&gt;Deutsch&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/AlexsJones/llmfit/actions/workflows/ci.yml&quot;&gt;&lt;img src=&quot;https://github.com/AlexsJones/llmfit/actions/workflows/ci.yml/badge.svg&quot; alt=&quot;CI&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://crates.io/crates/llmfit&quot;&gt;&lt;img src=&quot;https://img.shields.io/crates/v/llmfit.svg&quot; alt=&quot;Crates.io&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-MIT-blue.svg&quot; alt=&quot;License&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://about.signpath.io&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/SignPath-signed-brightgreen?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0id2hpdGUiIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHBhdGggZD0iTTEwLjA2NyA0LjU2N2wtNC43MzQgNC43MzMtMS40LTEuNGExIDEgMCAwIDAtMS40MTQgMS40MTRsMi4xIDIuMWExIDEgMCAwIDAgMS40MTQgMGw1LjQ0LTUuNDRhMSAxIDAgMCAwLTEuNDE0LTEuNDE0eiIvPjwvc3ZnPg==&quot; alt=&quot;Signed with SignPath&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://trendshift.io/repositories/21325?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-21325&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/21325&quot; alt=&quot;AlexsJones%2Fllmfit | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-&lt;/p&gt;
+  English ·
+  中文 ·
+  日本語 ·
+  Deutsch
 
 Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. `llmfit` inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations.
 
-**🖧 New: cluster mode — plan what your GPU cluster serves, before you launch it.** Point llmfit at a Kubernetes cluster (`llmfit cluster init --kubernetes`), a Ray dashboard, or a hand-written `cluster.toml`. It ranks a model family&#x27;s vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the same nodes, and shows which GPUs each one takes with an estimate of concurrent sessions. Press `K` in the TUI, or run `llmfit cluster plan &lt;family&gt;` or `llmfit cluster place -w &lt;model&gt; -w &lt;model&gt;`. [Read the cluster guide →](docs/cluster.md)
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/cluster.gif&quot; alt=&quot;Cluster Plan: searching for GLM-5.3, ranking its variants across an 8-node B200 pool, laying them out as replicas, then adding two more models to share the GPUs&quot;&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/cluster-plan-several.png&quot; alt=&quot;Cluster Plan page: three models sharing one cluster, each GPU in the grid carrying its model letter and replica number&quot; width=&quot;900&quot;&gt;
-&lt;/p&gt;
+**🖧 New: cluster mode — plan what your GPU cluster serves, before you launch it.** Point llmfit at a Kubernetes cluster (`llmfit cluster init --kubernetes`), a Ray dashboard, or a hand-written `cluster.toml`. It ranks a model family&#x27;s vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the same nodes, and shows which GPUs each one takes with an estimate of concurrent sessions. Press `K` in the TUI, or run `llmfit cluster plan ` or `llmfit cluster place -w  -w `. [Read the cluster guide →](docs/cluster.md)
 
 **📊 New: benchmark &amp; share — real numbers from your machine, better estimates for everyone.** Download a model, serve it, and measure real tok/s on your hardware — then contribute the results back to the project as a PR, straight from the TUI. No `gh` CLI, no third-party account. Every run is saved locally first, your own measurements replace estimates in the fit table, and each merged submission ships in the next release: anyone on identical hardware gets measured `✓` numbers before they ever run a benchmark. [Follow the step-by-step benchmarking guide →](docs/benchmarking.md)
 
-![llmfit demo: searching for a model, simulating different hardware, and planning a deployment](assets/demo.gif)
-
 ## Features
 
-- **Hardware Auto-Detection**: Detects CPU cores, system RAM, available discrete/integrated GPUs, VRAM, and unified memory architecture (NVIDIA CUDA, Apple Silicon, AMD ROCm, Intel OneAPI).
-- **Model Compatibility Engine**: Analyzes model parameter counts, context lengths, and quantization formats (GGUF, AWQ, GPTQ, EXL2) to project memory footprints and tokens-per-second performance.
-- **Interactive TUI &amp; Web Dashboard**: Choose between a lightweight, zero-dependency terminal interface or a feature-rich web dashboa</pre></details>
+- **Hardware Auto-Detection**: …</pre><a class="more" href="https://github.com/AlexsJones/llmfit#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r9" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#f4c95a">9</span><div class="t"><span class="own">KeygraphHQ /</span><a class="nm2" href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">shannon</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#f4c95a">9</span><div class="t"><span class="own">KeygraphHQ /</span><h3 class="nm2"><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">shannon</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">AI 自動滲透測試工具：讀你的網站和 API 原始碼、找出攻擊路徑，並實際執行攻擊來證明漏洞存在，「沒打進去就不報告」。AI 資安是近期熱門方向。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+672</b></div><div><span class="lb">總星數</span><b>54,016</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
@@ -689,42 +422,26 @@ Find out which open-source Large Language Models (LLMs) your hardware can comfor
 <details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; [!NOTE]
 &gt; **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.
 
-&lt;div align=&quot;center&quot;&gt;
-
-&lt;picture&gt;
-&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/github-banner-dark.png&quot;&gt;
-&lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/github-banner-light.png&quot;&gt;
-&lt;img src=&quot;./assets/github-banner-light.png&quot; alt=&quot;Shannon, AI Pentester for Web Apps and APIs, by Keygraph&quot; width=&quot;100%&quot;&gt;
-&lt;/picture&gt;
-
-&lt;a href=&quot;https://trendshift.io/repositories/15604&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/15604&quot; alt=&quot;KeygraphHQ%2Fshannon | Trendshift&quot; style=&quot;width: 250px; height: 55px;&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-
 ### Shannon is an autonomous, AI pentester for web applications and APIs.
 
 It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.**
 
 **This repository is Shannon: the full open-source agent, run locally from your command line.**
 
-&lt;p&gt;&lt;strong&gt;Launch Shannon&lt;/strong&gt;&lt;/p&gt;
+Launch Shannon
 
 ```bash
 npx @keygraph/shannon@latest
 ```
 
-&lt;sub&gt;The interactive launcher will guide you through setup and your first pentest.&lt;/sub&gt;
+The interactive launcher will guide you through setup and your first pentest.
 
 ---
 
-&lt;a href=&quot;https://discord.gg/9ZqQPuhJB7&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/discord_button_dark.png&quot;&gt;&lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/discord_button_light.png&quot;&gt;&lt;img src=&quot;./assets/discord_button_light.png&quot; height=&quot;40&quot; alt=&quot;Join Discord&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;a href=&quot;https://keygraph.io/?utm_source=github&amp;amp;utm_medium=referral&amp;amp;utm_campaign=shannon_oss_2026q4&amp;amp;utm_content=readme_header_button&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/keygraph_button_dark.png&quot;&gt;&lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/keygraph_button_light.png&quot;&gt;&lt;img src=&quot;./assets/keygraph_button_light.png&quot; height=&quot;40&quot; alt=&quot;Visit Keygraph.io&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-
 ---
-
-&lt;/div&gt;
 
 &gt; [!TIP]
 &gt; **AI agents and LLMs:** start with [llms.txt](llms.txt) for a concise map of this repository, or use [llms-full.txt](llms-full.txt) for the README and docs combined into one file.
-
-
 
 ## Table of Contents
 
@@ -741,73 +458,34 @@ npx @keygraph/shannon@latest
 - [CI/CD Integrations](#cicd-integrations)
   - [GitHub Actions](#github-actions)
 - [Editions](#editions)
-- [Architecture](#architecture)
-- [Documentation](#documentation)
-- [Safety, Scope, and Limitations](#safety-scope-and-limitations)
-- [License](#license)
-- [Acknowledgements](#acknowledgements)
-- [About Keygraph](#about-keygraph)
-- [Community and Support](#community-and-support)
-- [Common Questions](#common-questions)
-  - [Can I self-host Shannon?](#can-i-self-host-shannon)
-  - [Does Shannon support bring your own key (BYOK)?](#does-shannon-support-bring-your-own-key-byok)
-  - [Does Shannon output SARIF?](#does-shannon-output-sarif)
-  - [Which AI providers does Shannon support?](#which-ai-providers-does-shannon-support)
-  - [Can I run Shannon on a local or self-hosted model?](#can-i-run-shannon-on-a-local-or-self-hosted-model)
-  - [Does Shannon actually exploit vulnerabilities, or just scan?](#does-shannon-actually-exploit-vulnerabilities-or-just-scan)
-
-
-
-## What is Shannon?
-
-Shannon is an autonomous AI pentester developed by [Keygraph](https://keygraph.io/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=shannon_oss_2026q4&amp;utm_content=readme_intro). It performs security testing of web application</pre></details>
+- [Architecture](#ar …</pre><a class="more" href="https://github.com/KeygraphHQ/shannon#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r10" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#f6d95f">10</span><div class="t"><span class="own">NousResearch /</span><a class="nm2" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">hermes-agent</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#f6d95f">10</span><div class="t"><span class="own">NousResearch /</span><h3 class="nm2"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">hermes-agent</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">Nous Research 的開源 AI agent，主打「跟著你一起成長」，會累積對使用者的記憶與技能，並有桌面版。來自知名開源模型團隊，關注度一直很高。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">The agent that grows with you</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+676</b></div><div><span class="lb">總星數</span><b>272,251</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:67.68%;background:#3572A5" title="Python 67.7%"></span><span style="width:28.33%;background:#3178c6" title="TypeScript 28.3%"></span><span style="width:1.72%;background:#f1e05a" title="JavaScript 1.7%"></span><span style="width:2.28%;background:#5b6694" title="其他 2.3%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>67.7%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>28.3%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>1.7%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>2.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/banner.png&quot; alt=&quot;Hermes Agent&quot; width=&quot;100%&quot;&gt;
-&lt;/p&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme"># Hermes Agent ☤
 
-# Hermes Agent ☤
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://hermes-agent.nousresearch.com/&quot;&gt;Hermes Agent&lt;/a&gt; | &lt;a href=&quot;https://hermes-agent.nousresearch.com/&quot;&gt;Hermes Desktop&lt;/a&gt;
-&lt;/p&gt;
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://hermes-agent.nousresearch.com/docs/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge&quot; alt=&quot;Documentation&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://discord.gg/NousResearch&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&quot; alt=&quot;Discord&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/NousResearch/hermes-agent/blob/main/LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/License-MIT-green?style=for-the-badge&quot; alt=&quot;License: MIT&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://nousresearch.com&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Built%20by-Nous%20Research-blueviolet?style=for-the-badge&quot; alt=&quot;Built by Nous Research&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;README.zh-CN.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Lang-中文-red?style=for-the-badge&quot; alt=&quot;中文&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;README.ur-pk.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Lang-اردو-green?style=for-the-badge&quot; alt=&quot;اردو&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;README.es.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Lang-Español-orange?style=for-the-badge&quot; alt=&quot;Español&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+  Hermes Agent | Hermes Desktop
 
 **The self-improving AI agent built by [Nous Research](https://nousresearch.com).** It&#x27;s the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It&#x27;s not tied to your laptop — talk to it from Telegram while it works on a cloud VM.
 
 Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermes-agent.nousresearch.com/docs/integrations/providers). Switch with `hermes model` — no code changes, no lock-in.
 
-&lt;table&gt;
-&lt;tr&gt;&lt;td&gt;&lt;b&gt;A real terminal interface&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output.&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;&lt;b&gt;Lives where you do&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity.&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;&lt;b&gt;A closed learning loop&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. &lt;a href=&quot;https://github.com/plastic-labs/honcho&quot;&gt;Honcho&lt;/a&gt; dialectic user modeling. Compatible with the &lt;a href=&quot;https://agentskills.io&quot;&gt;agentskills.io&lt;/a&gt; open standard.&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;&lt;b&gt;Scheduled automations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Built-in cron scheduler with delivery to any platform. Daily reports, nightly backups, weekly audits — all in natural language, running unattended.&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;&lt;b&gt;Delegates and parallelizes&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Spawn isolated subagents for parallel workstreams. In Desktop, choose their provider, model, and limits under Settings → Model → Subagents, then Apply the complete route. Write Python scripts that call tools via RPC, collapsing multi-step pipelines into zero-context-cost turns.&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;&lt;b&gt;Runs anywhere, not just your laptop&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Six built-in terminal backends — local, Docker, SSH, Modal, Daytona, and Vercel Sandbox — plus plugin backends such as Singularity/Apptainer. Daytona and Modal offer serverless persistence — your agent&#x27;s environment hibernates when idle and wakes on demand, costing nearly nothing between sessions. Run it on a $5 VPS or a GPU cluster.&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;&lt;b&gt;Research-ready&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Batch trajectory generation, trajectory compression for training</pre></details>
+A real terminal interfaceFull TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output.
+Lives where you doTelegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity.
+A closed learning loopAgent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. Honcho dialectic user modeling. Compatible with the agentskills.io open standard.
+Scheduled automationsBuilt-in cron scheduler w …</pre><a class="more" href="https://github.com/NousResearch/hermes-agent#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r11" data-lang="C++">
-<div class="ch"><span class="rk" style="color:#f1e366">11</span><div class="t"><span class="own">qbittorrent /</span><a class="nm2" href="https://github.com/qbittorrent/qBittorrent" target="_blank" rel="noopener noreferrer">qBittorrent</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#f1e366">11</span><div class="t"><span class="own">qbittorrent /</span><h3 class="nm2"><a href="https://github.com/qbittorrent/qBittorrent" target="_blank" rel="noopener noreferrer">qBittorrent</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">老牌開源 BitTorrent 下載軟體，用 C++ 和 Qt 寫成，跨平台、無廣告，常被當成 µTorrent 的替代品。長年穩定，偶爾因新版本或功能更新回到榜上。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">qBittorrent BitTorrent client</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+110</b></div><div><span class="lb">總星數</span><b>42,572</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:70.05%;background:#f34b7d" title="C++ 70.0%"></span><span style="width:13.69%;background:#f1e05a" title="JavaScript 13.7%"></span><span style="width:12.70%;background:#e34c26" title="HTML 12.7%"></span><span style="width:1.05%;background:#3572A5" title="Python 1.1%"></span><span style="width:2.50%;background:#5b6694" title="其他 2.5%"></span></div><div class="legend"><span><i class="dot" style="background:#f34b7d"></i>C++ <em>70.0%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>13.7%</em></span><span><i class="dot" style="background:#e34c26"></i>HTML <em>12.7%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>1.1%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>2.5%</em></span></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme"># qBittorrent - A BitTorrent client in Qt
-
-[![GitHub Actions CI Status](https://github.com/qbittorrent/qBittorrent/actions/workflows/ci_ubuntu.yaml/badge.svg)](https://github.com/qbittorrent/qBittorrent/actions)
 
 qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses
 [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg.
@@ -842,44 +520,17 @@ Refer to the [COPYING] file.
 Starting from v3.3.4 all source tarballs and binaries are signed. \
 The key currently used is 4096R/[5B7CC9A2](https://pgp.mit.edu/pks/lookup?op=get&amp;search=0x6E4A2D025B7CC9A2) with fingerprint `D8F3DA77AAC6741053599C136E4A2D025B7CC9A2`. \
 You can also [download it](https://github.com/qbittorrent/qBittorrent/raw/master/5B7CC9A2.asc). \
-**PREVIOUSLY** the following key was used to sign the v3.3.4 source tarballs and v3.3.4 Windows installer **only**: 4096R/[520EC6F6](https://pgp.mit.edu/pks/lookup?op=get&amp;search=0xA1ACCAE4520EC6F6) with fingerprint `F4A5FD201B117B1C2AB590E2A1ACCAE4520EC6F6`.
-
-## Misc
-
-For more information please visit:
-&lt;https://www.qbittorrent.org&gt;
-
-Check out our wiki at:
-&lt;https://wiki.qbittorrent.org&gt;
-
-Use the forum for troubleshooting before reporting bugs:
-&lt;https://forum.qbittorrent.org&gt;
-
-Please report any bug (or feature request) to:
-&lt;https://bugs.qbittorrent.org&gt;
-
-Official IRC channel:
-[#qbittorrent on irc.libera.chat](ircs://irc.libera.chat:6697/qbittorrent)
-
------------------------------------------------------
-
-sledgehammer999 \&lt;&lt;sledgehammer999@qbittorrent.org&gt;\&gt;
-</pre></details>
+**PREVIOUSLY** the following key was used to sign the v3.3.4 source tarballs and v3.3.4 Windows installer **only**: 4096R/[520EC6F6](https://pgp.mit.edu/pks/lookup?op=get&amp;sear …</pre><a class="more" href="https://github.com/qbittorrent/qBittorrent#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r12" data-lang="Jupyter Notebook">
-<div class="ch"><span class="rk" style="color:#e0df71">12</span><div class="t"><span class="own">openai /</span><a class="nm2" href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">openai-cookbook</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#e0df71">12</span><div class="t"><span class="own">openai /</span><h3 class="nm2"><a href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">openai-cookbook</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">OpenAI 官方的 API 範例與教學集，大多是 Python 的 Jupyter 筆記本，涵蓋常見用法。每次 OpenAI 推新功能，這裡就跟著更新範例。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Examples and guides for using the OpenAI API</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+70</b></div><div><span class="lb">總星數</span><b>78,090</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:93.12%;background:#DA5B0B" title="Jupyter Notebook 93.1%"></span><span style="width:6.88%;background:#fcb32c" title="MDX 6.9%"></span></div><div class="legend"><span><i class="dot" style="background:#DA5B0B"></i>Jupyter Notebook <em>93.1%</em></span><span><i class="dot" style="background:#fcb32c"></i>MDX <em>6.9%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;a href=&quot;https://cookbook.openai.com/#gh-dark-mode-only&quot;&gt;&lt;img alt=&quot;OpenAI Cookbook Logo&quot; src=&quot;/images/openai-cookbook-white.png&quot; width=&quot;400&quot;&gt;&lt;/a&gt;
-&lt;a href=&quot;https://cookbook.openai.com/#gh-light-mode-only&quot;&gt;&lt;img alt=&quot;OpenAI Cookbook Logo&quot; src=&quot;/images/openai-cookbook.png&quot; width=&quot;400&quot;&gt;&lt;/a&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; ✨ Navigate at [cookbook.openai.com](https://cookbook.openai.com)
 
-&lt;h3&gt;&lt;/h3&gt;
- 
-&gt; ✨ Navigate at [cookbook.openai.com](https://cookbook.openai.com)
-
-Example code and guides for accomplishing common tasks with the [OpenAI API](https://platform.openai.com/docs/introduction). To run these examples, you&#x27;ll need an OpenAI account and associated API key ([create a free account here](https://platform.openai.com/signup)). Set an environment variable called `OPENAI_API_KEY` with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an `.env` file at the root of your repo containing `OPENAI_API_KEY=&lt;your API key&gt;`, which will be picked up by the notebooks.
+Example code and guides for accomplishing common tasks with the [OpenAI API](https://platform.openai.com/docs/introduction). To run these examples, you&#x27;ll need an OpenAI account and associated API key ([create a free account here](https://platform.openai.com/signup)). Set an environment variable called `OPENAI_API_KEY` with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an `.env` file at the root of your repo containing `OPENAI_API_KEY=`, which will be picked up by the notebooks.
 
 Most code examples are written in Python, though the concepts can be applied in any language.
 
@@ -887,23 +538,20 @@ For other useful tools, guides and courses, check out these [related resources f
 
 ## License
 
-MIT License
-</pre></details>
+MIT License</pre><a class="more" href="https://github.com/openai/openai-cookbook#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r13" data-lang="C">
-<div class="ch"><span class="rk" style="color:#cedc7b">13</span><div class="t"><span class="own">Genymobile /</span><a class="nm2" href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">scrcpy</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#cedc7b">13</span><div class="t"><span class="own">Genymobile /</span><h3 class="nm2"><a href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">scrcpy</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">把 Android 手機畫面和聲音投到電腦上，並用鍵盤滑鼠直接操作，不需要 root 也不用在手機裝 App，支援 USB 和無線。輕量、延遲低，是長青的熱門工具。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Display and control your Android device</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+310</b></div><div><span class="lb">總星數</span><b>157,735</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:64.81%;background:#555555" title="C 64.8%"></span><span style="width:30.96%;background:#b07219" title="Java 31.0%"></span><span style="width:1.67%;background:#89e051" title="Shell 1.7%"></span><span style="width:1.59%;background:#7d8cff" title="Roff 1.6%"></span><span style="width:0.97%;background:#5b6694" title="其他 1.0%"></span></div><div class="legend"><span><i class="dot" style="background:#555555"></i>C <em>64.8%</em></span><span><i class="dot" style="background:#b07219"></i>Java <em>31.0%</em></span><span><i class="dot" style="background:#89e051"></i>Shell <em>1.7%</em></span><span><i class="dot" style="background:#7d8cff"></i>Roff <em>1.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.0%</em></span></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; [!WARNING]
-&gt; **This GitHub repo (&lt;https://github.com/Genymobile/scrcpy&gt;) is the only official
+&gt; **This GitHub repo () is the only official
 source for the project. Do not download releases from random websites, even if
 their name contains `scrcpy`.**
 
 # scrcpy (v5.1)
-
-&lt;img src=&quot;app/data/scrcpy.svg&quot; width=&quot;128&quot; height=&quot;128&quot; alt=&quot;scrcpy&quot; align=&quot;right&quot; /&gt;
 
 _pronounced &quot;**scr**een **c**o**py**&quot;_
 
@@ -911,12 +559,6 @@ This application mirrors Android devices (video and audio) connected via USB or
 [TCP/IP](doc/connection.md#tcpip-wireless) and allows control using the
 computer&#x27;s keyboard and mouse. It does not require _root_ access or an app
 installed on the device. It works on _Linux_, _Windows_, and _macOS_.
-
-[![Linux](https://img.shields.io/badge/Linux-download-orange?style=for-the-badge&amp;logo=linux)](doc/linux.md)&amp;nbsp;
-[![Windows](https://img.shields.io/badge/Windows-download-blue?style=for-the-badge&amp;logo=windows)](doc/windows.md)&amp;nbsp;
-[![macOS](https://img.shields.io/badge/macOS-download-brightgreen?style=for-the-badge&amp;logo=apple)](doc/macos.md)&amp;nbsp;
-
-![screenshot](assets/screenshot-debian-600.jpg)
 
 It focuses on:
 
@@ -940,213 +582,58 @@ Its features include:
  - [configurable quality](doc/video.md)
  - [camera mirroring](doc/camera.md) (Android 12+)
  - [mirroring as a webcam (V4L2)](doc/v4l2.md) (Linux-only)
- - physical [keyboard][hid-keyboard] and [mouse][hid-mouse] simulation (HID)
- - [gamepad](doc/gamepad.md) support
- - [OTG mode](doc/otg.md)
- - and more…
-
-[hid-keyboard]: doc/keyboard.md#physical-keyboard-simulation
-[hid-mouse]: doc/mouse.md#physical-mouse-simulation
-
-## Prerequisites
-
-The Android device requires at least API 21 (Android 5.0).
-
-[Audio forwarding](doc/audio.md) is supported for API &gt;= 30 (Android 11+).
-
-Make sure you [enabled USB debugging][enable-adb] on your device(s).
-
-[enable-adb]: https://developer.android.com/studio/debug/dev-options#enable
-
-On some devices (especially Xiaomi), you might get the following error:
-
-```
-Injecting input events requires the caller (or the source of the instrumentation, if any) to have the INJECT_EVENTS permission.
-```
-
-In that case, you need to enable [an additional option][control] `USB debugging
-(Security Settings)` (this is an item different from `USB debugging`) to control
-it using a keyboard and mouse. Rebooting the device is necessary once this
-option is set.
-
-[control]: https://github.com/Genymobile/scrcpy/issues/70#issuecomment-373286323
-
-Note that USB debugging is not required to run scrcpy in [OTG mode](doc/otg.md).
-
-
-## Get the app
-
- - [Linux](doc/linux.md)
- - [Windows](doc/windows.md) (read [how to run](doc/windows.md#run))
- - [macOS](doc/macos.md)
-
-
-## Must-know tips
-
- - [Reducing resolution](doc/video.md#size) may greatly improve performance
-   (`scrcpy -m1024`)
- - [_Right-click_](doc/mouse.md#mouse-bindings) triggers `BACK`
- - [_Middle-click_](doc/mouse.md#mouse-bindings) triggers `HOME`
- - &lt;kbd&gt;Alt&lt;/kbd&gt;+&lt;kbd&gt;f&lt;/kbd&gt; toggles [fullscreen](doc/window.md#fullscreen)
- - There are many other [shortcuts](doc/shortcuts.md)
-
-
-## Usage examples
-
-There are a lot of options, [documented](#user-documentation) in separate pages.
-Here are just some common examples.
-
- - Capture the screen in H.265 (better quality), limit the size to 1920, limit
-   the frame rate to 60fps, disable audio, and control the device </pre></details>
+ - physical [keyboard] …</pre><a class="more" href="https://github.com/Genymobile/scrcpy#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r14" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#bdd885">14</span><div class="t"><span class="own">Ray-lea /</span><a class="nm2" href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener noreferrer">Argus</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#bdd885">14</span><div class="t"><span class="own">Ray-lea /</span><h3 class="nm2"><a href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener noreferrer">Argus</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">用 Rust 和 GPUI 寫的 Windows 工作管理員替代品，主打快速、介面現代、資訊比內建的更豐富。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+2,047</b></div><div><span class="lb">總星數</span><b>19,730</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:77.55%;background:#dea584" title="Rust 77.6%"></span><span style="width:9.97%;background:#f1e05a" title="JavaScript 10.0%"></span><span style="width:9.02%;background:#3178c6" title="TypeScript 9.0%"></span><span style="width:2.16%;background:#663399" title="CSS 2.2%"></span><span style="width:1.30%;background:#5b6694" title="其他 1.3%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>77.6%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>10.0%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>9.0%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>2.2%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;div align=&quot;center&quot;&gt;
-
-&lt;img src=&quot;resources/logo.svg&quot; width=&quot;112&quot; height=&quot;112&quot; alt=&quot;Argus 标志&quot;&gt;
-
-# Argus
+<details class="blk"><summary>README 節錄</summary><pre class="readme"># Argus
 
 **快速、现代、信息丰富的 Windows 任务管理器**
 
-&lt;!-- languages:start · node scripts/lang-bar.mjs --&gt;
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;#argus&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/zh-CN-active-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/zh-CN-active-light.svg&quot; alt=&quot;简体中文&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.zh-TW.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/zh-TW-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/zh-TW-inactive-light.svg&quot; alt=&quot;繁體中文&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.en.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/en-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/en-inactive-light.svg&quot; alt=&quot;English&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.es.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/es-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/es-inactive-light.svg&quot; alt=&quot;Español&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.de.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/de-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/de-inactive-light.svg&quot; alt=&quot;Deutsch&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.ja.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/ja-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/ja-inactive-light.svg&quot; alt=&quot;日本語&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.ko.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/ko-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/ko-inactive-light.svg&quot; alt=&quot;한국어&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;br&gt;
-  &lt;a href=&quot;readme/README.fr.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/fr-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/fr-inactive-light.svg&quot; alt=&quot;Français&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.ru.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/ru-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/ru-inactive-light.svg&quot; alt=&quot;Русский&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.tr.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/tr-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/tr-inactive-light.svg&quot; alt=&quot;Türkçe&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.pt-BR.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/pt-BR-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/pt-BR-inactive-light.svg&quot; alt=&quot;Português (Brasil)&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.uk.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/uk-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/uk-inactive-light.svg&quot; alt=&quot;Українська&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.ar.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/ar-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/ar-inactive-light.svg&quot; alt=&quot;العربية&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-&lt;/p&gt;
-&lt;!-- languages:end --&gt;
-
-&lt;a href=&quot;https://argustask.com/&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/website/zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/website/zh-CN-light.svg&quot; alt=&quot;官网与在线体验&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-
-[![最新版本](https://img.shields.io/github/v/release/Ray-lea/Argus?include_prereleases&amp;sort=semver&amp;label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&amp;color=2f80ed)](https://github.com/Ray-lea/Argus/releases)
-[![下载量](https://img.shields.io/github/downloads/Ray-lea/Argus/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&amp;color=2ea44f)](https://github.com/Ray-lea/Argus/releases)
-[![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%20%2F%2011%20(x64%20%C2%B7%20ARM64)-0078D4)](#-系统要求)
-[![许可证](https://img.shie</pre></details>
+[-0078D4)](#-系统要求)
+[![许可证](https://img.shie</pre><a class="more" href="https://github.com/Ray-lea/Argus#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r15" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#acd48f">15</span><div class="t"><span class="own">DietrichGebert /</span><a class="nm2" href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">ponytail</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#acd48f">15</span><div class="t"><span class="own">DietrichGebert /</span><h3 class="nm2"><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">ponytail</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">給 AI 寫程式助手的提示／規則包，讓它像「最懶的資深工程師」一樣能少寫就少寫，用最少的程式碼解決問題。針對 AI 愛寫一堆多餘程式碼的毛病。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,692</b></div><div><span class="lb">總星數</span><b>213,142</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:64.97%;background:#f1e05a" title="JavaScript 65.0%"></span><span style="width:19.61%;background:#3178c6" title="TypeScript 19.6%"></span><span style="width:15.27%;background:#3572A5" title="Python 15.3%"></span><span style="width:0.15%;background:#5b6694" title="其他 0.2%"></span></div><div class="legend"><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>65.0%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>19.6%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>15.3%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.2%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/logo-dark.png&quot;&gt;
-    &lt;img src=&quot;assets/logo.png&quot; width=&quot;220&quot; alt=&quot;Ponytail, the lazy senior dev&quot;&gt;
-  &lt;/picture&gt;
-&lt;/p&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">Ponytail
 
-&lt;h1 align=&quot;center&quot;&gt;Ponytail&lt;/h1&gt;
+  He says nothing. He writes one line. It works.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;em&gt;He says nothing. He writes one line. It works.&lt;/em&gt;
-&lt;/p&gt;
+  Ponytail 5: rebuilt from the ground up.
+  -53% code &amp;middot; -41% time &amp;middot; -26% cost &amp;middot; -45% tokens
+  And yet: 98% of risky logic ships with a test. Without Ponytail: 68%.
+  Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://trendshift.io/repositories/50668?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-50668&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/50668&quot; alt=&quot;DietrichGebert%2Fponytail | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&amp;color=111111&amp;label=stars&quot; alt=&quot;Stars&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&amp;color=111111&amp;label=release&quot; alt=&quot;Release&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&amp;color=111111&amp;label=npm&quot; alt=&quot;npm&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square&quot; alt=&quot;Works with 20 agents&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/license-MIT-111111?style=flat-square&quot; alt=&quot;MIT license&quot;&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://ponytail.dev/stories&quot;&gt;&lt;img src=&quot;assets/stories-banner.png&quot; alt=&quot;Using Ponytail at work? Tell us your story&quot; width=&quot;760&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://trendshift.io/repositories/50668&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/trendshift/repositories/50668/daily&quot; alt=&quot;DietrichGebert/ponytail | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://trendshift.io/repositories/50668&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/trendshift/repositories/50668/weekly&quot; alt=&quot;DietrichGebert/ponytail | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://trendshift.io/repositories/50668?utm_source=trendshift-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-trendshift-50668&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/trendshift/repositories/50668/monthly?language=JavaScript&quot; alt=&quot;DietrichGebert%2Fponytail | Trendshift monthly ranking&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/v5/hero.jpg&quot; width=&quot;880&quot; alt=&quot;Ponytail 5, rebuilt from the ground up: -53% code, -41% time, -26% cost, -45% tokens. And yet 98% of risky logic ships with a test, without Ponytail 68%.&quot;&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;strong&gt;Ponytail 5: rebuilt from the ground up.&lt;/strong&gt;&lt;br&gt;
-  &lt;strong&gt;-53% code &amp;middot; -41% time &amp;middot; -26% cost &amp;middot; -45% tokens&lt;/strong&gt;&lt;br&gt;
-  &lt;strong&gt;And yet: 98% of risky logic ships with a test.&lt;/strong&gt; Without Ponytail: 68%.&lt;br&gt;
-  &lt;sub&gt;Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. &lt;a href=&quot;#numbers&quot;&gt;Details&lt;/a&gt;.&lt;/sub&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;sub&gt;&lt;a href=&quot;i18n/README.es.md&quot;&gt;Español&lt;/a&gt; &amp;middot; &lt;a href=&quot;i18n/README.ko.md&quot;&gt;한국어&lt;/a&gt; &amp;middot; &lt;a href=&quot;i18n/README.zh-CN.md&quot;&gt;简体中文&lt;/a&gt; &amp;middot; &lt;a href=&quot;i18n/README.ja.md&quot;&gt;日本語&lt;/a&gt;&lt;/sub&gt;
-&lt;/p&gt;
+  Español &amp;middot; 한국어 &amp;middot; 简体中文 &amp;middot; 日本語
 
 ---
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://ponytail.dev/soon&quot;&gt;&lt;img src=&quot;assets/waitlist-banner.png&quot; alt=&quot;Something&#x27;s coming, join the waitlist&quot; width=&quot;760&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
 ## Already built with Ponytail
 
-&lt;a href=&quot;https://theretriever.app&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/retriever-logo-dark.svg&quot;&gt;
-    &lt;img src=&quot;assets/retriever-logo-light.svg&quot; height=&quot;128&quot; alt=&quot;Retriever&quot;&gt;
-  &lt;/picture&gt;
-&lt;/a&gt;
-&lt;a href=&quot;https://photoreunion.app/?ref=ponytail-gh&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/photoreunion-logo-dark.svg&quot;&gt;
-    &lt;img src=&quot;assets/photoreunion-logo-light.svg&quot; height=&quot;128&quot; alt=&quot;PhotoReunion&quot;&gt;
-  &lt;/picture&gt;
-&lt;/a&gt;
-&lt;a href=&quot;https://braids.page/?ref=po</pre></details>
+&lt;a href=&quot;https://braids.page/?ref=po</pre><a class="more" href="https://github.com/DietrichGebert/ponytail#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r16" data-lang="Go">
-<div class="ch"><span class="rk" style="color:#9ad19a">16</span><div class="t"><span class="own">BaaRai /</span><a class="nm2" href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">ARTEX</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#9ad19a">16</span><div class="t"><span class="own">BaaRai /</span><h3 class="nm2"><a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">ARTEX</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">可自架的 AI 自動滲透測試系統：規劃 agent 探索目標、工作 agent 跑真實工具，每個發現都附上證據（資產和 HTTP 流量）。不綁特定模型，是 Autumn-27/ARTEX 的社群延續版。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,296</b></div><div><span class="lb">總星數</span><b>41,497</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:76.30%;background:#00ADD8" title="Go 76.3%"></span><span style="width:17.87%;background:#3178c6" title="TypeScript 17.9%"></span><span style="width:1.89%;background:#f1e05a" title="JavaScript 1.9%"></span><span style="width:1.77%;background:#3572A5" title="Python 1.8%"></span><span style="width:1.01%;background:#89e051" title="Shell 1.0%"></span><span style="width:1.17%;background:#5b6694" title="其他 1.2%"></span></div><div class="legend"><span><i class="dot" style="background:#00ADD8"></i>Go <em>76.3%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>17.9%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>1.9%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>1.8%</em></span><span><i class="dot" style="background:#89e051"></i>Shell <em>1.0%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.2%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;div align=&quot;center&quot;&gt;
-
-&lt;img src=&quot;web/public/logo.svg&quot; width=&quot;84&quot; alt=&quot;ARTEX logo&quot; /&gt;
-
-# ARTEX
+<details class="blk"><summary>README 節錄</summary><pre class="readme"># ARTEX
 
 **Autonomous penetration testing that keeps its receipts.**
-
 
 Self-hosted multi-agent offensive security. A planner explores, workers run real tools,
 and every finding stays bound to the assets and HTTP traffic that prove it.
 
-[![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&amp;color=6b34db)](https://github.com/BaaRai/ARTEX/releases)
-[![License](https://img.shields.io/github/license/BaaRai/ARTEX?color=6b34db)](LICENSE)
-[![X](web/public/x-badge.svg)](https://x.com/racem_m3lm)
-[![CI](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml)
-[![Go](https://img.shields.io/github/go-mod/go-version/BaaRai/ARTEX?color=6b34db)](go.mod)
-[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&amp;logoColor=white)](https://discord.gg/VKyvMTcgXh)
-
 [Quick start](#quick-start) · [Install guide](INSTALL.md) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](SECURITY.md)
-
-[![Join us on Discord](https://img.shields.io/badge/JOIN%20US%20ON-DISCORD-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white)](https://discord.gg/VKyvMTcgXh) [![Follow me on X](web/public/x-badge-big.svg)](https://x.com/racem_m3lm)
-
-&lt;/div&gt;
 
 ---
 
@@ -1162,44 +649,10 @@ justify it, and every autonomous action passes through scope rules, approval gat
   exploration graph says *what was tried, what it produced, and why*. Anchors link the two.
 - **Findings with evidence.** A recording MITM proxy and a browser extension capture real traffic;
   findings, evidence quotes and retests are tied to the exact request/response.
-- **Autonomy with brakes.** Human-in-the-loop approvals, argv-prefix rules, scope/deny gates,
-  token and turn budgets, a target noise governor, and prompt-injection framing on tool output.
-- **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
-  your own Anthropic/OpenAI-compatible endpoint, or a local Ollama.
-
----
-
-&gt; **Installing ARTEX for the first time?** [INSTALL.md](INSTALL.md) has the three-command Docker
-&gt; setup, the first login with the setup token, and fixes for the most common installation errors.
-
-## Quick start
-
-```bash
-git clone https://github.com/BaaRai/ARTEX.git
-cd ARTEX
-cp .env.example .env            # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (and optionally an LLM key)
-docker compose build artex artex-runner
-docker compose --profile build-only build artex-worker artex-egress-proxy
-docker compose up -d            # starts PostgreSQL, the panel and the runner
-```
-
-The `artex-worker` and `artex-egress-proxy` images are build-only services: the runner
-instantiates them per task from the Docker socket, and a plain `docker compose up -d --build`
-does not build them, so the first task of a fresh install would fail with
-`No such image: artex-egress-proxy:local` (#900).
-
-Open **http://localhost:8787**. On the first visit `/setup` asks for the one-time setup token
-printed at startup:
-
-```bash
-docker compose logs artex | grep &quot;Setup token&quot;
-```
-
-&gt; **On Docker Desktop for Windows or macOS**, add the Desktop overlay so agent isolation holds:
-&gt; run the two build commands above, </pre></details>
+- **Autonomy with brakes.** Hu …</pre><a class="more" href="https://github.com/BaaRai/ARTEX#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r17" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#89cda4">17</span><div class="t"><span class="own">koala73 /</span><a class="nm2" href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">worldmonitor</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#89cda4">17</span><div class="t"><span class="own">koala73 /</span><h3 class="nm2"><a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">worldmonitor</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">開源的即時全球情勢儀表板：用 AI 彙整新聞，追蹤地緣政治、衝突、航運咽喉點、市場和各國風險，也提供 REST API 和 MCP 伺服器。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+852</b></div><div><span class="lb">總星數</span><b>94,742</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
@@ -1212,36 +665,10 @@ docker compose logs artex | grep &quot;Setup token&quot;
 
 The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don&#x27;t present a fork as the official site.
 
-[![GitHub stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=social)](https://github.com/koala73/worldmonitor/stargazers)
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
-[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&amp;logo=typescript&amp;logoColor=white)](https://www.typescriptlang.org/)
-[![Last commit](https://img.shields.io/github/last-commit/koala73/worldmonitor)](https://github.com/koala73/worldmonitor/commits/main)
-[![Latest release](https://img.shields.io/github/v/release/koala73/worldmonitor?style=flat)](https://github.com/koala73/worldmonitor/releases/latest)
-[![npm: worldmonitor](https://img.shields.io/npm/v/worldmonitor?logo=npm&amp;label=npm)](https://www.npmjs.com/package/worldmonitor)
-[![skills.sh](https://skills.sh/b/koala73/worldmonitor)](https://skills.sh/koala73/worldmonitor)
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://www.worldmonitor.app&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Web_App-worldmonitor.app-blue?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&quot; alt=&quot;Web App&quot;&gt;&lt;/a&gt;&amp;nbsp;
-  &lt;a href=&quot;https://tech.worldmonitor.app&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Tech_Variant-tech.worldmonitor.app-0891b2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&quot; alt=&quot;Tech Variant&quot;&gt;&lt;/a&gt;&amp;nbsp;
-  &lt;a href=&quot;https://finance.worldmonitor.app&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Finance_Variant-finance.worldmonitor.app-059669?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&quot; alt=&quot;Finance Variant&quot;&gt;&lt;/a&gt;&amp;nbsp;
-  &lt;a href=&quot;https://commodity.worldmonitor.app&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Commodity_Variant-commodity.worldmonitor.app-b45309?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&quot; alt=&quot;Commodity Variant&quot;&gt;&lt;/a&gt;&amp;nbsp;
-  &lt;a href=&quot;https://happy.worldmonitor.app&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Happy_Variant-happy.worldmonitor.app-f59e0b?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&quot; alt=&quot;Happy Variant&quot;&gt;&lt;/a&gt;&amp;nbsp;
-  &lt;a href=&quot;https://energy.worldmonitor.app&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Energy_Variant-energy.worldmonitor.app-eab308?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&quot; alt=&quot;Energy Variant&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://www.npmjs.com/package/worldmonitor&quot;&gt;&lt;img src=&quot;https://img.shields.io/npm/v/worldmonitor?style=for-the-badge&amp;logo=npm&amp;logoColor=white&amp;label=npm%20i%20worldmonitor&amp;color=CB3837&quot; alt=&quot;npm i worldmonitor&quot;&gt;&lt;/a&gt;&amp;nbsp;
-  &lt;a href=&quot;https://www.worldmonitor.app/docs/cli-dashboard&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Terminal_Dashboard-npx%20worldmonitor-CB3837?style=for-the-badge&amp;logo=gnometerminal&amp;logoColor=white&quot; alt=&quot;Terminal dashboard: npx worldmonitor&quot;&gt;&lt;/a&gt;&amp;nbsp;
-  &lt;a href=&quot;https://pypi.org/project/worldmonitor-sdk/&quot;&gt;&lt;img src=&quot;https://img.shields.io/pypi/v/worldmonitor-sdk?style=for-the-badge&amp;logo=pypi&amp;logoColor=white&amp;label=pip%20install%20worldmonitor-sdk&amp;color=3775A9&quot; alt=&quot;pip install worldmonitor-sdk&quot;&gt;&lt;/a&gt;&amp;nbsp;
-  &lt;a href=&quot;https://rubygems.org/gems/worldmonitor&quot;&gt;&lt;img src=&quot;https://img.shields.io/gem/v/worldmonitor?style=for-the-badge&amp;logo=rubygems&amp;logoColor=white&amp;label=gem%20install%20worldmonitor&amp;color=E9573F&quot; alt=&quot;gem install worldmonitor&quot;&gt;&lt;/a&gt;&amp;nbsp;
-  &lt;a href=&quot;https://pkg.go.dev/github.com/koala73/worldmonitor/sdk/go&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/go%20get-sdk%2Fgo-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white&quot; alt=&quot;go get github.com/koala73/worldmonitor/sdk/go&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://www.worldmonitor.app/api/download?platform=windows-exe&quot;&gt;&lt;img src=&quot;htt</pre></details>
+  &lt;img src=&quot;htt</pre><a class="more" href="https://github.com/koala73/worldmonitor#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r18" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#78c9ae">18</span><div class="t"><span class="own">cloudflare /</span><a class="nm2" href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer">security-audit-skill</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#78c9ae">18</span><div class="t"><span class="own">cloudflare /</span><h3 class="nm2"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer">security-audit-skill</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">Cloudflare 開源的 AI 寫程式助手「技能」，讓 agent 對整個程式庫做多階段資安稽核，並在沙箱裡重現漏洞來驗證。是 Cloudflare 內部漏洞挖掘系統的起點。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+849</b></div><div><span class="lb">總星數</span><b>87,623</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
@@ -1264,116 +691,43 @@ security review of this branch against main
 write a threat model file for this repository
 ```
 
-**Run it in a container.** The skill reads code that you may not trust, with an agent that can run commands as you. It works in a normal harness session on your machine, but we expect you to run the agent in a disposable container or VM, for example Docker or Podman (Docker in WSL2 on Windows). This is trivial to port to [Cloudflare Containers](https://developers.cloudflare.com/containers/). Mount the repository read-only, give the agent one writable output directory, allow network access only to your model provider (the kit does not do this by default; see `Network` in [Running in a container](containers/README.md#network)), and do not mount your home directory. See [Running in a container](containers/README.md).
-
-The agent picks the workflow, reads the repository, and tells you what it plans to run, how many agents, how long, and what it will cost. It asks before it starts agents, before it sends public package names to an advisory database, and before it fetches dependency source. Your code goes only to the model provider of your harness.
-
-What you get: a report of security defects, each with the attack path through the code, the impact, a fix, and the verdict of a second, independent check. Questions that only code outside the repository can answer are listed for the owners.
-
-What to expect:
-
-- A full audit of a medium repository takes about 1-2.5 hours and $17-51 at effort `medium`; a small one 20-40 minutes.
-- Findings are strong leads from reading the code, not proof: the default audit runs no code. Confirm them before you act.
-- Two runs find different defects. For important code, let the agent run it twice; it merges both runs into one report.
-
-Needs: a coding agent with sub-agents (OpenCode, Claude Code, Codex, or Pi / oh-my-pi; see the table under Install), Node.js 18 or later, and git.
-
-To install it, give your agent this README and ask it to install the skill (`For agents`, `Install`).
-
-Questions and feedback: security-ai-research@cloudflare.com
-
-To contribute, read [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability in the skill, read [SECURITY.md](SECURITY.md).
-
-## For agents
-
-### Install
-
-Clone the repository:
-
-```bash
-git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill
-```
-
-Copy the skill directory into the skills directory of your harness. Copy it, with links resolved, rather than linking to the clone: a skill that changes during an audit mixes two versions (`plan-units.cjs` warns about a symlink or uncommitted changes).
-
-| Harness | Skills directory |
-|---------|------------------|
-| OpenCode | `~/.config/opencode/skills/` |
-| Claude Code | `~/.claude/skills/` |
-| Codex | `~/.codex/skills/` |
-| Antigravity (`agy`) | `~/.gemini/config/skills/` |
-| Pi / oh-my-pi (`omp`) | `~/.omp/agent/skills/` |
-
-```bash
-SKILLS=~/.config/opencode/skills   # the directory of your harness, from the ta</pre></details>
+**Run it in a container.** The skill reads code that you may not trust, with an agent that can run commands as you. It works in a normal harness session on your machine, but we expect you to run the agent in a disposable container or VM, for example Docker or Podman (Docker in WSL2 on Windows). This is trivial to port to [Cloudflare Containers](https://developers.cloudflare.com/containers/). Mount …</pre><a class="more" href="https://github.com/cloudflare/security-audit-skill#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r19" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#66c6b8">19</span><div class="t"><span class="own">tt-a1i /</span><a class="nm2" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">archify</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#66c6b8">19</span><div class="t"><span class="own">tt-a1i /</span><h3 class="nm2"><a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">archify</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">AI 寫程式助手的技能：把想法、計畫或整個程式庫轉成互動式圖表或一頁說明，支援 10 種圖、架構診斷和 PR 導覽，可用在 Claude Code、Codex、Cursor。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+730</b></div><div><span class="lb">總星數</span><b>110,293</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:89.65%;background:#f1e05a" title="JavaScript 89.7%"></span><span style="width:3.51%;background:#3178c6" title="TypeScript 3.5%"></span><span style="width:2.85%;background:#663399" title="CSS 2.9%"></span><span style="width:1.19%;background:#ff5a03" title="Astro 1.2%"></span><span style="width:1.13%;background:#e34c26" title="HTML 1.1%"></span><span style="width:1.04%;background:#dea584" title="Rust 1.0%"></span><span style="width:0.63%;background:#5b6694" title="其他 0.6%"></span></div><div class="legend"><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>89.7%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>3.5%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>2.9%</em></span><span><i class="dot" style="background:#ff5a03"></i>Astro <em>1.2%</em></span><span><i class="dot" style="background:#e34c26"></i>HTML <em>1.1%</em></span><span><i class="dot" style="background:#dea584"></i>Rust <em>1.0%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.6%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/archify-lockup-dark.svg&quot; /&gt;
-    &lt;img src=&quot;docs/assets/archify-lockup-light.svg&quot; alt=&quot;Archify&quot; width=&quot;440&quot; height=&quot;121&quot; /&gt;
-  &lt;/picture&gt;
-&lt;/p&gt;
-&lt;h3 align=&quot;center&quot;&gt;Turn anything you want to understand, plan, or share into an interactive visual.&lt;/h3&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">Turn anything you want to understand, plan, or share into an interactive visual.
 
-&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;docs/assets/archify-readme-hero.png&quot; alt=&quot;Archify — interactive diagrams&quot; width=&quot;960&quot; /&gt;&lt;/p&gt;
+Official channels： archify.si · GitHubArchify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details →
 
-&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;Official channels：&lt;/strong&gt; &lt;a href=&quot;https://archify.si&quot;&gt;archify.si&lt;/a&gt; · &lt;a href=&quot;https://github.com/tt-a1i/archify&quot;&gt;GitHub&lt;/a&gt;&lt;br/&gt;Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. &lt;a href=&quot;#official-services&quot;&gt;Service details →&lt;/a&gt;&lt;/p&gt;
+Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own.
 
-&lt;p align=&quot;center&quot;&gt;Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own.&lt;/p&gt;
+10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p video · PR/MR walkthroughs
 
-&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p video · PR/MR walkthroughs&lt;/strong&gt;&lt;/p&gt;
+See what the community is creating—and imagine what you could make next.
 
-&lt;p align=&quot;center&quot;&gt;See what the community is creating—and imagine what you could make next.&lt;/p&gt;
+  Live demos  ·
+  Get started  ·
+  Scenario guide  ·
+  Community  ·
+  简体中文  ·
+  日本語  ·
+  한국어
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://archify.si/gallery&quot;&gt;&lt;strong&gt;Live demos&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;#start&quot;&gt;&lt;strong&gt;Get started&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;https://archify.si/guide&quot;&gt;&lt;strong&gt;Scenario guide&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;#community&quot;&gt;&lt;strong&gt;Community&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;./README_ZH.md&quot;&gt;&lt;strong&gt;简体中文&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;./README_JA.md&quot;&gt;&lt;strong&gt;日本語&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;./README_KO.md&quot;&gt;&lt;strong&gt;한국어&lt;/strong&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://trendshift.io/repositories/31352?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-31352&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/31352&quot; alt=&quot;tt-a1i/archify | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/tt-a1i/archify/stargazers&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square&amp;amp;color=E5B650&amp;amp;logo=github&amp;amp;label=Stars&quot; alt=&quot;GitHub stars&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://skills.sh/tt-a1i/archify/archify&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/installs-200K%2B-0EA5E9?style=flat-square&quot; alt=&quot;200K+ installs on skills.sh&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-Apache--2.0-22c55e?style=flat-square&quot; alt=&quot;Apache License 2.0&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;#installation-options&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/works_with-Claude_Code_%7C_Codex_%7C_Cursor_%7C_OpenCode_%7C_Copilot-7C3AED?style=flat-square&quot; alt=&quot;Works with Claude Code, Codex, Cursor, OpenCode, and GitHub Copilot&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;CHANGELOG.md#335--2026-12-06&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/version-3.3.5-0891b2?style=flat-square&quot; alt=&quot;Stable version 3.3.5&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://archify.si/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Website-0891B2?style=for-the-badge&quot; alt=&quot;Archify website&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://discord.gg/6xWMjgCeUq&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;amp;logo=discord&amp;amp;logoColor=white&quot; alt=&quot;Join Archify on Discord&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;#community&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/WeChat-07C160?style=for-the-badge&amp;amp;logo=wechat&amp;amp;logoColor=white&quot; alt=&quot;Archify WeChat group&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;#community&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/QQ-1688D8?style=for-the-badge&amp;amp;logo=qq&amp;amp;logoColor=white&quot; alt=&quot;Archify QQ group&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://x.com/t20000622yy&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Creator_on_X-181717?style=for-the-badge&amp;amp;logo=x&amp;amp;logoColor=white&quot; alt=&quot;Follow the cr</pre></details>
+  &lt;img src=&quot;https://img.shields.io/badge/Creator_on_X-181717?style=for-the-badge&amp;amp;logo=x&amp;amp;logoColor=white&quot; alt=&quot;Follow the cr</pre><a class="more" href="https://github.com/tt-a1i/archify#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r20" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#55c2c3">20</span><div class="t"><span class="own">antoniaci /</span><a class="nm2" href="https://github.com/antoniaci/blackbird" target="_blank" rel="noopener noreferrer">blackbird</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#55c2c3">20</span><div class="t"><span class="own">antoniaci /</span><h3 class="nm2"><a href="https://github.com/antoniaci/blackbird" target="_blank" rel="noopener noreferrer">blackbird</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">OSINT（公開情報）工具：用帳號名稱或 Email 在 600 多個平台上搜尋同名帳號，可匯出 PDF／CSV。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">An OSINT tool to search for accounts by username and email in social networks.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+604</b></div><div><span class="lb">總星數</span><b>11,186</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:99.85%;background:#3572A5" title="Python 99.8%"></span><span style="width:0.15%;background:#5b6694" title="其他 0.2%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>99.8%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.2%</em></span></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme"># Blackbird
 
-&lt;figure&gt;&lt;img src=&quot;./docs/.gitbook/assets/ai-demo.png&quot; alt=&quot;&quot;&gt;&lt;figcaption&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-
 &gt; Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Features include smart filters, polished PDF/CSV exports, and fully automated analysis — all from a single CLI.
-&lt;br&gt;
-
-[![SherlockEyeCover](./docs/.gitbook/assets/sherlockeye_cover.jpg)](https://cutt.ly/frtVNzQQ)
 
 ### Setup
 
@@ -1401,7 +755,7 @@ otinstaller install blackbird
 otinstaller run blackbird -- --username johndoe
 ```
 
-With OTinstaller, use `otinstaller run blackbird -- &lt;options&gt;` in place of `python blackbird.py &lt;options&gt;` in the examples below.
+With OTinstaller, use `otinstaller run blackbird -- ` in place of `python blackbird.py ` in the examples below.
 
 ### Usage
 
@@ -1414,7 +768,7 @@ python blackbird.py --username johndoe
 **Search by email**
 
 ```bash
-python blackbird.py --email johndoe@example.com 
+python blackbird.py --email johndoe@example.com
 ```
 
 **Export results to PDF**
@@ -1424,113 +778,70 @@ python blackbird.py --email  --pdf
 ```
 
 ##  ✨ AI (Free)
-Blackbird integrates an AI engine that analyzes the sites where a username or email is found and returns a behavioral and technical profile of the user — helping you understand more, with less effort.
-
-- No sensitive data is shared — only site names are sent
-
-- Usage is completely free, with a fair daily limit
-
-- AI results are also included in PDF exports (```--pdf```)
-#### Generate an API key:
-```bash
-python blackbird.py --setup-ai
-```
-#### Use it
-```bash
-python blackbird.py --username johndoe --ai
-```
-
-## More
-For more details about the project, visit the &lt;a href=&quot;https://p1ngul1n0.gitbook.io/blackbird/&quot;&gt;Docs&lt;/a&gt;
-
-### Project Developer
-
-[Lucas Antoniaci](https://www.linkedin.com/in/lucas-antoniaci/)
-
-### WhatsMyName
-
-Blackbird is fully integrated with [WhatsMyName](https://github.com/WebBreacher/WhatsMyName) project, witch has 600+ sites to perform accurate reverse username search.
-
-### Sponsors
-
-[![DigitalOcean Referral Badge](https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%203.svg)](https://www.digitalocean.com/?refcode=eae02be1dd10&amp;utm_campaign=Referral_Invite&amp;utm_medium=Referral_Program&amp;utm_source=badge)
-
-### Disclaimer
-
-```
-This or previous program is for Educational purpose ONLY. Do not use it without permission. 
-The usual disclaimer applies, especially the fact that me (P1ngul1n0) is not liable for any 
-damages caused by direct or indirect use of the information or functionality provided by these 
-programs. The author or any Internet provider bears NO responsibility for content or misuse 
-of these programs or any derivatives thereof. By using these programs you accept the fact 
-that any damage (dataloss, system crash, system compromise, etc.) caused by the use of these 
-programs is not P1ngul1n0&#x27;s responsibility.
-```
-</pre></details>
+Blackbird integrates an AI engine that analyzes the sites where a username or email is found and returns a behavioral and technical profile of the user — helping you understan …</pre><a class="more" href="https://github.com/antoniaci/blackbird#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r21" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#4eb9c7">21</span><div class="t"><span class="own">shiyu-coder /</span><a class="nm2" href="https://github.com/shiyu-coder/Kronos" target="_blank" rel="noopener noreferrer">Kronos</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#4eb9c7">21</span><div class="t"><span class="own">shiyu-coder /</span><h3 class="nm2"><a href="https://github.com/shiyu-coder/Kronos" target="_blank" rel="noopener noreferrer">Kronos</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">把金融市場的 K 線當成「語言」來訓練的基礎模型，用於價格與波動預測等任務。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Kronos: A Foundation Model for the Language of Financial Markets</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+352</b></div><div><span class="lb">總星數</span><b>49,264</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:81.91%;background:#3572A5" title="Python 81.9%"></span><span style="width:17.70%;background:#e34c26" title="HTML 17.7%"></span><span style="width:0.39%;background:#5b6694" title="其他 0.4%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>81.9%</em></span><span><i class="dot" style="background:#e34c26"></i>HTML <em>17.7%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.4%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;div align=&quot;center&quot;&gt;
-  &lt;h2&gt;&lt;b&gt;Kronos: A Foundation Model for the Language of Financial Markets &lt;/b&gt;&lt;/h2&gt;
-&lt;/div&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">Kronos: A Foundation Model for the Language of Financial Markets 
 
 
-&lt;div align=&quot;center&quot;&gt;
 
-&lt;/a&gt; 
-&lt;a href=&quot;https://huggingface.co/NeoQuasar&quot;&gt; 
-&lt;img src=&quot;https://img.shields.io/badge/🤗-Hugging_Face-yellow&quot; alt=&quot;Hugging Face&quot;&gt; 
-&lt;/a&gt; 
-&lt;a href=&quot;https://shiyu-coder.github.io/Kronos-demo/&quot;&gt; &lt;img src=&quot;https://img.shields.io/badge/🚀-Live_Demo-brightgreen&quot; alt=&quot;Live Demo&quot;&gt; &lt;/a&gt;
-&lt;a href=&quot;https://github.com/shiyu-coder/Kronos/graphs/commit-activity&quot;&gt; 
-&lt;img src=&quot;https://img.shields.io/github/last-commit/shiyu-coder/Kronos?color=blue&quot; alt=&quot;Last Commit&quot;&gt; 
-&lt;/a&gt; 
-&lt;a href=&quot;https://github.com/shiyu-coder/Kronos/stargazers&quot;&gt; 
-&lt;img src=&quot;https://img.shields.io/github/stars/shiyu-coder/Kronos?color=lightblue&quot; alt=&quot;GitHub Stars&quot;&gt; 
-&lt;/a&gt; 
-&lt;a href=&quot;https://github.com/shiyu-coder/Kronos/network/members&quot;&gt; 
-&lt;img src=&quot;https://img.shields.io/github/forks/shiyu-coder/Kronos?color=yellow&quot; alt=&quot;GitHub Forks&quot;&gt; 
-&lt;/a&gt; 
-&lt;a href=&quot;./LICENSE&quot;&gt; 
-&lt;img src=&quot;https://img.shields.io/github/license/shiyu-coder/Kronos?color=green&quot; alt=&quot;License&quot;&gt; 
-&lt;/a&gt;
 
-&lt;/div&gt;
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;!-- Keep these links. Translations will automatically update with the README. --&gt;
-  &lt;a href=&quot;https://zdoc.app/de/shiyu-coder/Kronos&quot;&gt;Deutsch&lt;/a&gt; | 
-  &lt;a href=&quot;https://zdoc.app/es/shiyu-coder/Kronos&quot;&gt;Español&lt;/a&gt; | 
-  &lt;a href=&quot;https://zdoc.app/fr/shiyu-coder/Kronos&quot;&gt;Français&lt;/a&gt; | 
-  &lt;a href=&quot;https://zdoc.app/ja/shiyu-coder/Kronos&quot;&gt;日本語&lt;/a&gt; | 
-  &lt;a href=&quot;https://zdoc.app/ko/shiyu-coder/Kronos&quot;&gt;한국어&lt;/a&gt; | 
-  &lt;a href=&quot;https://zdoc.app/pt/shiyu-coder/Kronos&quot;&gt;Português&lt;/a&gt; | 
-  &lt;a href=&quot;https://zdoc.app/ru/shiyu-coder/Kronos&quot;&gt;Русский&lt;/a&gt; | 
-  &lt;a href=&quot;https://zdoc.app/zh/shiyu-coder/Kronos&quot;&gt;中文&lt;/a&gt;
-&lt;/div&gt;
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 
-&lt;p align=&quot;center&quot;&gt;
 
-&lt;img src=&quot;./figures/logo.png&quot; width=&quot;100&quot;&gt;
 
-&lt;/p&gt;
+
+
+  
+  Deutsch | 
+  Español | 
+  Français | 
+  日本語 | 
+  한국어 | 
+  Português | 
+  Русский | 
+  中文
+
+
+
+
+
+
+
 
 &gt; Kronos is the **first open-source foundation model** for financial candlesticks (K-lines), 
 &gt; trained on data from over **45 global exchanges**.
 
 
-&lt;/div&gt;
+
 
 ## 📰 News
 *   🚩 **[2025.11.10]** Kronos has been accpeted by AAAI 2026.
 *   🚩 **[2025.08.17]** We have released the scripts for fine-tuning! Check them out to adapt Kronos to your own tasks.
 *   🚩 **[2025.08.02]** Our paper is now available on [arXiv](https://arxiv.org/abs/2508.02739)!
 
-&lt;p align=&quot;center&quot;&gt;
+
 
 ## 📜 Introduction
 
@@ -1538,63 +849,27 @@ programs is not P1ngul1n0&#x27;s responsibility.
 1. A specialized tokenizer first quantizes continuous, multi-dimensional K-line data (OHLCV) into **hierarchical discrete tokens**. 
 2. A large, autoregressive Transformer is then pre-trained on these tokens, enabling it to serve as a unified model for diverse quantitative tasks.
 
-&lt;p align=&quot;center&quot;&gt;
-    &lt;img src=&quot;figures/overview.png&quot; alt=&quot;&quot; align=&quot;center&quot; width=&quot;700px&quot; /&gt;
-&lt;/p&gt;
+
+    
+
 
 ## ✨ Live Demo 
-We have set up a live demo to visualize Kronos&#x27;s forecasting results. The webpage showcases a forecast for the **BTC/USDT** trading pair over the next 24 hours. 
-
-**👉 [Access the Live Demo Here](https://shiyu-coder.github.io/Kronos-demo/)** 
-
-## 📦 Model Zoo 
-We release a family of pre-trained models with varying capacities to suit different computational and application needs. All models are readily accessible from the Hugging Face Hub.
-
-| Model        | Tokenizer                                                                       | Context length | Params  | Open-source                                                               |
-|--------------|---------------------------------------------------------------------------------| -------------- | ------ |---------------------------------------------------------------------------|
-| Kronos-mini  | [Kronos-Tokenizer-2k](https://huggingface.co/NeoQuasar/Kronos-Tokenizer-2k)     | 2048           | 4.1M   </pre></details>
+We have set up a live demo to visualize Kronos&#x27;s forecasting results. The webpage showcases a forecast for the **BTC/USDT** trading pair over the next 24 …</pre><a class="more" href="https://github.com/shiyu-coder/Kronos#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r22" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#4cadc9">22</span><div class="t"><span class="own">paperclipai /</span><a class="nm2" href="https://github.com/paperclipai/paperclip" target="_blank" rel="noopener noreferrer">paperclip</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#4cadc9">22</span><div class="t"><span class="own">paperclipai /</span><h3 class="nm2"><a href="https://github.com/paperclipai/paperclip" target="_blank" rel="noopener noreferrer">paperclip</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">開源的 AI agent 管理平台，讓團隊在工作中分派、追蹤和管理多個 AI agent。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">The open-source app everyone uses to manage agents at work</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+352</b></div><div><span class="lb">總星數</span><b>121,916</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:92.43%;background:#3178c6" title="TypeScript 92.4%"></span><span style="width:3.60%;background:#f1e05a" title="JavaScript 3.6%"></span><span style="width:2.63%;background:#dea584" title="Rust 2.6%"></span><span style="width:1.33%;background:#5b6694" title="其他 1.3%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>92.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>3.6%</em></span><span><i class="dot" style="background:#dea584"></i>Rust <em>2.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;doc/assets/banner.jpg&quot; alt=&quot;Paperclip is the app people use to manage AI agents for work.&quot; width=&quot;720&quot; /&gt;
-&lt;/p&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">Quickstart &amp;middot;
+  Docs &amp;middot;
+  GitHub &amp;middot;
+  Discord &amp;middot;
+  Twitter &amp;middot;
+  Website
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;#quickstart&quot;&gt;&lt;strong&gt;Quickstart&lt;/strong&gt;&lt;/a&gt; &amp;middot;
-  &lt;a href=&quot;https://docs.paperclip.ing&quot;&gt;&lt;strong&gt;Docs&lt;/strong&gt;&lt;/a&gt; &amp;middot;
-  &lt;a href=&quot;https://github.com/paperclipai/paperclip&quot;&gt;&lt;strong&gt;GitHub&lt;/strong&gt;&lt;/a&gt; &amp;middot;
-  &lt;a href=&quot;https://discord.gg/paperclipai&quot;&gt;&lt;strong&gt;Discord&lt;/strong&gt;&lt;/a&gt; &amp;middot;
-  &lt;a href=&quot;https://x.com/papercliping&quot;&gt;&lt;strong&gt;Twitter&lt;/strong&gt;&lt;/a&gt; &amp;middot;
-  &lt;a href=&quot;https://paperclip.ing&quot;&gt;&lt;strong&gt;Website&lt;/strong&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/paperclipai/paperclip/blob/master/LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-MIT-blue&quot; alt=&quot;MIT License&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/paperclipai/paperclip/stargazers&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/stars/paperclipai/paperclip?style=flat&quot; alt=&quot;Stars&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://discord.gg/paperclipai&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/discord-join-7289da&quot; alt=&quot;Discord&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://superagent.sh&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://www.superagent.sh/api/badge/paperclipai/paperclip/shield.svg?theme=dark&amp;accent=teal&amp;variant=scanned&quot; /&gt;&lt;img src=&quot;https://www.superagent.sh/api/badge/paperclipai/paperclip/shield.svg?theme=light&amp;accent=teal&amp;variant=scanned&quot; alt=&quot;Security posture verified by Superagent&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://www.star-history.com/paperclipai/paperclip&quot;&gt;&lt;img src=&quot;https://api.star-history.com/badge?repo=paperclipai/paperclip&quot; alt=&quot;Star History Rank&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;br/&gt;
-
-&lt;div align=&quot;center&quot;&gt;
-  &lt;video src=&quot;https://github.com/user-attachments/assets/773bdfb2-6d1e-4e30-8c5f-3487d5b70c8f&quot; width=&quot;600&quot; controls&gt;&lt;/video&gt;
-&lt;/div&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://paperclip.ing/waitlist/&quot;&gt;&lt;strong&gt;Sign up for the Paperclip Cloud waitlist →&lt;/strong&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;br/&gt;
+  Sign up for the Paperclip Cloud waitlist →
 
 # Paperclip is the app people use to manage AI agents for work.
 
@@ -1614,110 +889,48 @@ It looks like a task manager. Under the hood: org charts, budgets, governance, g
 | **02** | Hire the team   | CEO, CTO, engineers, designers, marketers — any bot, any provider. |
 | **03** | Approve and run | Review strategy. Set budgets. Hit go. Monitor from the dashboard.  |
 
-&lt;br/&gt;
-
-&lt;div align=&quot;center&quot;&gt;
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot; rowspan=&quot;2&quot;&gt;&lt;strong&gt;Works&lt;br/&gt;with&lt;/strong&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot;&gt;&lt;img src=&quot;doc/assets/logos/openclaw.svg&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;OpenClaw&quot; /&gt;&lt;br/&gt;&lt;sub&gt;OpenClaw&lt;/sub&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot;&gt;&lt;img src=&quot;doc/assets/logos/claude.svg&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;Claude Code&quot; /&gt;&lt;br/&gt;&lt;sub&gt;Claude Code&lt;/sub&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot;&gt;&lt;img src=&quot;ui/public/brands/codex-color.svg&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;Codex&quot; /&gt;&lt;br/&gt;&lt;sub&gt;Codex&lt;/sub&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;ui/public/brands/adapters/cursor-dark.svg&quot; /&gt;&lt;img src=&quot;ui/public/brands/adapters/cursor.svg&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;Cursor and Cursor Cloud&quot; /&gt;&lt;/picture&gt;&lt;br/&gt;&lt;sub&gt;Cursor&lt;br/&gt;+ Cloud&lt;/sub&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot;&gt;&lt;img </pre></details>
+    Workswith
+    OpenClaw
+    Claude Code
+    Codex
+    Cursor+ Cloud
+    &lt;img</pre><a class="more" href="https://github.com/paperclipai/paperclip#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r23" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#49a2cb">23</span><div class="t"><span class="own">tashfeenahmed /</span><a class="nm2" href="https://github.com/tashfeenahmed/freellmapi" target="_blank" rel="noopener noreferrer">freellmapi</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#49a2cb">23</span><div class="t"><span class="own">tashfeenahmed /</span><h3 class="nm2"><a href="https://github.com/tashfeenahmed/freellmapi" target="_blank" rel="noopener noreferrer">freellmapi</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">把 87 家 LLM 供應商的免費額度集中到一個 OpenAI 相容的 /v1 介面，會自動挑可用的模型、遇到限流就換下一家。作者註明只供個人實驗。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+340</b></div><div><span class="lb">總星數</span><b>65,568</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:98.65%;background:#3178c6" title="TypeScript 98.6%"></span><span style="width:1.35%;background:#5b6694" title="其他 1.4%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>98.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.4%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;div align=&quot;center&quot;&gt;
-
-# FreeLLMAPI
+<details class="blk"><summary>README 節錄</summary><pre class="readme"># FreeLLMAPI
 
 **10.1 billion tokens per month.  87 free LLM providers. 1,313 free model endpoints. One OpenAI-compatible endpoint.**
 
 Aggregate free tiers from dozens of providers, plus custom OpenAI-compatible chat, embedding, image, and audio endpoints, behind a single `/v1` API. Keys are stored encrypted. A router picks the best available model for each request, falls over to the next provider when one is rate-limited, and tracks per-key usage so you stay under every free-tier cap.
 
-[![CI](https://github.com/tashfeenahmed/freellmapi/actions/workflows/ci.yml/badge.svg)](https://github.com/tashfeenahmed/freellmapi/actions/workflows/ci.yml)
-[![GitHub stars](https://img.shields.io/github/stars/tashfeenahmed/freellmapi?style=flat&amp;logo=github&amp;color=yellow)](https://github.com/tashfeenahmed/freellmapi/stargazers)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
-[![Docker image](https://img.shields.io/badge/ghcr.io-freellmapi-2496ED?logo=docker&amp;logoColor=white)](https://github.com/tashfeenahmed/freellmapi/pkgs/container/freellmapi)
-[![Ask DeepWiki](https://img.shields.io/badge/DeepWiki-Ask-blue)](https://deepwiki.com/tashfeenahmed/freellmapi)
-
 **[freellmapi.co](https://freellmapi.co/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=repository&amp;utm_content=readme_top)** · browse the full catalog: 736 model families, 1,313 free endpoints
 
 **English** · [简体中文](README.zh-cn.md) · [العربية](README.ar.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [廣東話](README.zh-HK.md) · [한국어](README.ko.md) · [O&#x27;zbekcha](README.uz.md) · [Беларуская](README.be.md)
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/tashfeenahmed/freellmapi/releases/latest&quot;&gt;&lt;img src=&quot;repo-assets/badges/macos.svg&quot; height=&quot;48&quot; alt=&quot;Download for macOS&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://apps.microsoft.com/detail/9PBN6G8K2B7F&quot;&gt;&lt;img src=&quot;repo-assets/badges/microsoft-store.svg&quot; height=&quot;48&quot; alt=&quot;Get it from Microsoft Store&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/tashfeenahmed/freellmapi/releases/latest&quot;&gt;&lt;img src=&quot;repo-assets/badges/windows.svg&quot; height=&quot;48&quot; alt=&quot;Download for Windows&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;docs/en/install/01-install.md#docker-compose&quot;&gt;&lt;img src=&quot;repo-assets/badges/docker.svg&quot; height=&quot;48&quot; alt=&quot;Self-host with Docker&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://play.google.com/store/apps/details?id=co.freellmapi.app&quot;&gt;&lt;img src=&quot;repo-assets/badges/play-store.svg&quot; height=&quot;48&quot; alt=&quot;Get it on Google Play&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://apps.apple.com/app/id6804648934&quot;&gt;&lt;img src=&quot;repo-assets/badges/app-store.svg&quot; height=&quot;48&quot; alt=&quot;Download on the App Store&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-![FreeLLMAPI dashboard — Models page with the monthly token budget](repo-assets/github-hero.png)
-
-
 Your router updates its own model catalog from a signed feed: new free models, quota changes, and compatibility fixes land without a `git pull`. Free installs get the monthly snapshot, so a model reaches them 30 days after it joins the live feed; premium routers get it the same day.
 **[Go live at freellmapi.co](https://freellmapi.co/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=premium&amp;utm_content=readme_top#pricing)** ($19/yr, cancel anytime).
-
-&lt;/div&gt;
 
 ---
 
 ## Contents
 
-- [Why this exists](#why-this-exists)
-- [Supported providers](#supported-providers)
-- [Compatible CLIs &amp; coding agents](#compatible-clis--coding-agents)
-- [How it compares](#how-it-compares)
-- [Features](#features)
-- [Quick start](#quick-start)
-- [Desktop app](#desktop-app)
-- [Works with OpenAI-compatible clients](#works-with-openai-compatible-clients)
-- [Languages](#languages)
-- [Premium (live catalog)](#premium-live-catalog)
-- [Using the API](#using-the-api)
-- [Screenshots](#screenshots)
-- [How it works](#how-it-works)
-- [FAQ](#faq)
-- [Limitations](#limitations)
-- [Contributing](#contributing)
-- [Disclaimer](#disclaimer)
-
-**Guides:** [Install &amp; deploy]</pre></details>
+- [Why this exists](#why-this- …</pre><a class="more" href="https://github.com/tashfeenahmed/freellmapi#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r24" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#4796cd">24</span><div class="t"><span class="own">arjun988 /</span><a class="nm2" href="https://github.com/arjun988/blender-skills" target="_blank" rel="noopener noreferrer">blender-skills</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#4796cd">24</span><div class="t"><span class="own">arjun988 /</span><h3 class="nm2"><a href="https://github.com/arjun988/blender-skills" target="_blank" rel="noopener noreferrer">blender-skills</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">95 個 Blender 專用的 AI 技能，透過 MCP 讓 Cursor、Claude Code、Codex 等工具操作 Blender，從粗模一路做到匯出遊戲引擎。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+317</b></div><div><span class="lb">總星數</span><b>7,786</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:97.03%;background:#3178c6" title="TypeScript 97.0%"></span><span style="width:2.67%;background:#663399" title="CSS 2.7%"></span><span style="width:0.30%;background:#5b6694" title="其他 0.3%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>97.0%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>2.7%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">![Blender Skills](assets/Blender.png)
-
-&lt;div align=&quot;center&quot;&gt;
-
-# Blender Skills
+<details class="blk"><summary>README 節錄</summary><pre class="readme"># Blender Skills
 
 **95 Specialized Skills for Blender Artists.**
 **Transform Cursor, Claude Code, Kiro, and Codex into your Senior Technical Art team — not a tutorial bot.**
-
-[![Version](https://img.shields.io/badge/version-1.3.0-blue.svg)](version.json)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-95-orange.svg)](.claude/skills/)
-[![Blender MCP](https://img.shields.io/badge/Blender_MCP-integrated-blueviolet.svg)](docs/BLENDER_MCP_SETUP.md)
-[![Cursor](https://img.shields.io/badge/Cursor-skills-blue.svg)](https://cursor.com)
-[![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-black.svg)](https://docs.anthropic.com/en/docs/claude-code)
-[![Kiro](https://img.shields.io/badge/Kiro-compatible-purple.svg)](https://kiro.dev)
-[![Codex](https://img.shields.io/badge/Codex-compatible-green.svg)](https://openai.com/codex)
-[![Website](https://img.shields.io/badge/website-blender--skills.vercel.app-orange.svg)](https://blender-skills.vercel.app/)
-
-&lt;/div&gt;
 
 ---
 
@@ -1761,153 +974,64 @@ For all installation methods and first steps, see the **[Quick Start Guide](http
 
 ## Skills (95)
 
-95 specialized skills across modeling, production, technical, pipeline, art styles, horror packs, worlds, moods, and gameplay genre direction.
-
-See **[Skills Guide](SKILLS_GUIDE.md)** for the full list, subtype coverage map, decision trees, and workflow combinations.
-
-### Usage Patterns
-
-#### Orchestrated Execution
-
-The **blender-director** skill analyzes your request and routes automatically:
-
-```
-# Hard Surface Asset
-&quot;Build a game-ready sci-fi rifle for Unreal Engine, 3k tris, realistic PBR&quot;
-→ blender-director → hard-surface → uv-workflow → materials → asset-optimization → export-pipeline
-
-# Environment
-&quot;Create a modular horror corridor kit — narrow, flickering fluorescent, Silent Hill feel&quot;
-→ blender-director → horror-style → environment-artist → lighting → export-pipeline
-
-# Character
-&quot;Retopologize this creature sculpt for game animation, 15k triangle budget&quot;
-→ blender-director → retopology → uv-workflow → texture-workflow → rigging
-```
-
-#### Reference Image Matching
-
-Attach a photo or concept art and the agent matches it:
-
-```
-&quot;Match this reference — industrial spaceship, analyze first then build in Blender&quot;
-→ blender-director → reference-image-match
-  → Camera match → Geometry tiers → Materials → Lighting → Screenshot comparison loop
-```
-
-### Skill Categories
-
-| Category | Skills |
-|----------|--------|
-| **Orchestration** | [blender-director](.claude/skills/blender-director/) |
-| **Modeling** | blender-modeler, hard-surface, prop-artist, vehicle-artist, environment-artist, vegetation-artist, character-artist, creature-artist, character-archetypes, [meshy-3d](.claude/skills/meshy-3d/) |
-| **Production** | sculpting, retopology, uv-workflow, materials, texture-workf</pre></details>
+95 specialized skills across modeling, production, technical, pipeline, art styles, horror packs, worlds, moods, and gameplay ge …</pre><a class="more" href="https://github.com/arjun988/blender-skills#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r25" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#458acf">25</span><div class="t"><span class="own">MervinPraison /</span><a class="nm2" href="https://github.com/MervinPraison/PraisonAI" target="_blank" rel="noopener noreferrer">PraisonAI</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#458acf">25</span><div class="t"><span class="own">MervinPraison /</span><h3 class="nm2"><a href="https://github.com/MervinPraison/PraisonAI" target="_blank" rel="noopener noreferrer">PraisonAI</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">開源的 Python AI agent 框架，可以完全離線、跑在自己的電腦上，主打給法規嚴格、資料不能外流的團隊使用。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+312</b></div><div><span class="lb">總星數</span><b>10,472</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:83.99%;background:#3572A5" title="Python 84.0%"></span><span style="width:11.97%;background:#3178c6" title="TypeScript 12.0%"></span><span style="width:2.37%;background:#dea584" title="Rust 2.4%"></span><span style="width:1.67%;background:#5b6694" title="其他 1.7%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>84.0%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>12.0%</em></span><span><i class="dot" style="background:#dea584"></i>Rust <em>2.4%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.7%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;.github/images/logo_dark.png&quot; /&gt;
-    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;.github/images/logo_light.png&quot; /&gt;
-    &lt;img alt=&quot;PraisonAI Logo&quot; src=&quot;.github/images/logo_light.png&quot; width=&quot;250&quot; /&gt;
-  &lt;/picture&gt;
-&lt;/p&gt;
-
-&lt;!-- mcp-name: io.github.MervinPraison/praisonai --&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-&lt;a href=&quot;https://github.com/MervinPraison/PraisonAI&quot;&gt;&lt;img src=&quot;https://static.pepy.tech/badge/PraisonAI&quot; alt=&quot;Total Downloads&quot; /&gt;&lt;/a&gt;
-&lt;a href=&quot;https://github.com/MervinPraison/PraisonAI&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/v/release/MervinPraison/PraisonAI&quot; alt=&quot;Latest Stable Version&quot; /&gt;&lt;/a&gt;
-&lt;a href=&quot;https://github.com/MervinPraison/PraisonAI&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/License-MIT-yellow.svg&quot; alt=&quot;License&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-# PraisonAI
+<details class="blk"><summary>README 節錄</summary><pre class="readme"># PraisonAI
 
 **AI agents that run on your own computers, even fully offline.**
 
 [2M+ downloads](https://pepy.tech/projects/praisonai) · [9.3K stars](https://github.com/MervinPraison/PraisonAI) · [600+ releases in the last year](https://github.com/MervinPraison/PraisonAI/releases) · [80+ contributors](https://github.com/MervinPraison/PraisonAI/graphs/contributors) · MIT
 
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td colspan=&quot;3&quot;&gt;
-&lt;b&gt;Private AI&lt;/b&gt; &lt;i&gt;(early access)&lt;/i&gt;&lt;br /&gt;
-Private AI that earns trust one task at a time. Each task moves to your own AI only after it passes a test. If quality slips, it moves back automatically, and every step is recorded for regulators. For banks, insurers and hospitals.&lt;br /&gt;
-&lt;a href=&quot;https://praison.ai/enterprise/&quot;&gt;&lt;img src=&quot;.github/images/readme/talk-to-us.svg&quot; alt=&quot;Talk to us&quot; width=&quot;168&quot; height=&quot;40&quot; align=&quot;right&quot; /&gt;&lt;/a&gt;
-&lt;a href=&quot;#how-the-handover-works-early-access&quot;&gt;How the handover works&lt;/a&gt; · &lt;a href=&quot;#whats-new&quot;&gt;What&#x27;s new&lt;/a&gt;
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
-&lt;a href=&quot;src/praisonai-agents&quot;&gt;&lt;b&gt;Agents&lt;/b&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;sub&gt;Python agent framework: teams, workflows, memory, tools.&lt;/sub&gt;&lt;br /&gt;
-&lt;code&gt;pip install praisonaiagents&lt;/code&gt;&lt;br /&gt;
-&lt;a href=&quot;#quick-start&quot;&gt;Your first agent&lt;/a&gt;
-&lt;/td&gt;
-&lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
-&lt;a href=&quot;src/praisonai-bot&quot;&gt;&lt;b&gt;Bot&lt;/b&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;sub&gt;Your agent on Telegram, Discord, Slack and WhatsApp, 24/7.&lt;/sub&gt;&lt;br /&gt;
-&lt;code&gt;pip install &quot;praisonai-bot[gateway,bot]&quot;&lt;/code&gt;&lt;br /&gt;
-&lt;code&gt;praisonai-bot onboard&lt;/code&gt;
-&lt;/td&gt;
-&lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
-&lt;a href=&quot;src/praisonai-code&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;sub&gt;An agent in your terminal that reads and edits your code.&lt;/sub&gt;&lt;br /&gt;
-&lt;code&gt;pip install praisonai-code&lt;/code&gt;&lt;br /&gt;
-&lt;code&gt;praisonai-code code&lt;/code&gt;
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td valign=&quot;top&quot;&gt;
-&lt;a href=&quot;src/praisonai-mcp&quot;&gt;&lt;b&gt;MCP&lt;/b&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;sub&gt;Your agents and tools inside Cursor, Claude Desktop and other MCP clients.&lt;/sub&gt;&lt;br /&gt;
-&lt;code&gt;pip install praisonai-mcp&lt;/code&gt;&lt;br /&gt;
-&lt;code&gt;praisonai-mcp connect cursor&lt;/code&gt;
-&lt;/td&gt;
-&lt;td valign=&quot;top&quot;&gt;
-&lt;a href=&quot;src/praisonai-train&quot;&gt;&lt;b&gt;Train&lt;/b&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;sub&gt;Fine-tune an open model on your own GPUs, and train agents on past runs.&lt;/sub&gt;&lt;br /&gt;
-&lt;code&gt;pip install &quot;praisonai-train[llm]&quot;&lt;/code&gt;&lt;br /&gt;
-&lt;code&gt;praisonai-train --help&lt;/code&gt;
-&lt;/td&gt;
-&lt;td valign=&quot;top&quot;&gt;
-&lt;b&gt;All of it&lt;/b&gt;&lt;br /&gt;
-&lt;sub&gt;CLI, bots, dashboard and integrations in one install.&lt;/sub&gt;&lt;br /&gt;
-&lt;code&gt;pip install &quot;praisonai[dashboard]&quot;&lt;/code&gt;&lt;br /&gt;
-&lt;code&gt;praisonai setup&lt;/code&gt;
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
+Private AI (early access)
+Private AI that earns trust one task at a time. Each task moves to your own AI only after it passes a test. If quality slips, it moves back automatically, and every step is recorded for regulators. For banks, insurers and hospitals.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;.github/images/readme/offline-ollama.gif&quot; alt=&quot;A terminal: offline.py creates an Agent with model ollama/llama3.2, the API key is shown as none, and the agent answers why the sky is blue in under three seconds&quot; width=&quot;800&quot; /&gt;
-  &lt;br /&gt;
-  &lt;sub&gt;A real run with &lt;code&gt;pip install praisonai&lt;/code&gt;: a local Llama 3.2 model through Ollama, with no API key set.&lt;/sub&gt;
-&lt;/p&gt;
+How the handover works · What&#x27;s new
 
-## How it fits together
+Agents
+Python agent framework: teams, workflows, memory, tools.
+pip install praisonaiagents
+Your first agent
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;.github/images/readme/architecture-dark.svg&quot; /&gt;
-    &lt;img src=&quot;.github/images/readme/architecture-light.svg&quot; alt=&quot;Chat apps and your tools on the left connect to PraisonAI in the middle: the Agents core wit</pre></details>
+Bot
+Your agent on Telegram, Discord, Slack and WhatsApp, 24/7.
+pip install &quot;praisonai-bot[gateway,bot]&quot;
+praisonai-bot onboard
+
+Code
+An agent in your terminal that reads and edits your code.
+pip install praisonai-code
+praisonai-code code
+
+MCP
+Your agents and tools inside Cursor, Claude Desktop and other MCP clients.
+pip install praisonai-mcp
+praisonai-mcp connect cursor
+
+Train
+Fine-tune an open model on your own GPUs, and train agents on past runs.
+pip install &quot;praisonai-train[llm]&quot;
+praisonai-train --help
+
+All of it
+CLI, bots, dashboard and integrations in one install.
+pip install &quot;praisonai[dashboard]&quot;
+praisonai setup
+
+  A real run with pip install praisonai: a local Llama 3.2 model through Ollama, with no API …</pre><a class="more" href="https://github.com/MervinPraison/PraisonAI#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r26" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#437ed1">26</span><div class="t"><span class="own">zed-industries /</span><a class="nm2" href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener noreferrer">gpui</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#437ed1">26</span><div class="t"><span class="own">zed-industries /</span><h3 class="nm2"><a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener noreferrer">gpui</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">Zed 編輯器團隊做的 Rust GPU 加速 UI 框架，支援 macOS、Windows、Linux 和瀏覽器（WebAssembly）。目前還在 1.0 前。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+310</b></div><div><span class="lb">總星數</span><b>6,699</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:94.41%;background:#dea584" title="Rust 94.4%"></span><span style="width:1.35%;background:#f1e05a" title="JavaScript 1.3%"></span><span style="width:4.24%;background:#5b6694" title="其他 4.2%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>94.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>1.3%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>4.2%</em></span></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme"># GPUI
-
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/zed-industries/gpui/blob/main/LICENSE-APACHE)
-[![Crates.io](https://img.shields.io/crates/v/gpui.svg)](https://crates.io/crates/gpui)
-[![Downloads](https://img.shields.io/crates/d/gpui.svg)](https://crates.io/crates/gpui)
-[![Docs](https://docs.rs/gpui/badge.svg)](https://docs.rs/gpui)
-[![Discord](https://img.shields.io/badge/discord-%23gpui-7389D8.svg?logo=discord&amp;logoColor=ffffff)](https://discord.com/invite/zedindustries)
 
 ## What is GPUI?
 
@@ -1930,56 +1054,14 @@ GPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can in
 
 * **[Get Started Guide](https://gpui.rs/get-started):** Set up your platform toolchain and open your first interactive window.
 * **[Documentation](https://gpui.rs/docs/):** Guides on entities, contexts, views and elements, actions, async, accessibility, and testing.
-* **[GPUI Rust API Docs (`docs.rs`)](https://docs.rs/gpui):** Searchable reference for every GPUI type, trait, and styling method.
-* **[Official Examples](https://github.com/zed-industries/gpui/tree/main/crates/gpui/examples):** Runnable examples covering layout, text input, virtualized lists, custom shaders, menus, and AccessKit (`cargo run -p gpui --example hello_world`).
-
-## Optional Dependency Patches
-
-Some of GPUI&#x27;s transitive dependencies have bugs that are fixed in forks but not in any release GPUI can use yet. GPUI doesn&#x27;t apply these fixes itself, because Cargo ignores `[patch]` sections from dependencies. If you need a fix, add the matching entry to your application&#x27;s root `Cargo.toml`:
-
-```toml
-[patch.crates-io]
-# Linux: limits idle callbacks to about 10 ms per event-loop dispatch, so a flood
-# of them can&#x27;t starve input and display events. Not in any calloop release.
-calloop = { git = &quot;https://github.com/zed-industries/calloop&quot;, rev = &quot;3759371fee14c40066d64777e2a36b6ffcc22590&quot; }
-
-# Linux and other EGL users: returns an error instead of panicking when an EGL call
-# fails but eglGetError reports EGL_SUCCESS, which some drivers do. Not upstream.
-khronos-egl = { git = &quot;https://github.com/zed-industries/khronos-egl&quot;, rev = &quot;42214b36347b108fd9630ca6254b96dde59e04fe&quot; }
-
-# Windows with the `screen-capture` feature, GPUI 0.3.0 and earlier only: fixes
-# monitor names in the screen capture source list. Upstream fixed this in
-# windows-capture 2.x (NiiightmareXD/windows-capture#148), but scap still depends
-# on 1.x. Later GPUI versions don&#x27;t include screen capture.
-windows-capture = { git = &quot;https://github.com/zed-industries/windows-capture.git&quot;, rev = &quot;f0d6c1b6691db75461b732f6d5ff56eed002eeb9&quot; }
-
-# Web with the `multithreaded` feature, GPUI 0.3.0 and earlier only: silences
-# wasm-bindgen&#x27;s &quot;using deprecated parameters for the initialization function&quot;
-# warning that each worker thread logs at startup. Threads work the same without
-# it. Later GPUI v</pre></details>
+* * …</pre><a class="more" href="https://github.com/zed-industries/gpui#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r27" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#4172d2">27</span><div class="t"><span class="own">google-research /</span><a class="nm2" href="https://github.com/google-research/harness2" target="_blank" rel="noopener noreferrer">harness2</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#4172d2">27</span><div class="t"><span class="own">google-research /</span><h3 class="nm2"><a href="https://github.com/google-research/harness2" target="_blank" rel="noopener noreferrer">harness2</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">Google Research 的研究專案：讓 AI agent 遞迴地呼叫、組合其他 agent 來完成開放世界的任務，附帶 JobBench 評測。</div></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+304</b></div><div><span class="lb">總星數</span><b>28,796</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:99.18%;background:#3572A5" title="Python 99.2%"></span><span style="width:0.82%;background:#5b6694" title="其他 0.8%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>99.2%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.8%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;h3 align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/Harness2-wordmark.png&quot; alt=&quot;Harness²&quot; width=&quot;360&quot;&gt;&lt;br&gt;
-  Recursive Agent Harnessing for an Open World
-&lt;/h3&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://arxiv.org/pdf/2610.14224&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Paper-arXiv-EA4335?logo=arxiv&amp;logoColor=white&quot; alt=&quot;Paper&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://harness2.github.io&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Website-harness2.github.io-4285F4?logo=googlechrome&amp;logoColor=white&quot; alt=&quot;Website&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;docs/BENCHMARKS.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Docs-Benchmark%20guides-FBBC04&quot; alt=&quot;Benchmark guides&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/License-Apache%202.0-34A853&quot; alt=&quot;License&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;docs/BENCHMARKS.md#jobbench&quot;&gt;
-    &lt;img src=&quot;assets/harness2-setup.gif&quot; alt=&quot;Install, set up, and run JobBench: uv pip install -e &#x27;.[render]&#x27;, harness2-setup jb, then harness2 --bench jb --k 1 --mode parallel. Click for prerequisites and commands.&quot; width=&quot;640&quot;&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">Recursive Agent Harnessing for an Open World
 
 A **harness** is the system around a model that enables it to act as an agent:
 prompts, tools, memory, skills, orchestration, and more. **Harnessing** is the
@@ -1997,12 +1079,6 @@ connects two levels of recursion while keeping model weights fixed:
   with adopted harnesses and evidence-supported lessons from each task to guide
   future refinement.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;assets/harness2_pipeline.png&quot;&gt;
-    &lt;img src=&quot;assets/harness2_pipeline.png&quot; alt=&quot;Harness² pipeline. Task-level recursion: an agent executor runs the initial harness, a harness editor proposes invariant and domain edits, candidate probes execute them, and a harness composer combines them into the final harness. Harnessing-level recursion: an experience reflector reflects on the step and updates the improvement harness used for the next task.&quot; width=&quot;100%&quot;&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
-
 Across three professional benchmarks and four model–harness configurations, a
 single Harness² step improves GLM-5 and Gemini 3.5 Flash over their base
 harnesses, with gains of up to 11.5 points on WorkBuddy-Bench, 4.5 points on
@@ -2014,42 +1090,15 @@ Codex executors**, and **JobBench, LAB, and WorkBuddy-Bench**.
 
 ## Video overview
 
-https://github.com/user-attachments/assets/76b10548-b14b-4c8f-9aa5-a93662df4d56
-
-## Contents
-
-- [Video overview](#video-overview)
-- [Harness components](#harness-components)
-- [Install](#install)
-- [Run a benchmark](#run-a-benchmark)
-- [Experiments](#experiments)
-- [Web access](#web-access)
-- [Results and resume](#results-and-resume)
-- [Citation](#citation)
-- [Contributing](#contributing)
-- [License](#license)
-- [Disclaimer](#disclaimer)
-
-## Harness components
-
-Harness² exposes eight editable components around the model: **system prompt,
-guardrails, memory, tool guidance, subagents, skills, scripts, and plugins**.
-They control context construction, the tool interface, delegation, and behavior
-inside the tool loop.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;assets/components.png&quot;&gt;
-    &lt;img src=&quot;assets/components.png&quot; alt=&quot;Eight harness components grouped by runtime role: system prompt, guardrails, memory, and skills construct context; tool guidance and scripts define the tool interface; subagents orchestrate delegated work; plugins control middleware.&quot; width</pre></details>
+https://github.com/user-attachments/assets/76 …</pre><a class="more" href="https://github.com/google-research/harness2#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r28" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#3f67d4">28</span><div class="t"><span class="own">spin311 /</span><a class="nm2" href="https://github.com/spin311/epic-free-games-claim" target="_blank" rel="noopener noreferrer">epic-free-games-claim</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#3f67d4">28</span><div class="t"><span class="own">spin311 /</span><h3 class="nm2"><a href="https://github.com/spin311/epic-free-games-claim" target="_blank" rel="noopener noreferrer">epic-free-games-claim</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">瀏覽器擴充功能，定時自動幫你領 Epic、Steam、GOG、IndieGala 和 Prime Gaming 的免費遊戲，支援 Chrome 和 Firefox。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome &amp; Firefox. Free and open source (GPL-3.0).</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+296</b></div><div><span class="lb">總星數</span><b>1,773</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:94.39%;background:#3178c6" title="TypeScript 94.4%"></span><span style="width:2.74%;background:#f1e05a" title="JavaScript 2.7%"></span><span style="width:1.87%;background:#663399" title="CSS 1.9%"></span><span style="width:1.01%;background:#5b6694" title="其他 1.0%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>94.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>2.7%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>1.9%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.0%</em></span></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme"># Free Game Claimer
-
-![Free Game Claimer claims free games from Epic Games, Steam, GOG, Prime Gaming and IndieGala](docs/readme/banner.png)
 
 A browser extension that claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. It checks the stores on a schedule and adds new free games to the accounts you are signed in to.
 
@@ -2067,65 +1116,19 @@ On a phone? On Android it runs in Firefox for Android: install it from the same 
 - Prime Gaming: claims offers and redeems the codes on Amazon Games, Epic Games, GOG, Microsoft Store or Legacy Games. Requires Amazon Prime.
 - Lists current and upcoming free games, filterable by store.
 - List-only mode: checks the stores and lists their free games without claiming any; claim the ones you want from their cards.
-- Keeps codes that could not be redeemed automatically in the popup, ready to copy.
-- Shows sign-in status for each store and explains store errors. Problems can be reported to GitHub from the popup.
-- Available in 11 languages.
-
-&lt;p&gt;
-  &lt;img src=&quot;docs/readme/screenshot-2-settings.png&quot; width=&quot;49%&quot; alt=&quot;Settings: stores and schedule&quot;&gt;
-  &lt;img src=&quot;docs/readme/screenshot-3-prime.png&quot; width=&quot;49%&quot; alt=&quot;Prime Gaming: where each code is redeemed&quot;&gt;
-&lt;/p&gt;
-&lt;p&gt;
-  &lt;img src=&quot;docs/readme/screenshot-4-library.png&quot; width=&quot;49%&quot; alt=&quot;Current and upcoming free games&quot;&gt;
-  &lt;img src=&quot;docs/readme/screenshot-5-pending.png&quot; width=&quot;49%&quot; alt=&quot;Codes waiting for a manual redeem&quot;&gt;
-&lt;/p&gt;
-
-## Setup
-
-1. Sign in to the stores you use, in the same browser.
-2. Open the popup and choose your stores and schedule. Steam and Epic Games are on by default. GOG, IndieGala and Prime Gaming ask for access to their site when you turn them on.
-
-The first claim runs 30 minutes after installation.
-
-It claims while the browser is running. On Android, Firefox is stopped in the background, so the check runs when you open Firefox again. To claim while your computer is off, the browser has to run on a machine that stays on, in a normal window (Epic blocks headless browsers). [vogler/free-games-claimer](https://github.com/vogler/free-games-claimer) is a command-line tool made for servers.
-
-## What it can and can&#x27;t access
-
-It claims with the store accounts you&#x27;re already signed in to, by clicking the same buttons you would.
-
-| Permission | Why |
-|---|---|
-| Steam and Epic Games | To find and claim their free games |
-| Other stores (GOG, IndieGala, Prime Gaming and more) | Only asked for when you turn one on |
-| Tabs | To open a store page in the background and close it after the claim |
-| Scripting | To click the claim button on that page |
-| Alarms | To check on your schedule |
-| Storage | To keep your settings and claimed games |
-| Request headers | To make its own requests to Amazon Luna work |
-
-- It never sees your passwords.
-- It can&#x27;t read other websites.
-- It doesn&#x27;t read your browsing history. Chrome and Edge show that warning for the tabs permission.
-- Your sign-ins, settings and claimed games stay in your browser. There&#x27;s no server and no analytics.
-
-## Privacy
-
-The extension uses your existing browser sessions and never handles passwords. It has no analytics or tracking, and settings stay in your browser.</pre></details>
+- Keeps codes that …</pre><a class="more" href="https://github.com/spin311/epic-free-games-claim#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r29" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#3d5bd6">29</span><div class="t"><span class="own">openai /</span><a class="nm2" href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer">codex</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#3d5bd6">29</span><div class="t"><span class="own">openai /</span><h3 class="nm2"><a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer">codex</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">OpenAI 的 Codex CLI：在終端機裡執行的 AI 寫程式助手，也可以接到 VS Code 等編輯器或桌面版 App 使用。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Lightweight coding agent that runs in your terminal</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+255</b></div><div><span class="lb">總星數</span><b>138,484</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:97.53%;background:#dea584" title="Rust 97.5%"></span><span style="width:1.86%;background:#3572A5" title="Python 1.9%"></span><span style="width:0.62%;background:#5b6694" title="其他 0.6%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>97.5%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>1.9%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.6%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;Codex CLI&lt;/strong&gt; is a coding agent from OpenAI that runs locally on your computer.
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;https://github.com/openai/codex/blob/main/.github/codex-cli-splash.png&quot; alt=&quot;Codex CLI splash&quot; width=&quot;80%&quot; /&gt;
-&lt;/p&gt;
-&lt;/br&gt;
-If you want Codex in your code editor (VS Code, Cursor, Windsurf), &lt;a href=&quot;https://developers.openai.com/codex/ide&quot;&gt;install in your IDE.&lt;/a&gt;
-&lt;/br&gt;If you want the desktop app experience, run &lt;code&gt;codex app&lt;/code&gt; or visit &lt;a href=&quot;https://chatgpt.com/codex?app-landing-page=true&quot;&gt;the Codex App page&lt;/a&gt;.
-&lt;/br&gt;If you are looking for the &lt;em&gt;cloud-based agent&lt;/em&gt; from OpenAI, &lt;strong&gt;Codex Web&lt;/strong&gt;, go to &lt;a href=&quot;https://chatgpt.com/codex&quot;&gt;chatgpt.com/codex&lt;/a&gt;.&lt;/p&gt;
+<details class="blk"><summary>README 節錄</summary><pre class="readme">Codex CLI is a coding agent from OpenAI that runs locally on your computer.
+
+If you want Codex in your code editor (VS Code, Cursor, Windsurf), install in your IDE.
+If you want the desktop app experience, run codex app or visit the Codex App page.
+If you are looking for the cloud-based agent from OpenAI, Codex Web, go to chatgpt.com/codex.
 
 ---
 
@@ -2169,40 +1172,10 @@ brew install --cask codex
 
 Then simply run `codex` to get started.
 
-&lt;details&gt;
-&lt;summary&gt;You can also go to the &lt;a href=&quot;https://github.com/openai/codex/releases/latest&quot;&gt;latest GitHub Release&lt;/a&gt; and download the appropriate binary for your platform.&lt;/summary&gt;
-
-Each GitHub Release contains many executables, but in practice, you likely want one of these:
-
-- macOS
-  - Apple Silicon/arm64: `codex-aarch64-apple-darwin.tar.gz`
-  - x86_64 (older Mac hardware): `codex-x86_64-apple-darwin.tar.gz`
-- Linux
-  - x86_64: `codex-x86_64-unknown-linux-musl.tar.gz`
-  - arm64: `codex-aarch64-unknown-linux-musl.tar.gz`
-
-Each archive contains a single entry with the platform baked into the name (e.g., `codex-x86_64-unknown-linux-musl`), so you likely want to rename it to `codex` after extracting it.
-
-&lt;/details&gt;
-
-### Using Codex with your ChatGPT plan
-
-Run `codex` and select **Sign in with ChatGPT**. We recommend signing into your ChatGPT account to use Codex as part of your Plus, Pro, Business, Edu, or Enterprise plan. [Learn more about what&#x27;s included in your ChatGPT plan](https://help.openai.com/en/articles/11369540-codex-in-chatgpt).
-
-You can also use Codex with an API key, but this requires [additional setup](https://developers.openai.com/codex/auth#sign-in-with-an-api-key).
-
-## Docs
-
-- [**Codex Documentation**](https://developers.openai.com/codex)
-- [**Contributing**](./docs/contributing.md)
-- [**Installing &amp; building**](./docs/install.md)
-- [**Open source fund**](./docs/open-source-fund.md)
-
-This repository is licensed under the [Apache-2.0 License](LICENSE).
-</pre></details>
+You can also go to the latest GitHub Release and download the a …</pre><a class="more" href="https://github.com/openai/codex#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 <li class="card" id="r30" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#3b4fd8">30</span><div class="t"><span class="own">addyosmani /</span><a class="nm2" href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">agent-skills</a><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
+<div class="ch"><span class="rk" style="color:#3b4fd8">30</span><div class="t"><span class="own">addyosmani /</span><h3 class="nm2"><a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">agent-skills</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">Addy Osmani 整理的 AI 寫程式助手技能包，把資深工程師從規劃、實作、測試到上線的流程和品質關卡打包成 agent 照著做的步驟。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Production-grade engineering skills for AI coding agents.</p></div>
 <div class="nums"><div><span class="lb">今日增星</span><b class="up">+237</b></div><div><span class="lb">總星數</span><b>124,761</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
@@ -2212,10 +1185,6 @@ This repository is licensed under the [Apache-2.0 License](LICENSE).
 **Production-grade engineering skills for AI coding agents.**
 
 Skills encode the workflows, quality gates, and best practices that senior engineers use when building software. These ones are packaged so AI agents follow them consistently across every phase of development.
-
-&lt;a href=&quot;https://trendshift.io/repositories/25200&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/25200&quot; alt=&quot;addyosmani%2Fagent-skills | Trendshift&quot; style=&quot;width: 250px; height: 55px;&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-
-![Addy&#x27;s Agent Skills](https://addyosmani.com/assets/images/addys-agent-skills.jpg)
 
 ```
   DEFINE          PLAN           BUILD          VERIFY         REVIEW          SHIP
@@ -2241,49 +1210,7 @@ Skills encode the workflows, quality gates, and best practices that senior engin
 | Set the quality bar | `/constraints` | Decide it once, enforce it everywhere |
 | Review before merge | `/review` | Improve code health |
 | Audit web performance | `/webperf` | Measure before you optimize |
-| Audit accessibility | `/a11y` | Automation is a smoke test; manual verification completes the audit |
-| Simplify the code | `/code-simplify` | Clarity over cleverness |
-| Ship to production | `/ship` | Faster is safer |
-
-In Claude Code these install as plugin commands. Where a built-in command has the same name, as `/review` does, use the namespaced form: `/agent-skills:review`.
-
-Want fewer manual steps once the spec exists? **`/build auto`** generates the plan and implements every task in a single approved pass — you approve the plan once, then it runs autonomously. It removes the human stepping *between* tasks, not the verification: every task is still test-driven and committed individually, and it pauses on failures or risky steps.
-
-Skills also activate automatically based on what you&#x27;re doing — designing an API triggers `api-and-interface-design`, building UI triggers `frontend-ui-engineering`, and so on.
-
----
-
-## Quick Start
-
-**Fastest path — any agent, one command.** The open [skills CLI](https://github.com/vercel-labs/skills) installs into 70+ agents (Claude Code, Cursor, Codex, Copilot, Cline, and more):
-
-```bash
-npx skills add addyosmani/agent-skills            # install all 26 skills
-npx skills add addyosmani/agent-skills --list     # browse before installing
-```
-
-Or grab individual skills:
-
-```bash
-npx skills add addyosmani/agent-skills --skill code-review-and-quality   # five-axis review before merge
-npx skills add addyosmani/agent-skills --skill interview-me              # requirements interrogation, one question at a time
-npx skills add addyosmani/agent-skills --skill test-driven-development   # red-green-refactor, enforced
-```
-
-Prefer a native integration? Pick your tool below.
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Claude Code (recommended)&lt;/b&gt;&lt;/summary&gt;
-
-**Marketplace install:**
-
-```
-/plugin marketplace add addyosmani/agent-skills
-/plugin install agent-skills@addy-agent-skills
-```
-
-&gt; **SSH errors?** The marketplace clones repos via SSH. If you don&#x27;t have SSH keys set up on GitHub, either [add your SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) or use the full HTTPS URL to force HTTPS cloning during the marketplace-add step:
-&gt;</pre></details>
+| Audit accessibility | `/a11y` | Automation is a smoke test; manual ve …</pre><a class="more" href="https://github.com/addyosmani/agent-skills#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
 </li>
 </ol></section>
 <section class="chart"><h2>近 30 天上榜最多</h2><div class="scroll"><table><thead><tr><th>專案</th><th class="hide-sm">語言</th><th class="num">天數</th><th class="num">最佳</th><th>排名變化</th></tr></thead><tbody>
@@ -2298,11 +1225,11 @@ Prefer a native integration? Pick your tool below.
 <tr><td><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">KeygraphHQ/shannon</a></td><td class="hide-sm">TypeScript</td><td class="num">1</td><td class="num">#9</td><td></td></tr>
 <tr><td><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a></td><td class="hide-sm">Python</td><td class="num">1</td><td class="num">#10</td><td></td></tr>
 </tbody></table></div></section>
-<footer>資料來源 github.com/trending · 每天 08:00 更新 · 產生時間 2026-12-15 06:39</footer>
+<footer>資料來源 github.com/trending · 每天 08:00 更新 · 產生時間 2026-12-15 07:10</footer>
 </div><script>
 {const chips=document.querySelectorAll('.chip');
 chips.forEach(c=>c.addEventListener('click',()=>{
-chips.forEach(x=>x.classList.remove('on'));c.classList.add('on');
+chips.forEach(x=>{x.classList.remove('on');x.setAttribute('aria-pressed','false')});c.classList.add('on');c.setAttribute('aria-pressed','true');
 const v=c.dataset.lang;
 document.querySelectorAll('li.card').forEach(li=>{li.hidden=!(v==='*'||li.dataset.lang===v)});}));}
 </script></body></html>
