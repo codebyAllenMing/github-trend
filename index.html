@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GitHub Trending 每日排行 2026-12-15｜今日熱門開源專案</title>
 <meta name="description" content="2026-12-15 GitHub Trending 熱門開源專案 30 個：hyperframes、context-mode、libredesk 等，附中文摘要、今日新增星數與使用語言比例。">
-<meta name="theme-color" content="#0b1433">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#12151c" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1433'/%3E%3Crect x='6' y='18' width='5' height='8' rx='1' fill='%234fc1c6'/%3E%3Crect x='13.5' y='12' width='5' height='14' rx='1' fill='%23f7e463'/%3E%3Crect x='21' y='6' width='5' height='20' rx='1' fill='%23e8452c'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GitHub Trending 每日排行">
@@ -14,165 +14,116 @@
 <link rel="canonical" href="https://github-trend.allenmingstudio.com/">
 <meta property="og:url" content="https://github-trend.allenmingstudio.com/">
 <script type="speculationrules">{"prefetch": [{"source": "list", "urls": ["archive.html"], "eagerness": "moderate"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;600&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Sans:wght@400;600&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#0b1433;--panel:#121c44;--panel2:#18245a;--ink:#eef1fb;--muted:#9ba5cc;
---line:#26326a;--c1:#3b4fd8;--c2:#4fc1c6;--c3:#f7e463;--c4:#e8452c}
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f7f9,#12151c);--ink:light-dark(#161a22,#e8ebf0);--muted:light-dark(#596070,#9aa3b2);
+--line:light-dark(#dde1e7,#2a303b);--soft:light-dark(#eceff3,#1a1f28);
+--gold:light-dark(#8f6000,#e3b341);--up:light-dark(#1a7f37,#3fb950);--down:light-dark(#b4463a,#f47067);
+--link:light-dark(#0b57c2,#6cb6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);overflow-x:clip;
-font:16px/1.55 "Red Hat Text","PingFang TC","Noto Sans TC",-apple-system,"Segoe UI",sans-serif}
+font:16px/1.6 "IBM Plex Sans","PingFang TC","Noto Sans TC",-apple-system,"Segoe UI",sans-serif}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:860px;margin:0 auto;padding:0 20px}
-h1,h2,.fig b,.rk,.n{font-family:"Red Hat Display","PingFang TC","Noto Sans TC",sans-serif}
-header{padding:26px 0 8px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px}
-.top a{color:var(--ink)}.top a:hover{color:var(--c3)}
-.days{display:flex;gap:16px}
-h1{font-size:clamp(30px,5vw,50px);line-height:1.05;font-weight:800;margin:18px 0 8px;overflow-wrap:anywhere}
-.lede{color:var(--muted);margin:0 0 20px;max-width:70ch}
-.lede b{color:var(--ink);font-weight:600}
-.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);
-border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:22px}
-.fig{background:var(--panel);padding:14px 16px}
-.fig b{display:block;font-size:clamp(22px,3vw,30px);font-weight:700;line-height:1.1}
-.fig span{color:var(--muted);font-size:13px}
-.fig.hot b{color:var(--c3)}
-.run{font-size:13px;color:var(--muted);margin:-8px 0 18px}
-.run .warn,.run .failed{color:var(--c4)}
-.err{color:var(--c4);font-size:13px;margin:-10px 0 18px;white-space:pre-wrap;overflow-wrap:anywhere}
-.chart{background:var(--panel);border-radius:14px;padding:18px 18px 12px;margin-bottom:34px}
-.chart h2{margin:0 0 12px}
-.bar{display:grid;grid-template-columns:2.2em minmax(0,15em) minmax(0,1fr) 4.6em;gap:10px;align-items:center;
-padding:4px 0;font-size:14px}
-.bar:hover .nm{color:var(--c3)}
-.bar .rk{color:var(--muted);text-align:right;font-weight:700}
-.bar .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bar .tr{height:14px;border-radius:7px;background:var(--panel2);overflow:hidden}
-.bar .fl{height:100%;border-radius:7px}
-.bar .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
-.note{color:var(--muted);font-size:13px;margin:8px 0 0}
-.stack{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:2px;margin:6px 0 8px}
-.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
-.legend em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
-b.one{font-weight:600}
-a.more{display:inline-block;margin-top:8px;font-size:14px;color:var(--c2)}a.more:hover{color:var(--c3)}
-.tag.sup{background:var(--panel2);color:var(--c2);border:1px solid var(--c2)}
-.stack span{display:block;height:100%}
-h2{font-size:22px;font-weight:700;margin:0 0 14px}
-.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.head h2{margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font:inherit;font-size:14px;color:var(--ink);background:transparent;border:1px solid var(--line);
-border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}
-.chip:hover{border-color:var(--muted)}
-.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip:focus-visible{outline:2px solid var(--c3);outline-offset:2px}
-.grid{list-style:none;padding:0;margin:0 0 40px;display:flex;flex-direction:column;gap:16px}
-.card{background:var(--panel);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px}
-.card:target{outline:2px solid var(--c3)}
-.ch{display:flex;gap:14px;align-items:flex-start}
-.ch .rk{font-size:30px;font-weight:800;line-height:1;min-width:1.3em}
-.ch .t{flex:1}
-.own{color:var(--muted);font-size:14px;display:block}
-.nm2{font-size:19px;font-weight:600;line-height:1.25;overflow-wrap:anywhere;margin:0}
-.nm2 a:hover{color:var(--c3)}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
-.tag{font-size:12px;font-weight:600;border-radius:6px;padding:1px 8px}
-.tag.new{background:#c93a22;color:#fff}
-.tag.hot{background:var(--c3);color:#231d00}
-.blk{background:var(--panel2);border-radius:10px;padding:10px 14px}
-.lb{display:block;color:var(--muted);font-size:13px;margin-bottom:2px}
-.summary{font-size:16px;line-height:1.6}
-.desc{margin:0;color:#c3c9e4;font-size:14px}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-radius:10px;overflow:hidden}
-.nums div{background:var(--panel2);padding:8px 12px}
-.nums b{font-family:"Red Hat Display","PingFang TC",sans-serif;font-weight:700;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
-.nums b.up{color:var(--c3)}
-.stats{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;color:var(--muted);font-size:14px;
-font-variant-numeric:tabular-nums;margin-top:auto}
-.stats .up{color:var(--ink);font-weight:600}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
-details summary{cursor:pointer;color:var(--muted);font-size:14px;min-height:24px}
-details summary:hover{color:var(--ink)}
-pre.readme{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.5;max-height:320px;overflow:auto;
-background:var(--bg);padding:12px;border-radius:8px;margin:8px 0 0;color:#c9cfe8}
-svg.spark{vertical-align:middle;overflow:visible}
-svg.spark polyline{fill:none;stroke:var(--c2);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-svg.spark circle{fill:var(--c3)}
-svg.spark line.base{stroke:var(--line);stroke-width:1;stroke-dasharray:2 3}
-.scroll{overflow-x:auto}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.num{font-family:"Big Shoulders Display","IBM Plex Sans",sans-serif;font-weight:800;line-height:.9;font-variant-numeric:tabular-nums}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:22px 0 0;font-size:14px;color:var(--muted)}
+header b{color:var(--ink);font-weight:600}
+header nav{display:flex;gap:18px}
+header nav a:hover{color:var(--ink)}
+.date{margin:28px 0 4px;font-size:clamp(56px,11vw,104px);letter-spacing:-.01em}
+.sub{margin:0 0 30px;color:var(--muted)}
+.sub .warn{color:var(--down)}
+.top1{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 26px;padding:26px 0 30px;border-top:3px solid var(--ink);border-bottom:1px solid var(--line)}
+.top1 .rk{font-size:clamp(120px,22vw,190px);grid-row:span 4;margin-top:-6px}
+.top1 .who{font-size:14px;color:var(--muted)}
+.top1 h2{margin:0;font-size:clamp(28px,5vw,40px);line-height:1.1;overflow-wrap:anywhere}
+.top1 .sum{font-size:18px;margin:8px 0 0;max-width:38em}
+.top1 .stars{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;margin-top:12px}
+.top1 .stars .num{font-size:44px;color:var(--gold)}
+.top1 .stars span{color:var(--muted);font-size:14px}
+.filter{display:flex;flex-wrap:wrap;gap:4px 14px;margin:22px 0 6px;font-size:14px;color:var(--muted)}
+.filter button{font:inherit;color:var(--muted);background:none;border:0;padding:6px 0;min-height:36px;cursor:pointer;border-bottom:2px solid transparent}
+.filter button:hover{color:var(--ink)}
+.filter button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
+ol.chart{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:4.2rem minmax(0,1fr) auto;gap:0 18px;padding:20px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+.row:target{background:var(--soft)}
+.rk{font-size:48px;text-align:right}
+.mv{display:block;text-align:right;font-size:12px;font-weight:600;margin-top:6px;letter-spacing:.02em}
+.mv.up,.mv.new{color:var(--up)}.mv.down{color:var(--down)}.mv.same{color:var(--muted)}
+.name{margin:0;font-size:20px;line-height:1.3;font-weight:600;overflow-wrap:anywhere}
+.name a:hover{color:var(--link)}
+.who{font-size:14px;color:var(--muted)}
+.who .streak{color:var(--up);font-weight:600}
+.sum{margin:6px 0 0;max-width:40em}
+.sum.raw{color:var(--muted)}
+.right{text-align:right;white-space:nowrap}
+.right .num{font-size:30px;color:var(--gold)}
+.right small{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.langs{margin-top:12px;max-width:40em}
+.bar{display:flex;height:6px;border-radius:3px;overflow:hidden;gap:2px;background:var(--soft)}
+.bar span{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:6px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+details{margin-top:10px;max-width:40em}
+summary{cursor:pointer;color:var(--muted);font-size:14px;list-style-position:inside;width:fit-content}
+summary:hover{color:var(--ink)}
+.more{padding:10px 0 4px;font-size:15px}
+.more p{margin:0 0 10px}
+.more .lb{color:var(--muted);font-size:13px;display:block}
+pre.readme{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.55 "IBM Plex Sans","PingFang TC",sans-serif;
+max-height:300px;overflow:auto;background:var(--soft);padding:12px 14px;border-radius:6px;margin:4px 0 8px}
+.more a{color:var(--link)}
+.more a:hover{text-decoration:underline}
+.split{margin:44px 0 0;padding-top:16px;border-top:3px solid var(--ink)}
+.split h2,.sec h2{margin:0;font-size:22px}
+.split p,.sec p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.sec{margin-top:56px;padding-top:16px;border-top:3px solid var(--ink)}
+.heat{margin-top:16px}
+.heat a{display:grid;grid-template-columns:2rem minmax(0,13rem) minmax(0,1fr) 4.5rem;gap:12px;align-items:center;padding:3px 0;font-size:14px}
+.heat a:hover .n{color:var(--link)}
+.heat .r{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.heat .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.heat .t{height:10px;background:var(--soft);border-radius:2px;overflow:hidden}
+.heat .t span{display:block;height:100%;background:var(--gold)}
+.heat .s{text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
 th{color:var(--muted);font-weight:400;font-size:13px}
-td.num{text-align:right;font-variant-numeric:tabular-nums}
-td a:hover{color:var(--c3)}
-.empty{color:var(--muted);padding:30px 0}
-footer{color:var(--muted);font-size:13px;padding:30px 0 50px}
-ul.archive{list-style:none;padding:0;margin:0 0 40px}
-ul.archive li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;flex-wrap:wrap}
-ul.archive a{font-weight:600}ul.archive a:hover{color:var(--c3)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td a:hover{color:var(--link)}
+svg.spark{vertical-align:middle;overflow:visible}
+svg.spark polyline{fill:none;stroke:var(--up);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+svg.spark circle{fill:var(--up)}
+svg.spark line.base{stroke:var(--line);stroke-width:1;stroke-dasharray:2 3}
+.empty{color:var(--muted);padding:40px 0}
+footer{color:var(--muted);font-size:13px;padding:40px 0 56px}
+ul.archive{list-style:none;padding:0;margin:20px 0 40px}
+ul.archive li{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+ul.archive a{font-weight:600}ul.archive a:hover{color:var(--link)}
 ul.archive span{color:var(--muted)}
-@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}
-.bar{grid-template-columns:1.8em minmax(0,1fr) 4.2em;row-gap:2px}.bar .tr{grid-column:2/4;grid-row:2}
-.bar .n{grid-column:3;grid-row:1}.hide-sm{display:none}}
+@media(max-width:640px){
+.row{grid-template-columns:3rem minmax(0,1fr);gap:0 14px}
+.rk{font-size:38px}
+.right{grid-column:2;text-align:left;margin-top:8px;display:flex;gap:12px;align-items:baseline}
+.right .num{font-size:24px}.right small{margin:0}
+.top1{grid-template-columns:minmax(0,1fr)}.top1 .rk{grid-row:auto;font-size:110px}
+.heat a{grid-template-columns:1.6rem minmax(0,1fr) 4rem}.heat .t{grid-column:2/4;grid-row:2}
+.hide-sm{display:none}}
+@media(prefers-reduced-motion:no-preference){.row:target{transition:background .6s}}
 </style></head><body>
-<div class="wrap"><header>
-<div class="top"><span>GitHub Trending · 2026 年 12 月 15 日（二）</span><nav class="days"><a href="archive.html">歷史</a></nav></div>
-<h1>Hentai-Park 今天多了 3,388 顆星</h1>
-<p class="lede"><b>twobirdsfly/Hentai-Park</b>：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls。排行第 1 名是 <b>heygen-com/hyperframes</b>（+1,923）</p>
-<div class="figs"><div class="fig"><b>30</b><span>個專案上榜</span></div><div class="fig hot"><b>30</b><span>個新上榜</span></div><div class="fig"><b>21,960</b><span>今日新增星數合計</span></div><div class="fig"><b>TypeScript</b><span>最多的語言（8 個）</span></div></div>
-<div class="run">資料抓取時間 06:15 · <span class="warn">完成，有警告</span></div>
-<div class="err">GitHub API rate limit exhausted (reset=1797287419)；略過剩下 3 個語言組成</div>
-</header>
-<section class="chart"><h2>今日新增星數</h2>
-<a class="bar" href="#r1"><span class="rk">1</span><span class="nm">heygen-com/hyperframes</span><span class="tr"><span class="fl" style="display:block;width:56.8%;background:#c5da80"></span></span><span class="n">+1,923</span></a>
-<a class="bar" href="#r2"><span class="rk">2</span><span class="nm">mksglu/context-mode</span><span class="tr"><span class="fl" style="display:block;width:45.0%;background:#8acda3"></span></span><span class="n">+1,524</span></a>
-<a class="bar" href="#r3"><span class="rk">3</span><span class="nm">abhinavxd/libredesk</span><span class="tr"><span class="fl" style="display:block;width:22.8%;background:#499dcc"></span></span><span class="n">+773</span></a>
-<a class="bar" href="#r4"><span class="rk">4</span><span class="nm">horizon-rust/horizon</span><span class="tr"><span class="fl" style="display:block;width:3.9%;background:#3d5cd6"></span></span><span class="n">+131</span></a>
-<a class="bar" href="#r5"><span class="rk">5</span><span class="nm">openai/skills</span><span class="tr"><span class="fl" style="display:block;width:5.5%;background:#3e62d5"></span></span><span class="n">+185</span></a>
-<a class="bar" href="#r6"><span class="rk">6</span><span class="nm">Alishahryar1/free-claude-code</span><span class="tr"><span class="fl" style="display:block;width:14.8%;background:#4481d0"></span></span><span class="n">+500</span></a>
-<a class="bar" href="#r7"><span class="rk">7</span><span class="nm">twobirdsfly/Hentai-Park</span><span class="tr"><span class="fl" style="display:block;width:100.0%;background:#e8452c"></span></span><span class="n">+3,388</span></a>
-<a class="bar" href="#r8"><span class="rk">8</span><span class="nm">AlexsJones/llmfit</span><span class="tr"><span class="fl" style="display:block;width:16.3%;background:#4587cf"></span></span><span class="n">+553</span></a>
-<a class="bar" href="#r9"><span class="rk">9</span><span class="nm">KeygraphHQ/shannon</span><span class="tr"><span class="fl" style="display:block;width:19.8%;background:#4793cd"></span></span><span class="n">+672</span></a>
-<a class="bar" href="#r10"><span class="rk">10</span><span class="nm">NousResearch/hermes-agent</span><span class="tr"><span class="fl" style="display:block;width:20.0%;background:#4793cd"></span></span><span class="n">+676</span></a>
-<a class="bar" href="#r11"><span class="rk">11</span><span class="nm">qbittorrent/qBittorrent</span><span class="tr"><span class="fl" style="display:block;width:3.2%;background:#3d5ad6"></span></span><span class="n">+110</span></a>
-<a class="bar" href="#r12"><span class="rk">12</span><span class="nm">openai/openai-cookbook</span><span class="tr"><span class="fl" style="display:block;width:2.1%;background:#3c56d7"></span></span><span class="n">+70</span></a>
-<a class="bar" href="#r13"><span class="rk">13</span><span class="nm">Genymobile/scrcpy</span><span class="tr"><span class="fl" style="display:block;width:9.1%;background:#406ed3"></span></span><span class="n">+310</span></a>
-<a class="bar" href="#r14"><span class="rk">14</span><span class="nm">Ray-lea/Argus</span><span class="tr"><span class="fl" style="display:block;width:60.4%;background:#d8dd76"></span></span><span class="n">+2,047</span></a>
-<a class="bar" href="#r15"><span class="rk">15</span><span class="nm">DietrichGebert/ponytail</span><span class="tr"><span class="fl" style="display:block;width:49.9%;background:#a3d295"></span></span><span class="n">+1,692</span></a>
-<a class="bar" href="#r16"><span class="rk">16</span><span class="nm">BaaRai/ARTEX</span><span class="tr"><span class="fl" style="display:block;width:38.3%;background:#68c6b7"></span></span><span class="n">+1,296</span></a>
-<a class="bar" href="#r17"><span class="rk">17</span><span class="nm">koala73/worldmonitor</span><span class="tr"><span class="fl" style="display:block;width:25.1%;background:#4aa5ca"></span></span><span class="n">+852</span></a>
-<a class="bar" href="#r18"><span class="rk">18</span><span class="nm">cloudflare/security-audit-skill</span><span class="tr"><span class="fl" style="display:block;width:25.1%;background:#4aa5ca"></span></span><span class="n">+849</span></a>
-<a class="bar" href="#r19"><span class="rk">19</span><span class="nm">tt-a1i/archify</span><span class="tr"><span class="fl" style="display:block;width:21.5%;background:#4899cc"></span></span><span class="n">+730</span></a>
-<a class="bar" href="#r20"><span class="rk">20</span><span class="nm">antoniaci/blackbird</span><span class="tr"><span class="fl" style="display:block;width:17.8%;background:#468cce"></span></span><span class="n">+604</span></a>
-<a class="bar" href="#r21"><span class="rk">21</span><span class="nm">shiyu-coder/Kronos</span><span class="tr"><span class="fl" style="display:block;width:10.4%;background:#4173d2"></span></span><span class="n">+352</span></a>
-<a class="bar" href="#r22"><span class="rk">22</span><span class="nm">paperclipai/paperclip</span><span class="tr"><span class="fl" style="display:block;width:10.4%;background:#4173d2"></span></span><span class="n">+352</span></a>
-<a class="bar" href="#r23"><span class="rk">23</span><span class="nm">tashfeenahmed/freellmapi</span><span class="tr"><span class="fl" style="display:block;width:10.0%;background:#4171d3"></span></span><span class="n">+340</span></a>
-<a class="bar" href="#r24"><span class="rk">24</span><span class="nm">arjun988/blender-skills</span><span class="tr"><span class="fl" style="display:block;width:9.4%;background:#416fd3"></span></span><span class="n">+317</span></a>
-<a class="bar" href="#r25"><span class="rk">25</span><span class="nm">MervinPraison/PraisonAI</span><span class="tr"><span class="fl" style="display:block;width:9.2%;background:#416ed3"></span></span><span class="n">+312</span></a>
-<a class="bar" href="#r26"><span class="rk">26</span><span class="nm">zed-industries/gpui</span><span class="tr"><span class="fl" style="display:block;width:9.1%;background:#406ed3"></span></span><span class="n">+310</span></a>
-<a class="bar" href="#r27"><span class="rk">27</span><span class="nm">google-research/harness2</span><span class="tr"><span class="fl" style="display:block;width:9.0%;background:#406ed3"></span></span><span class="n">+304</span></a>
-<a class="bar" href="#r28"><span class="rk">28</span><span class="nm">spin311/epic-free-games-claim</span><span class="tr"><span class="fl" style="display:block;width:8.7%;background:#406dd3"></span></span><span class="n">+296</span></a>
-<a class="bar" href="#r29"><span class="rk">29</span><span class="nm">openai/codex</span><span class="tr"><span class="fl" style="display:block;width:7.5%;background:#4069d4"></span></span><span class="n">+255</span></a>
-<a class="bar" href="#r30"><span class="rk">30</span><span class="nm">addyosmani/agent-skills</span><span class="tr"><span class="fl" style="display:block;width:7.0%;background:#3f67d4"></span></span><span class="n">+237</span></a>
-<p class="note">依 GitHub Trending 排名排列；點一列跳到該專案。</p></section>
-<section><div class="head"><h2>今日排行</h2><div class="chips" role="group" aria-label="語言篩選"><button class="chip on" aria-pressed="true" data-lang="*">全部 30</button>
-<button class="chip" aria-pressed="false" data-lang="TypeScript">TypeScript 8</button>
-<button class="chip" aria-pressed="false" data-lang="Python">Python 7</button>
-<button class="chip" aria-pressed="false" data-lang="JavaScript">JavaScript 5</button>
-<button class="chip" aria-pressed="false" data-lang="Rust">Rust 5</button>
-<button class="chip" aria-pressed="false" data-lang="Go">Go 2</button>
-<button class="chip" aria-pressed="false" data-lang="C">C 1</button>
-<button class="chip" aria-pressed="false" data-lang="C++">C++ 1</button>
-<button class="chip" aria-pressed="false" data-lang="Jupyter Notebook">Jupyter Notebook 1</button>
-</div></div><ol class="grid">
-<li class="card" id="r1" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#e8452c">1</span><div class="t"><span class="own">heygen-com /</span><h3 class="nm2"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">hyperframes</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">HeyGen 開源的 AI 影片編輯器：用 HTML 寫畫面、直接輸出 MP4，可以剪自己的素材，也能讓 Claude Code、Codex 幫你生成或重做影片。大廠開源加上「用寫網頁的方式做影片」，很受開發者注目。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,923</b></div><div><span class="lb">總星數</span><b>103,954</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:90.79%;background:#3178c6" title="TypeScript 90.8%"></span><span style="width:8.75%;background:#f1e05a" title="JavaScript 8.7%"></span><span style="width:0.47%;background:#5b6694" title="其他 0.5%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>90.8%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>8.7%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.5%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">The open-source AI video editor: create, edit, remake.
+<div class="wrap">
+<header><span><b>GitHub Trending</b> 每日排行</span><nav aria-label="切換日期"><a href="archive.html">歷史</a></nav></header>
+<h1 class="date num">2026.12.15</h1>
+<p class="sub">星期二，GitHub 總榜 13 個專案，另從語言榜補 17 個</p>
+<section class="top1" id="r1" data-lang-row="TypeScript" aria-label="第 1 名">
+<div class="rk num">1</div><div class="who">heygen-com，TypeScript</div>
+<h2><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">hyperframes</a></h2>
+<div class="summary sum">HeyGen 開源的 AI 影片編輯器：用 HTML 寫畫面、直接輸出 MP4，可以剪自己的素材，也能讓 Claude Code、Codex 幫你生成或重做影片。大廠開源加上「用寫網頁的方式做影片」，很受開發者注目。</div>
+<div><div class="stars"><span class="num">+1,923</span><span>今天新增星星，累計 103,954</span><span class="mv new">NEW</span></div><div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:90.79%;background:#3178c6" title="TypeScript 90.8%"></span><span style="width:8.75%;background:#f1e05a" title="JavaScript 8.7%"></span><span style="width:0.47%;background:#8c959f" title="其他 0.5%"></span></div><div class="legend"><span><i style="background:#3178c6"></i>TypeScript 90.8%</span><span><i style="background:#f1e05a"></i>JavaScript 8.7%</span><span><i style="background:#8c959f"></i>其他 0.5%</span></div></div><details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p><span class="lb">README 開頭</span><pre class="readme">The open-source AI video editor: create, edit, remake.
 
 Write HTML. Render video. Built for agents.
 
@@ -190,15 +141,27 @@ Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turnin
 
 ## Four ways to use it
 
-|                                        |</pre><a class="more" href="https://github.com/heygen-com/hyperframes#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
-</li>
-<li class="card" id="r2" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#ea5532">2</span><div class="t"><span class="own">mksglu /</span><h3 class="nm2"><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">給 Claude Code、Codex 等 AI 寫程式助手用的免費本機外掛：把工具執行結果先存進本機 SQLite、只把需要的部分放回對話，大幅節省 context。AI agent 很容易被長輸出塞爆，這個痛點正熱門。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,524</b></div><div><span class="lb">總星數</span><b>40,247</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:83.97%;background:#f1e05a" title="JavaScript 84.0%"></span><span style="width:12.30%;background:#3178c6" title="TypeScript 12.3%"></span><span style="width:3.71%;background:#e34c26" title="HTML 3.7%"></span><span style="width:0.01%;background:#5b6694" title="其他 0.0%"></span></div><div class="legend"><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>84.0%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>12.3%</em></span><span><i class="dot" style="background:#e34c26"></i>HTML <em>3.7%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.0%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># Context Mode
+|                                        |</pre><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details></div>
+</section>
+<div class="filter" role="group" aria-label="依語言篩選"><button aria-pressed="true" data-lang="*">全部</button>
+<button aria-pressed="false" data-lang="TypeScript">TypeScript 8</button>
+<button aria-pressed="false" data-lang="Python">Python 7</button>
+<button aria-pressed="false" data-lang="JavaScript">JavaScript 5</button>
+<button aria-pressed="false" data-lang="Rust">Rust 5</button>
+<button aria-pressed="false" data-lang="Go">Go 2</button>
+<button aria-pressed="false" data-lang="C">C 1</button>
+<button aria-pressed="false" data-lang="C++">C++ 1</button>
+<button aria-pressed="false" data-lang="Jupyter Notebook">Jupyter Notebook 1</button>
+</div>
+<ol class="chart" start="2">
+<li class="row" id="r2" data-lang-row="JavaScript">
+<div><div class="rk num">2</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a></h3>
+<div class="who">mksglu，JavaScript</div>
+<div class="summary sum">給 Claude Code、Codex 等 AI 寫程式助手用的免費本機外掛：把工具執行結果先存進本機 SQLite、只把需要的部分放回對話，大幅節省 context。AI agent 很容易被長輸出塞爆，這個痛點正熱門。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:83.97%;background:#f1e05a" title="JavaScript 84.0%"></span><span style="width:12.30%;background:#3178c6" title="TypeScript 12.3%"></span><span style="width:3.71%;background:#e34c26" title="HTML 3.7%"></span></div><div class="legend"><span><i style="background:#f1e05a"></i>JavaScript 84.0%</span><span><i style="background:#3178c6"></i>TypeScript 12.3%</span><span><i style="background:#e34c26"></i>HTML 3.7%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p><span class="lb">README 開頭</span><pre class="readme"># Context Mode
 
 **A free, local plugin for 11 coding agents. It keeps tool output out of your agent&#x27;s context window and keeps all usage data on your machine. The plugin is free forever.**
 
@@ -211,15 +174,18 @@ Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turnin
 ## Why
 
 A coding agent reads files, runs commands and fetches pages, and every result goes into its context window.
-The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part …</pre><a class="more" href="https://github.com/mksglu/context-mode#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part …</pre><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+1,524</span><small>累計 40,247</small></div>
 </li>
-<li class="card" id="r3" data-lang="Go">
-<div class="ch"><span class="rk" style="color:#eb6637">3</span><div class="t"><span class="own">abhinavxd /</span><h3 class="nm2"><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">libredesk</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">可以自己架設的開源客服系統，單一執行檔就能跑，整合 Email、網站即時聊天和 WhatsApp 到同一個收件匣。定位是 Intercom、Zendesk 的免費替代品。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+773</b></div><div><span class="lb">總星數</span><b>4,903</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:45.60%;background:#00ADD8" title="Go 45.6%"></span><span style="width:26.37%;background:#41b883" title="Vue 26.4%"></span><span style="width:24.17%;background:#f1e05a" title="JavaScript 24.2%"></span><span style="width:1.45%;background:#e34c26" title="HTML 1.4%"></span><span style="width:1.13%;background:#663399" title="CSS 1.1%"></span><span style="width:1.29%;background:#5b6694" title="其他 1.3%"></span></div><div class="legend"><span><i class="dot" style="background:#00ADD8"></i>Go <em>45.6%</em></span><span><i class="dot" style="background:#41b883"></i>Vue <em>26.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>24.2%</em></span><span><i class="dot" style="background:#e34c26"></i>HTML <em>1.4%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>1.1%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.
+<li class="row" id="r3" data-lang-row="Go">
+<div><div class="rk num">3</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">libredesk</a></h3>
+<div class="who">abhinavxd，Go</div>
+<div class="summary sum">可以自己架設的開源客服系統，單一執行檔就能跑，整合 Email、網站即時聊天和 WhatsApp 到同一個收件匣。定位是 Intercom、Zendesk 的免費替代品。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:45.60%;background:#00ADD8" title="Go 45.6%"></span><span style="width:26.37%;background:#41b883" title="Vue 26.4%"></span><span style="width:24.17%;background:#f1e05a" title="JavaScript 24.2%"></span><span style="width:1.45%;background:#e34c26" title="HTML 1.4%"></span><span style="width:1.13%;background:#663399" title="CSS 1.1%"></span><span style="width:1.29%;background:#8c959f" title="其他 1.3%"></span></div><div class="legend"><span><i style="background:#00ADD8"></i>Go 45.6%</span><span><i style="background:#41b883"></i>Vue 26.4%</span><span><i style="background:#f1e05a"></i>JavaScript 24.2%</span><span><i style="background:#e34c26"></i>HTML 1.4%</span><span><i style="background:#663399"></i>CSS 1.1%</span><span><i style="background:#8c959f"></i>其他 1.3%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</p><span class="lb">README 開頭</span><pre class="readme">Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.
 
 Visit [libredesk.io](https://libredesk.io) for more info. Check out the [**live demo**](https://demo.libredesk.io/).
 
@@ -248,15 +214,18 @@ Visit [libredesk.io](https://libredesk.io) for more info. Check out the [**live 
 
 ### Administration and integrations
 
-- **Permissions and SSO:** Create roles with per-ac …</pre><a class="more" href="https://github.com/abhinavxd/libredesk#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+- **Permissions and SSO:** Create roles with per-ac …</pre><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+773</span><small>累計 4,903</small></div>
 </li>
-<li class="card" id="r4" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#ed763d">4</span><div class="t"><span class="own">horizon-rust /</span><h3 class="nm2"><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">用 Rust 從頭重寫的 Minecraft Java 版用戶端，可以直接玩既有的世界和伺服器（需要自己有正版）。重寫經典遊戲、追求效能，一直很吸引人。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Minecraft 26.3 rewritten in Rust.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+131</b></div><div><span class="lb">總星數</span><b>12,793</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:86.27%;background:#dea584" title="Rust 86.3%"></span><span style="width:10.43%;background:#3572A5" title="Python 10.4%"></span><span style="width:2.77%;background:#b07219" title="Java 2.8%"></span><span style="width:0.53%;background:#5b6694" title="其他 0.5%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>86.3%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>10.4%</em></span><span><i class="dot" style="background:#b07219"></i>Java <em>2.8%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.5%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">Minecraft 26.3, rewritten from scratch in Rust.
+<li class="row" id="r4" data-lang-row="Rust">
+<div><div class="rk num">4</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon</a></h3>
+<div class="who">horizon-rust，Rust</div>
+<div class="summary sum">用 Rust 從頭重寫的 Minecraft Java 版用戶端，可以直接玩既有的世界和伺服器（需要自己有正版）。重寫經典遊戲、追求效能，一直很吸引人。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:86.27%;background:#dea584" title="Rust 86.3%"></span><span style="width:10.43%;background:#3572A5" title="Python 10.4%"></span><span style="width:2.77%;background:#b07219" title="Java 2.8%"></span><span style="width:0.53%;background:#8c959f" title="其他 0.5%"></span></div><div class="legend"><span><i style="background:#dea584"></i>Rust 86.3%</span><span><i style="background:#3572A5"></i>Python 10.4%</span><span><i style="background:#b07219"></i>Java 2.8%</span><span><i style="background:#8c959f"></i>其他 0.5%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Minecraft 26.3 rewritten in Rust.</p><span class="lb">README 開頭</span><pre class="readme">Minecraft 26.3, rewritten from scratch in Rust.
   Play on existing worlds and servers.
 
   You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository&#x27;s Releases. Other sources are not Horizon. See official download sources.
@@ -278,15 +247,18 @@ What you get
 
 What you need
 
-- **Your own copy of Minecraft: Java Edition.** Horizon ships no Minecraft files. It builds them from the game you bought, so install version 26.3 and st …</pre><a class="more" href="https://github.com/horizon-rust/horizon#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+- **Your own copy of Minecraft: Java Edition.** Horizon ships no Minecraft files. It builds them from the game you bought, so install version 26.3 and st …</pre><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+131</span><small>累計 12,793</small></div>
 </li>
-<li class="card" id="r5" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#ee8743">5</span><div class="t"><span class="own">openai /</span><h3 class="nm2"><a href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">skills</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">OpenAI 為 Codex 整理的「技能」目錄：把指令、腳本和資源打包成資料夾，讓 AI agent 需要時自己取用。README 已標示停止維護，新內容移到 openai/plugins。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Skills Catalog for Codex</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+185</b></div><div><span class="lb">總星數</span><b>29,824</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:78.13%;background:#3572A5" title="Python 78.1%"></span><span style="width:16.81%;background:#f1e05a" title="JavaScript 16.8%"></span><span style="width:2.17%;background:#89e051" title="Shell 2.2%"></span><span style="width:2.88%;background:#5b6694" title="其他 2.9%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>78.1%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>16.8%</em></span><span><i class="dot" style="background:#89e051"></i>Shell <em>2.2%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>2.9%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; [!IMPORTANT]
+<li class="row" id="r5" data-lang-row="Python">
+<div><div class="rk num">5</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">skills</a></h3>
+<div class="who">openai，Python</div>
+<div class="summary sum">OpenAI 為 Codex 整理的「技能」目錄：把指令、腳本和資源打包成資料夾，讓 AI agent 需要時自己取用。README 已標示停止維護，新內容移到 openai/plugins。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:78.13%;background:#3572A5" title="Python 78.1%"></span><span style="width:16.81%;background:#f1e05a" title="JavaScript 16.8%"></span><span style="width:2.17%;background:#89e051" title="Shell 2.2%"></span><span style="width:2.88%;background:#8c959f" title="其他 2.9%"></span></div><div class="legend"><span><i style="background:#3572A5"></i>Python 78.1%</span><span><i style="background:#f1e05a"></i>JavaScript 16.8%</span><span><i style="background:#89e051"></i>Shell 2.2%</span><span><i style="background:#8c959f"></i>其他 2.9%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Skills Catalog for Codex</p><span class="lb">README 開頭</span><pre class="readme">&gt; [!IMPORTANT]
 &gt; **This repository is deprecated.** For current Codex skill and plugin examples, use the [OpenAI Plugins repository](https://github.com/openai/plugins). If you want to add your own skills to Codex, follow the [Build plugins](https://developers.openai.com/codex/plugins/build) guide, which includes instructions for creating a skill-only plugin.
 
 # Agent Skills
@@ -318,15 +290,18 @@ For experimental skills, specify the skill folder. For example:
 $skill-installer install the create-plan skill from the .experimental folder
 ```
 
-O …</pre><a class="more" href="https://github.com/openai/skills#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+O …</pre><a href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+185</span><small>累計 29,824</small></div>
 </li>
-<li class="card" id="r6" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#f09748">6</span><div class="t"><span class="own">Alishahryar1 /</span><h3 class="nm2"><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">free-claude-code</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">宣稱能讓 Claude Code、Codex、OpenCode 等十多種 AI 寫程式工具免費使用的轉接工具，可在終端機、IDE、手機和瀏覽器操作。「免費用付費 AI 工具」話題性高；使用前請自行確認是否符合各服務條款。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+500</b></div><div><span class="lb">總星數</span><b>79,960</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:95.37%;background:#3572A5" title="Python 95.4%"></span><span style="width:1.87%;background:#f1e05a" title="JavaScript 1.9%"></span><span style="width:1.34%;background:#012456" title="PowerShell 1.3%"></span><span style="width:1.41%;background:#5b6694" title="其他 1.4%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>95.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>1.9%</em></span><span><i class="dot" style="background:#012456"></i>PowerShell <em>1.3%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.4%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">[Quick Start](#quick-start) · [Providers](#choose-a-provider) · [Integrations](#integrations) · [API](#use-the-api-directly) · [Phone](#use-from-your-phone) · [Manage](#manage-your-installation)
+<li class="row" id="r6" data-lang-row="Python">
+<div><div class="rk num">6</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">free-claude-code</a></h3>
+<div class="who">Alishahryar1，Python</div>
+<div class="summary sum">宣稱能讓 Claude Code、Codex、OpenCode 等十多種 AI 寫程式工具免費使用的轉接工具，可在終端機、IDE、手機和瀏覽器操作。「免費用付費 AI 工具」話題性高；使用前請自行確認是否符合各服務條款。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:95.37%;background:#3572A5" title="Python 95.4%"></span><span style="width:1.87%;background:#f1e05a" title="JavaScript 1.9%"></span><span style="width:1.34%;background:#012456" title="PowerShell 1.3%"></span><span style="width:1.41%;background:#8c959f" title="其他 1.4%"></span></div><div class="legend"><span><i style="background:#3572A5"></i>Python 95.4%</span><span><i style="background:#f1e05a"></i>JavaScript 1.9%</span><span><i style="background:#012456"></i>PowerShell 1.3%</span><span><i style="background:#8c959f"></i>其他 1.4%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</p><span class="lb">README 開頭</span><pre class="readme">[Quick Start](#quick-start) · [Providers](#choose-a-provider) · [Integrations](#integrations) · [API](#use-the-api-directly) · [Phone](#use-from-your-phone) · [Manage](#manage-your-installation)
 
   Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.
 
@@ -336,15 +311,18 @@ O …</pre><a class="more" href="https://github.com/openai/skills#readme" target
 - 12 supported harnesses: [Claude Code](https://code.claude.com/docs/en/overview), [Codex](https://github.com/openai/codex), [Pi](https://github.com/earendil-works/pi), [OpenCode](https://github.com/anomalyco/opencode), [Cline](https://github.com/cline/cline), [Hermes](https://github.com/NousResearch/hermes-agent), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [Grok Build](https://github.com/xai-org/grok-build), [Muse Code](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2/), [Aider](https://aider.chat/), [Antigravity CLI](https://antigravity.google/docs/getting-started/), or [VS Code Chat](https://code.visualstudio.com/).
   - Preserved native streaming, tool use, and interleaved thinking for maximum performance.
   - For Claude Code, route [Fable](https://www.anthropic.com/claude/fable), [Opus](https://www.anthropic.com/claude/opus), [Sonnet](https://www.anthropic.com/claude/sonnet), and [Haiku](https://www.anthropic.com/claude/haiku) to supported models.
-- Use any model through any of four APIs: [Anthropic Messages](https://pla …</pre><a class="more" href="https://github.com/Alishahryar1/free-claude-code#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+- Use any model through any of four APIs: [Anthropic Messages](https://pla …</pre><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+500</span><small>累計 79,960</small></div>
 </li>
-<li class="card" id="r7" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#f1a84e">7</span><div class="t"><span class="own">twobirdsfly /</span><h3 class="nm2"><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">Hentai-Park</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">跨平台的成人內容聚合客戶端，整合圖集、影片、小說等多個來源，提供搜尋、排行、訂閱與離線下載。（成人內容）</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+3,388</b></div><div><span class="lb">總星數</span><b>14,849</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:23.30%;background:#3178c6" title="TypeScript 23.3%"></span><span style="width:18.43%;background:#f1e05a" title="JavaScript 18.4%"></span><span style="width:17.41%;background:#dea584" title="Rust 17.4%"></span><span style="width:16.40%;background:#A97BFF" title="Kotlin 16.4%"></span><span style="width:11.16%;background:#F05138" title="Swift 11.2%"></span><span style="width:11.08%;background:#178600" title="C# 11.1%"></span><span style="width:1.61%;background:#663399" title="CSS 1.6%"></span><span style="width:0.61%;background:#5b6694" title="其他 0.6%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>23.3%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>18.4%</em></span><span><i class="dot" style="background:#dea584"></i>Rust <em>17.4%</em></span><span><i class="dot" style="background:#A97BFF"></i>Kotlin <em>16.4%</em></span><span><i class="dot" style="background:#F05138"></i>Swift <em>11.2%</em></span><span><i class="dot" style="background:#178600"></i>C# <em>11.1%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>1.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.6%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">[简体中文](README.md) · [繁體中文](docs/i18n/zh-Hant/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Español](docs/i18n/es/README.md) · [Русский](docs/i18n/ru/README.md) · [العربية](docs/i18n/ar/README.md)
+<li class="row" id="r7" data-lang-row="TypeScript">
+<div><div class="rk num">7</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">Hentai-Park</a></h3>
+<div class="who">twobirdsfly，TypeScript</div>
+<div class="summary sum">跨平台的成人內容聚合客戶端，整合圖集、影片、小說等多個來源，提供搜尋、排行、訂閱與離線下載。（成人內容）</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:23.30%;background:#3178c6" title="TypeScript 23.3%"></span><span style="width:18.43%;background:#f1e05a" title="JavaScript 18.4%"></span><span style="width:17.41%;background:#dea584" title="Rust 17.4%"></span><span style="width:16.40%;background:#A97BFF" title="Kotlin 16.4%"></span><span style="width:11.16%;background:#F05138" title="Swift 11.2%"></span><span style="width:11.08%;background:#178600" title="C# 11.1%"></span><span style="width:1.61%;background:#663399" title="CSS 1.6%"></span><span style="width:0.61%;background:#8c959f" title="其他 0.6%"></span></div><div class="legend"><span><i style="background:#3178c6"></i>TypeScript 23.3%</span><span><i style="background:#f1e05a"></i>JavaScript 18.4%</span><span><i style="background:#dea584"></i>Rust 17.4%</span><span><i style="background:#A97BFF"></i>Kotlin 16.4%</span><span><i style="background:#F05138"></i>Swift 11.2%</span><span><i style="background:#178600"></i>C# 11.1%</span><span><i style="background:#663399"></i>CSS 1.6%</span><span><i style="background:#8c959f"></i>其他 0.6%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p><span class="lb">README 開頭</span><pre class="readme">[简体中文](README.md) · [繁體中文](docs/i18n/zh-Hant/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Español](docs/i18n/es/README.md) · [Русский](docs/i18n/ru/README.md) · [العربية](docs/i18n/ar/README.md)
 
 成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。
 
@@ -388,15 +366,18 @@ https://github.com/user-attachments/assets/165f1524-9084-4437-bebb-fa9e23ebd316
 | 跨站检索 | 按二次元、三次元和媒体类型筛选，多站搜索；粘贴链接或番号直达作品。 |
 | 阅读与观看 | 吃瓜图文与视频；漫画滚动、翻页与双页阅读；视频选集、倍速和续播；小说书签、标注与朗读。 |
 | 收藏与追更 | 分组整理收藏，保留阅读进度，查看新章节，订阅作者、频道与关键词。 |
-| 在 …</pre><a class="more" href="https://github.com/twobirdsfly/Hentai-Park#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+| 在 …</pre><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+3,388</span><small>累計 14,849</small></div>
 </li>
-<li class="card" id="r8" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#f3b854">8</span><div class="t"><span class="own">AlexsJones /</span><h3 class="nm2"><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">llmfit</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">一行指令幫你判斷：自己這台電腦的硬體能跑哪些大型語言模型，涵蓋數百種模型和供應商。想在本機跑 AI 的人越來越多，選模型是第一道門檻。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Hundreds of models &amp; providers. One command to find what runs on your hardware.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+553</b></div><div><span class="lb">總星數</span><b>40,706</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:86.25%;background:#dea584" title="Rust 86.2%"></span><span style="width:7.49%;background:#3572A5" title="Python 7.5%"></span><span style="width:4.58%;background:#f1e05a" title="JavaScript 4.6%"></span><span style="width:1.69%;background:#5b6694" title="其他 1.7%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>86.2%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>7.5%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>4.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.7%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># llmfit
+<li class="row" id="r8" data-lang-row="Rust">
+<div><div class="rk num">8</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">llmfit</a></h3>
+<div class="who">AlexsJones，Rust</div>
+<div class="summary sum">一行指令幫你判斷：自己這台電腦的硬體能跑哪些大型語言模型，涵蓋數百種模型和供應商。想在本機跑 AI 的人越來越多，選模型是第一道門檻。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:86.25%;background:#dea584" title="Rust 86.2%"></span><span style="width:7.49%;background:#3572A5" title="Python 7.5%"></span><span style="width:4.58%;background:#f1e05a" title="JavaScript 4.6%"></span><span style="width:1.69%;background:#8c959f" title="其他 1.7%"></span></div><div class="legend"><span><i style="background:#dea584"></i>Rust 86.2%</span><span><i style="background:#3572A5"></i>Python 7.5%</span><span><i style="background:#f1e05a"></i>JavaScript 4.6%</span><span><i style="background:#8c959f"></i>其他 1.7%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Hundreds of models &amp; providers. One command to find what runs on your hardware.</p><span class="lb">README 開頭</span><pre class="readme"># llmfit
 
   English ·
   中文 ·
@@ -411,15 +392,18 @@ Find out which open-source Large Language Models (LLMs) your hardware can comfor
 
 ## Features
 
-- **Hardware Auto-Detection**: …</pre><a class="more" href="https://github.com/AlexsJones/llmfit#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+- **Hardware Auto-Detection**: …</pre><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+553</span><small>累計 40,706</small></div>
 </li>
-<li class="card" id="r9" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#f4c95a">9</span><div class="t"><span class="own">KeygraphHQ /</span><h3 class="nm2"><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">shannon</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">AI 自動滲透測試工具：讀你的網站和 API 原始碼、找出攻擊路徑，並實際執行攻擊來證明漏洞存在，「沒打進去就不報告」。AI 資安是近期熱門方向。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+672</b></div><div><span class="lb">總星數</span><b>54,016</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:95.00%;background:#3178c6" title="TypeScript 95.0%"></span><span style="width:3.79%;background:#f7e463" title="Handlebars 3.8%"></span><span style="width:1.21%;background:#5b6694" title="其他 1.2%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>95.0%</em></span><span><i class="dot" style="background:#f7e463"></i>Handlebars <em>3.8%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.2%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; [!NOTE]
+<li class="row" id="r9" data-lang-row="TypeScript">
+<div><div class="rk num">9</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">shannon</a></h3>
+<div class="who">KeygraphHQ，TypeScript</div>
+<div class="summary sum">AI 自動滲透測試工具：讀你的網站和 API 原始碼、找出攻擊路徑，並實際執行攻擊來證明漏洞存在，「沒打進去就不報告」。AI 資安是近期熱門方向。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:95.00%;background:#3178c6" title="TypeScript 95.0%"></span><span style="width:3.79%;background:#8250df" title="Handlebars 3.8%"></span><span style="width:1.21%;background:#8c959f" title="其他 1.2%"></span></div><div class="legend"><span><i style="background:#3178c6"></i>TypeScript 95.0%</span><span><i style="background:#8250df"></i>Handlebars 3.8%</span><span><i style="background:#8c959f"></i>其他 1.2%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p><span class="lb">README 開頭</span><pre class="readme">&gt; [!NOTE]
 &gt; **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.
 
 ### Shannon is an autonomous, AI pentester for web applications and APIs.
@@ -458,15 +442,18 @@ The interactive launcher will guide you through setup and your first pentest.
 - [CI/CD Integrations](#cicd-integrations)
   - [GitHub Actions](#github-actions)
 - [Editions](#editions)
-- [Architecture](#ar …</pre><a class="more" href="https://github.com/KeygraphHQ/shannon#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+- [Architecture](#ar …</pre><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+672</span><small>累計 54,016</small></div>
 </li>
-<li class="card" id="r10" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#f6d95f">10</span><div class="t"><span class="own">NousResearch /</span><h3 class="nm2"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">hermes-agent</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">Nous Research 的開源 AI agent，主打「跟著你一起成長」，會累積對使用者的記憶與技能，並有桌面版。來自知名開源模型團隊，關注度一直很高。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">The agent that grows with you</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+676</b></div><div><span class="lb">總星數</span><b>272,251</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:67.68%;background:#3572A5" title="Python 67.7%"></span><span style="width:28.33%;background:#3178c6" title="TypeScript 28.3%"></span><span style="width:1.72%;background:#f1e05a" title="JavaScript 1.7%"></span><span style="width:2.28%;background:#5b6694" title="其他 2.3%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>67.7%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>28.3%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>1.7%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>2.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># Hermes Agent ☤
+<li class="row" id="r10" data-lang-row="Python">
+<div><div class="rk num">10</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">hermes-agent</a></h3>
+<div class="who">NousResearch，Python</div>
+<div class="summary sum">Nous Research 的開源 AI agent，主打「跟著你一起成長」，會累積對使用者的記憶與技能，並有桌面版。來自知名開源模型團隊，關注度一直很高。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:67.68%;background:#3572A5" title="Python 67.7%"></span><span style="width:28.33%;background:#3178c6" title="TypeScript 28.3%"></span><span style="width:1.72%;background:#f1e05a" title="JavaScript 1.7%"></span><span style="width:2.28%;background:#8c959f" title="其他 2.3%"></span></div><div class="legend"><span><i style="background:#3572A5"></i>Python 67.7%</span><span><i style="background:#3178c6"></i>TypeScript 28.3%</span><span><i style="background:#f1e05a"></i>JavaScript 1.7%</span><span><i style="background:#8c959f"></i>其他 2.3%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>The agent that grows with you</p><span class="lb">README 開頭</span><pre class="readme"># Hermes Agent ☤
 
   Hermes Agent | Hermes Desktop
 
@@ -477,15 +464,18 @@ Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenR
 A real terminal interfaceFull TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output.
 Lives where you doTelegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity.
 A closed learning loopAgent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. Honcho dialectic user modeling. Compatible with the agentskills.io open standard.
-Scheduled automationsBuilt-in cron scheduler w …</pre><a class="more" href="https://github.com/NousResearch/hermes-agent#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+Scheduled automationsBuilt-in cron scheduler w …</pre><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+676</span><small>累計 272,251</small></div>
 </li>
-<li class="card" id="r11" data-lang="C++">
-<div class="ch"><span class="rk" style="color:#f1e366">11</span><div class="t"><span class="own">qbittorrent /</span><h3 class="nm2"><a href="https://github.com/qbittorrent/qBittorrent" target="_blank" rel="noopener noreferrer">qBittorrent</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">老牌開源 BitTorrent 下載軟體，用 C++ 和 Qt 寫成，跨平台、無廣告，常被當成 µTorrent 的替代品。長年穩定，偶爾因新版本或功能更新回到榜上。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">qBittorrent BitTorrent client</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+110</b></div><div><span class="lb">總星數</span><b>42,572</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:70.05%;background:#f34b7d" title="C++ 70.0%"></span><span style="width:13.69%;background:#f1e05a" title="JavaScript 13.7%"></span><span style="width:12.70%;background:#e34c26" title="HTML 12.7%"></span><span style="width:1.05%;background:#3572A5" title="Python 1.1%"></span><span style="width:2.50%;background:#5b6694" title="其他 2.5%"></span></div><div class="legend"><span><i class="dot" style="background:#f34b7d"></i>C++ <em>70.0%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>13.7%</em></span><span><i class="dot" style="background:#e34c26"></i>HTML <em>12.7%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>1.1%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>2.5%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># qBittorrent - A BitTorrent client in Qt
+<li class="row" id="r11" data-lang-row="C++">
+<div><div class="rk num">11</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/qbittorrent/qBittorrent" target="_blank" rel="noopener noreferrer">qBittorrent</a></h3>
+<div class="who">qbittorrent，C++</div>
+<div class="summary sum">老牌開源 BitTorrent 下載軟體，用 C++ 和 Qt 寫成，跨平台、無廣告，常被當成 µTorrent 的替代品。長年穩定，偶爾因新版本或功能更新回到榜上。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:70.05%;background:#f34b7d" title="C++ 70.0%"></span><span style="width:13.69%;background:#f1e05a" title="JavaScript 13.7%"></span><span style="width:12.70%;background:#e34c26" title="HTML 12.7%"></span><span style="width:1.05%;background:#3572A5" title="Python 1.1%"></span><span style="width:2.50%;background:#8c959f" title="其他 2.5%"></span></div><div class="legend"><span><i style="background:#f34b7d"></i>C++ 70.0%</span><span><i style="background:#f1e05a"></i>JavaScript 13.7%</span><span><i style="background:#e34c26"></i>HTML 12.7%</span><span><i style="background:#3572A5"></i>Python 1.1%</span><span><i style="background:#8c959f"></i>其他 2.5%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>qBittorrent BitTorrent client</p><span class="lb">README 開頭</span><pre class="readme"># qBittorrent - A BitTorrent client in Qt
 
 qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses
 [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg.
@@ -520,15 +510,18 @@ Refer to the [COPYING] file.
 Starting from v3.3.4 all source tarballs and binaries are signed. \
 The key currently used is 4096R/[5B7CC9A2](https://pgp.mit.edu/pks/lookup?op=get&amp;search=0x6E4A2D025B7CC9A2) with fingerprint `D8F3DA77AAC6741053599C136E4A2D025B7CC9A2`. \
 You can also [download it](https://github.com/qbittorrent/qBittorrent/raw/master/5B7CC9A2.asc). \
-**PREVIOUSLY** the following key was used to sign the v3.3.4 source tarballs and v3.3.4 Windows installer **only**: 4096R/[520EC6F6](https://pgp.mit.edu/pks/lookup?op=get&amp;sear …</pre><a class="more" href="https://github.com/qbittorrent/qBittorrent#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+**PREVIOUSLY** the following key was used to sign the v3.3.4 source tarballs and v3.3.4 Windows installer **only**: 4096R/[520EC6F6](https://pgp.mit.edu/pks/lookup?op=get&amp;sear …</pre><a href="https://github.com/qbittorrent/qBittorrent" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+110</span><small>累計 42,572</small></div>
 </li>
-<li class="card" id="r12" data-lang="Jupyter Notebook">
-<div class="ch"><span class="rk" style="color:#e0df71">12</span><div class="t"><span class="own">openai /</span><h3 class="nm2"><a href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">openai-cookbook</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">OpenAI 官方的 API 範例與教學集，大多是 Python 的 Jupyter 筆記本，涵蓋常見用法。每次 OpenAI 推新功能，這裡就跟著更新範例。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Examples and guides for using the OpenAI API</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+70</b></div><div><span class="lb">總星數</span><b>78,090</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:93.12%;background:#DA5B0B" title="Jupyter Notebook 93.1%"></span><span style="width:6.88%;background:#fcb32c" title="MDX 6.9%"></span></div><div class="legend"><span><i class="dot" style="background:#DA5B0B"></i>Jupyter Notebook <em>93.1%</em></span><span><i class="dot" style="background:#fcb32c"></i>MDX <em>6.9%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; ✨ Navigate at [cookbook.openai.com](https://cookbook.openai.com)
+<li class="row" id="r12" data-lang-row="Jupyter Notebook">
+<div><div class="rk num">12</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">openai-cookbook</a></h3>
+<div class="who">openai，Jupyter Notebook</div>
+<div class="summary sum">OpenAI 官方的 API 範例與教學集，大多是 Python 的 Jupyter 筆記本，涵蓋常見用法。每次 OpenAI 推新功能，這裡就跟著更新範例。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:93.12%;background:#DA5B0B" title="Jupyter Notebook 93.1%"></span><span style="width:6.88%;background:#fcb32c" title="MDX 6.9%"></span></div><div class="legend"><span><i style="background:#DA5B0B"></i>Jupyter Notebook 93.1%</span><span><i style="background:#fcb32c"></i>MDX 6.9%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Examples and guides for using the OpenAI API</p><span class="lb">README 開頭</span><pre class="readme">&gt; ✨ Navigate at [cookbook.openai.com](https://cookbook.openai.com)
 
 Example code and guides for accomplishing common tasks with the [OpenAI API](https://platform.openai.com/docs/introduction). To run these examples, you&#x27;ll need an OpenAI account and associated API key ([create a free account here](https://platform.openai.com/signup)). Set an environment variable called `OPENAI_API_KEY` with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an `.env` file at the root of your repo containing `OPENAI_API_KEY=`, which will be picked up by the notebooks.
 
@@ -538,15 +531,18 @@ For other useful tools, guides and courses, check out these [related resources f
 
 ## License
 
-MIT License</pre><a class="more" href="https://github.com/openai/openai-cookbook#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+MIT License</pre><a href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+70</span><small>累計 78,090</small></div>
 </li>
-<li class="card" id="r13" data-lang="C">
-<div class="ch"><span class="rk" style="color:#cedc7b">13</span><div class="t"><span class="own">Genymobile /</span><h3 class="nm2"><a href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">scrcpy</a></h3><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">把 Android 手機畫面和聲音投到電腦上，並用鍵盤滑鼠直接操作，不需要 root 也不用在手機裝 App，支援 USB 和無線。輕量、延遲低，是長青的熱門工具。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Display and control your Android device</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+310</b></div><div><span class="lb">總星數</span><b>157,735</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:64.81%;background:#555555" title="C 64.8%"></span><span style="width:30.96%;background:#b07219" title="Java 31.0%"></span><span style="width:1.67%;background:#89e051" title="Shell 1.7%"></span><span style="width:1.59%;background:#7d8cff" title="Roff 1.6%"></span><span style="width:0.97%;background:#5b6694" title="其他 1.0%"></span></div><div class="legend"><span><i class="dot" style="background:#555555"></i>C <em>64.8%</em></span><span><i class="dot" style="background:#b07219"></i>Java <em>31.0%</em></span><span><i class="dot" style="background:#89e051"></i>Shell <em>1.7%</em></span><span><i class="dot" style="background:#7d8cff"></i>Roff <em>1.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.0%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; [!WARNING]
+<li class="row" id="r13" data-lang-row="C">
+<div><div class="rk num">13</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">scrcpy</a></h3>
+<div class="who">Genymobile，C</div>
+<div class="summary sum">把 Android 手機畫面和聲音投到電腦上，並用鍵盤滑鼠直接操作，不需要 root 也不用在手機裝 App，支援 USB 和無線。輕量、延遲低，是長青的熱門工具。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:64.81%;background:#555555" title="C 64.8%"></span><span style="width:30.96%;background:#b07219" title="Java 31.0%"></span><span style="width:1.67%;background:#89e051" title="Shell 1.7%"></span><span style="width:1.59%;background:#0969da" title="Roff 1.6%"></span><span style="width:0.97%;background:#8c959f" title="其他 1.0%"></span></div><div class="legend"><span><i style="background:#555555"></i>C 64.8%</span><span><i style="background:#b07219"></i>Java 31.0%</span><span><i style="background:#89e051"></i>Shell 1.7%</span><span><i style="background:#0969da"></i>Roff 1.6%</span><span><i style="background:#8c959f"></i>其他 1.0%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Display and control your Android device</p><span class="lb">README 開頭</span><pre class="readme">&gt; [!WARNING]
 &gt; **This GitHub repo () is the only official
 source for the project. Do not download releases from random websites, even if
 their name contains `scrcpy`.**
@@ -582,28 +578,35 @@ Its features include:
  - [configurable quality](doc/video.md)
  - [camera mirroring](doc/camera.md) (Android 12+)
  - [mirroring as a webcam (V4L2)](doc/v4l2.md) (Linux-only)
- - physical [keyboard] …</pre><a class="more" href="https://github.com/Genymobile/scrcpy#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+ - physical [keyboard] …</pre><a href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+310</span><small>累計 157,735</small></div>
 </li>
-<li class="card" id="r14" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#bdd885">14</span><div class="t"><span class="own">Ray-lea /</span><h3 class="nm2"><a href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener noreferrer">Argus</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">用 Rust 和 GPUI 寫的 Windows 工作管理員替代品，主打快速、介面現代、資訊比內建的更豐富。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+2,047</b></div><div><span class="lb">總星數</span><b>19,730</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:77.55%;background:#dea584" title="Rust 77.6%"></span><span style="width:9.97%;background:#f1e05a" title="JavaScript 10.0%"></span><span style="width:9.02%;background:#3178c6" title="TypeScript 9.0%"></span><span style="width:2.16%;background:#663399" title="CSS 2.2%"></span><span style="width:1.30%;background:#5b6694" title="其他 1.3%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>77.6%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>10.0%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>9.0%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>2.2%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># Argus
+</ol><div class="split"><h2>語言榜補充</h2><p>GitHub 今天的總榜只有 13 個。以下從 Python、TypeScript、Rust 等語言榜補上今天新增星星最多的專案。</p></div><ol class="chart" start="14">
+<li class="row" id="r14" data-lang-row="Rust">
+<div><div class="rk num">14</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener noreferrer">Argus</a></h3>
+<div class="who">Ray-lea，Rust</div>
+<div class="summary sum">用 Rust 和 GPUI 寫的 Windows 工作管理員替代品，主打快速、介面現代、資訊比內建的更豐富。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:77.55%;background:#dea584" title="Rust 77.6%"></span><span style="width:9.97%;background:#f1e05a" title="JavaScript 10.0%"></span><span style="width:9.02%;background:#3178c6" title="TypeScript 9.0%"></span><span style="width:2.16%;background:#663399" title="CSS 2.2%"></span><span style="width:1.30%;background:#8c959f" title="其他 1.3%"></span></div><div class="legend"><span><i style="background:#dea584"></i>Rust 77.6%</span><span><i style="background:#f1e05a"></i>JavaScript 10.0%</span><span><i style="background:#3178c6"></i>TypeScript 9.0%</span><span><i style="background:#663399"></i>CSS 2.2%</span><span><i style="background:#8c959f"></i>其他 1.3%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</p><span class="lb">README 開頭</span><pre class="readme"># Argus
 
 **快速、现代、信息丰富的 Windows 任务管理器**
 
 [-0078D4)](#-系统要求)
-[![许可证](https://img.shie</pre><a class="more" href="https://github.com/Ray-lea/Argus#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+[![许可证](https://img.shie</pre><a href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+2,047</span><small>累計 19,730</small></div>
 </li>
-<li class="card" id="r15" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#acd48f">15</span><div class="t"><span class="own">DietrichGebert /</span><h3 class="nm2"><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">ponytail</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">給 AI 寫程式助手的提示／規則包，讓它像「最懶的資深工程師」一樣能少寫就少寫，用最少的程式碼解決問題。針對 AI 愛寫一堆多餘程式碼的毛病。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,692</b></div><div><span class="lb">總星數</span><b>213,142</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:64.97%;background:#f1e05a" title="JavaScript 65.0%"></span><span style="width:19.61%;background:#3178c6" title="TypeScript 19.6%"></span><span style="width:15.27%;background:#3572A5" title="Python 15.3%"></span><span style="width:0.15%;background:#5b6694" title="其他 0.2%"></span></div><div class="legend"><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>65.0%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>19.6%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>15.3%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.2%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">Ponytail
+<li class="row" id="r15" data-lang-row="JavaScript">
+<div><div class="rk num">15</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">ponytail</a></h3>
+<div class="who">DietrichGebert，JavaScript</div>
+<div class="summary sum">給 AI 寫程式助手的提示／規則包，讓它像「最懶的資深工程師」一樣能少寫就少寫，用最少的程式碼解決問題。針對 AI 愛寫一堆多餘程式碼的毛病。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:64.97%;background:#f1e05a" title="JavaScript 65.0%"></span><span style="width:19.61%;background:#3178c6" title="TypeScript 19.6%"></span><span style="width:15.27%;background:#3572A5" title="Python 15.3%"></span><span style="width:0.15%;background:#8c959f" title="其他 0.2%"></span></div><div class="legend"><span><i style="background:#f1e05a"></i>JavaScript 65.0%</span><span><i style="background:#3178c6"></i>TypeScript 19.6%</span><span><i style="background:#3572A5"></i>Python 15.3%</span><span><i style="background:#8c959f"></i>其他 0.2%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p><span class="lb">README 開頭</span><pre class="readme">Ponytail
 
   He says nothing. He writes one line. It works.
 
@@ -618,15 +621,18 @@ Its features include:
 
 ## Already built with Ponytail
 
-&lt;a href=&quot;https://braids.page/?ref=po</pre><a class="more" href="https://github.com/DietrichGebert/ponytail#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+&lt;a href=&quot;https://braids.page/?ref=po</pre><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+1,692</span><small>累計 213,142</small></div>
 </li>
-<li class="card" id="r16" data-lang="Go">
-<div class="ch"><span class="rk" style="color:#9ad19a">16</span><div class="t"><span class="own">BaaRai /</span><h3 class="nm2"><a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">ARTEX</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">可自架的 AI 自動滲透測試系統：規劃 agent 探索目標、工作 agent 跑真實工具，每個發現都附上證據（資產和 HTTP 流量）。不綁特定模型，是 Autumn-27/ARTEX 的社群延續版。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,296</b></div><div><span class="lb">總星數</span><b>41,497</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:76.30%;background:#00ADD8" title="Go 76.3%"></span><span style="width:17.87%;background:#3178c6" title="TypeScript 17.9%"></span><span style="width:1.89%;background:#f1e05a" title="JavaScript 1.9%"></span><span style="width:1.77%;background:#3572A5" title="Python 1.8%"></span><span style="width:1.01%;background:#89e051" title="Shell 1.0%"></span><span style="width:1.17%;background:#5b6694" title="其他 1.2%"></span></div><div class="legend"><span><i class="dot" style="background:#00ADD8"></i>Go <em>76.3%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>17.9%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>1.9%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>1.8%</em></span><span><i class="dot" style="background:#89e051"></i>Shell <em>1.0%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.2%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># ARTEX
+<li class="row" id="r16" data-lang-row="Go">
+<div><div class="rk num">16</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">ARTEX</a></h3>
+<div class="who">BaaRai，Go</div>
+<div class="summary sum">可自架的 AI 自動滲透測試系統：規劃 agent 探索目標、工作 agent 跑真實工具，每個發現都附上證據（資產和 HTTP 流量）。不綁特定模型，是 Autumn-27/ARTEX 的社群延續版。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:76.30%;background:#00ADD8" title="Go 76.3%"></span><span style="width:17.87%;background:#3178c6" title="TypeScript 17.9%"></span><span style="width:1.89%;background:#f1e05a" title="JavaScript 1.9%"></span><span style="width:1.77%;background:#3572A5" title="Python 1.8%"></span><span style="width:1.01%;background:#89e051" title="Shell 1.0%"></span><span style="width:1.17%;background:#8c959f" title="其他 1.2%"></span></div><div class="legend"><span><i style="background:#00ADD8"></i>Go 76.3%</span><span><i style="background:#3178c6"></i>TypeScript 17.9%</span><span><i style="background:#f1e05a"></i>JavaScript 1.9%</span><span><i style="background:#3572A5"></i>Python 1.8%</span><span><i style="background:#89e051"></i>Shell 1.0%</span><span><i style="background:#8c959f"></i>其他 1.2%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</p><span class="lb">README 開頭</span><pre class="readme"># ARTEX
 
 **Autonomous penetration testing that keeps its receipts.**
 
@@ -649,15 +655,18 @@ justify it, and every autonomous action passes through scope rules, approval gat
   exploration graph says *what was tried, what it produced, and why*. Anchors link the two.
 - **Findings with evidence.** A recording MITM proxy and a browser extension capture real traffic;
   findings, evidence quotes and retests are tied to the exact request/response.
-- **Autonomy with brakes.** Hu …</pre><a class="more" href="https://github.com/BaaRai/ARTEX#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+- **Autonomy with brakes.** Hu …</pre><a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+1,296</span><small>累計 41,497</small></div>
 </li>
-<li class="card" id="r17" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#89cda4">17</span><div class="t"><span class="own">koala73 /</span><h3 class="nm2"><a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">worldmonitor</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">開源的即時全球情勢儀表板：用 AI 彙整新聞，追蹤地緣政治、衝突、航運咽喉點、市場和各國風險，也提供 REST API 和 MCP 伺服器。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+852</b></div><div><span class="lb">總星數</span><b>94,742</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:52.71%;background:#3178c6" title="TypeScript 52.7%"></span><span style="width:45.37%;background:#f1e05a" title="JavaScript 45.4%"></span><span style="width:1.10%;background:#663399" title="CSS 1.1%"></span><span style="width:0.81%;background:#5b6694" title="其他 0.8%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>52.7%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>45.4%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>1.1%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.8%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># World Monitor
+<li class="row" id="r17" data-lang-row="TypeScript">
+<div><div class="rk num">17</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">worldmonitor</a></h3>
+<div class="who">koala73，TypeScript</div>
+<div class="summary sum">開源的即時全球情勢儀表板：用 AI 彙整新聞，追蹤地緣政治、衝突、航運咽喉點、市場和各國風險，也提供 REST API 和 MCP 伺服器。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:52.71%;background:#3178c6" title="TypeScript 52.7%"></span><span style="width:45.37%;background:#f1e05a" title="JavaScript 45.4%"></span><span style="width:1.10%;background:#663399" title="CSS 1.1%"></span><span style="width:0.81%;background:#8c959f" title="其他 0.8%"></span></div><div class="legend"><span><i style="background:#3178c6"></i>TypeScript 52.7%</span><span><i style="background:#f1e05a"></i>JavaScript 45.4%</span><span><i style="background:#663399"></i>CSS 1.1%</span><span><i style="background:#8c959f"></i>其他 0.8%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p><span class="lb">README 開頭</span><pre class="readme"># World Monitor
 
 [简体中文](README.zh-CN.md) | [日本語](README.ja-JP.md) | [Русский](README.ru.md)
 
@@ -665,15 +674,18 @@ justify it, and every autonomous action passes through scope rules, approval gat
 
 The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don&#x27;t present a fork as the official site.
 
-  &lt;img src=&quot;htt</pre><a class="more" href="https://github.com/koala73/worldmonitor#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+  &lt;img src=&quot;htt</pre><a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+852</span><small>累計 94,742</small></div>
 </li>
-<li class="card" id="r18" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#78c9ae">18</span><div class="t"><span class="own">cloudflare /</span><h3 class="nm2"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer">security-audit-skill</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">Cloudflare 開源的 AI 寫程式助手「技能」，讓 agent 對整個程式庫做多階段資安稽核，並在沙箱裡重現漏洞來驗證。是 Cloudflare 內部漏洞挖掘系統的起點。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+849</b></div><div><span class="lb">總星數</span><b>87,623</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:71.62%;background:#f1e05a" title="JavaScript 71.6%"></span><span style="width:28.05%;background:#3572A5" title="Python 28.1%"></span><span style="width:0.33%;background:#5b6694" title="其他 0.3%"></span></div><div class="legend"><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>71.6%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>28.1%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># security-audit
+<li class="row" id="r18" data-lang-row="JavaScript">
+<div><div class="rk num">18</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer">security-audit-skill</a></h3>
+<div class="who">cloudflare，JavaScript</div>
+<div class="summary sum">Cloudflare 開源的 AI 寫程式助手「技能」，讓 agent 對整個程式庫做多階段資安稽核，並在沙箱裡重現漏洞來驗證。是 Cloudflare 內部漏洞挖掘系統的起點。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:71.62%;background:#f1e05a" title="JavaScript 71.6%"></span><span style="width:28.05%;background:#3572A5" title="Python 28.1%"></span><span style="width:0.33%;background:#8c959f" title="其他 0.3%"></span></div><div class="legend"><span><i style="background:#f1e05a"></i>JavaScript 71.6%</span><span><i style="background:#3572A5"></i>Python 28.1%</span><span><i style="background:#8c959f"></i>其他 0.3%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</p><span class="lb">README 開頭</span><pre class="readme"># security-audit
 
 A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.
 
@@ -691,15 +703,18 @@ security review of this branch against main
 write a threat model file for this repository
 ```
 
-**Run it in a container.** The skill reads code that you may not trust, with an agent that can run commands as you. It works in a normal harness session on your machine, but we expect you to run the agent in a disposable container or VM, for example Docker or Podman (Docker in WSL2 on Windows). This is trivial to port to [Cloudflare Containers](https://developers.cloudflare.com/containers/). Mount …</pre><a class="more" href="https://github.com/cloudflare/security-audit-skill#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+**Run it in a container.** The skill reads code that you may not trust, with an agent that can run commands as you. It works in a normal harness session on your machine, but we expect you to run the agent in a disposable container or VM, for example Docker or Podman (Docker in WSL2 on Windows). This is trivial to port to [Cloudflare Containers](https://developers.cloudflare.com/containers/). Mount …</pre><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+849</span><small>累計 87,623</small></div>
 </li>
-<li class="card" id="r19" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#66c6b8">19</span><div class="t"><span class="own">tt-a1i /</span><h3 class="nm2"><a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">archify</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">AI 寫程式助手的技能：把想法、計畫或整個程式庫轉成互動式圖表或一頁說明，支援 10 種圖、架構診斷和 PR 導覽，可用在 Claude Code、Codex、Cursor。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+730</b></div><div><span class="lb">總星數</span><b>110,293</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:89.65%;background:#f1e05a" title="JavaScript 89.7%"></span><span style="width:3.51%;background:#3178c6" title="TypeScript 3.5%"></span><span style="width:2.85%;background:#663399" title="CSS 2.9%"></span><span style="width:1.19%;background:#ff5a03" title="Astro 1.2%"></span><span style="width:1.13%;background:#e34c26" title="HTML 1.1%"></span><span style="width:1.04%;background:#dea584" title="Rust 1.0%"></span><span style="width:0.63%;background:#5b6694" title="其他 0.6%"></span></div><div class="legend"><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>89.7%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>3.5%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>2.9%</em></span><span><i class="dot" style="background:#ff5a03"></i>Astro <em>1.2%</em></span><span><i class="dot" style="background:#e34c26"></i>HTML <em>1.1%</em></span><span><i class="dot" style="background:#dea584"></i>Rust <em>1.0%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.6%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">Turn anything you want to understand, plan, or share into an interactive visual.
+<li class="row" id="r19" data-lang-row="JavaScript">
+<div><div class="rk num">19</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">archify</a></h3>
+<div class="who">tt-a1i，JavaScript</div>
+<div class="summary sum">AI 寫程式助手的技能：把想法、計畫或整個程式庫轉成互動式圖表或一頁說明，支援 10 種圖、架構診斷和 PR 導覽，可用在 Claude Code、Codex、Cursor。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:89.65%;background:#f1e05a" title="JavaScript 89.7%"></span><span style="width:3.51%;background:#3178c6" title="TypeScript 3.5%"></span><span style="width:2.85%;background:#663399" title="CSS 2.9%"></span><span style="width:1.19%;background:#ff5a03" title="Astro 1.2%"></span><span style="width:1.13%;background:#e34c26" title="HTML 1.1%"></span><span style="width:1.04%;background:#dea584" title="Rust 1.0%"></span><span style="width:0.63%;background:#8c959f" title="其他 0.6%"></span></div><div class="legend"><span><i style="background:#f1e05a"></i>JavaScript 89.7%</span><span><i style="background:#3178c6"></i>TypeScript 3.5%</span><span><i style="background:#663399"></i>CSS 2.9%</span><span><i style="background:#ff5a03"></i>Astro 1.2%</span><span><i style="background:#e34c26"></i>HTML 1.1%</span><span><i style="background:#dea584"></i>Rust 1.0%</span><span><i style="background:#8c959f"></i>其他 0.6%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p><span class="lb">README 開頭</span><pre class="readme">Turn anything you want to understand, plan, or share into an interactive visual.
 
 Official channels： archify.si · GitHubArchify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details →
 
@@ -717,15 +732,18 @@ See what the community is creating—and imagine what you could make next.
   日本語  ·
   한국어
 
-  &lt;img src=&quot;https://img.shields.io/badge/Creator_on_X-181717?style=for-the-badge&amp;amp;logo=x&amp;amp;logoColor=white&quot; alt=&quot;Follow the cr</pre><a class="more" href="https://github.com/tt-a1i/archify#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+  &lt;img src=&quot;https://img.shields.io/badge/Creator_on_X-181717?style=for-the-badge&amp;amp;logo=x&amp;amp;logoColor=white&quot; alt=&quot;Follow the cr</pre><a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+730</span><small>累計 110,293</small></div>
 </li>
-<li class="card" id="r20" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#55c2c3">20</span><div class="t"><span class="own">antoniaci /</span><h3 class="nm2"><a href="https://github.com/antoniaci/blackbird" target="_blank" rel="noopener noreferrer">blackbird</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">OSINT（公開情報）工具：用帳號名稱或 Email 在 600 多個平台上搜尋同名帳號，可匯出 PDF／CSV。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">An OSINT tool to search for accounts by username and email in social networks.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+604</b></div><div><span class="lb">總星數</span><b>11,186</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:99.85%;background:#3572A5" title="Python 99.8%"></span><span style="width:0.15%;background:#5b6694" title="其他 0.2%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>99.8%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.2%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># Blackbird
+<li class="row" id="r20" data-lang-row="Python">
+<div><div class="rk num">20</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/antoniaci/blackbird" target="_blank" rel="noopener noreferrer">blackbird</a></h3>
+<div class="who">antoniaci，Python</div>
+<div class="summary sum">OSINT（公開情報）工具：用帳號名稱或 Email 在 600 多個平台上搜尋同名帳號，可匯出 PDF／CSV。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:99.85%;background:#3572A5" title="Python 99.8%"></span><span style="width:0.15%;background:#8c959f" title="其他 0.2%"></span></div><div class="legend"><span><i style="background:#3572A5"></i>Python 99.8%</span><span><i style="background:#8c959f"></i>其他 0.2%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>An OSINT tool to search for accounts by username and email in social networks.</p><span class="lb">README 開頭</span><pre class="readme"># Blackbird
 
 &gt; Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Features include smart filters, polished PDF/CSV exports, and fully automated analysis — all from a single CLI.
 
@@ -778,15 +796,18 @@ python blackbird.py --email  --pdf
 ```
 
 ##  ✨ AI (Free)
-Blackbird integrates an AI engine that analyzes the sites where a username or email is found and returns a behavioral and technical profile of the user — helping you understan …</pre><a class="more" href="https://github.com/antoniaci/blackbird#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+Blackbird integrates an AI engine that analyzes the sites where a username or email is found and returns a behavioral and technical profile of the user — helping you understan …</pre><a href="https://github.com/antoniaci/blackbird" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+604</span><small>累計 11,186</small></div>
 </li>
-<li class="card" id="r21" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#4eb9c7">21</span><div class="t"><span class="own">shiyu-coder /</span><h3 class="nm2"><a href="https://github.com/shiyu-coder/Kronos" target="_blank" rel="noopener noreferrer">Kronos</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">把金融市場的 K 線當成「語言」來訓練的基礎模型，用於價格與波動預測等任務。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Kronos: A Foundation Model for the Language of Financial Markets</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+352</b></div><div><span class="lb">總星數</span><b>49,264</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:81.91%;background:#3572A5" title="Python 81.9%"></span><span style="width:17.70%;background:#e34c26" title="HTML 17.7%"></span><span style="width:0.39%;background:#5b6694" title="其他 0.4%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>81.9%</em></span><span><i class="dot" style="background:#e34c26"></i>HTML <em>17.7%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.4%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">Kronos: A Foundation Model for the Language of Financial Markets 
+<li class="row" id="r21" data-lang-row="Python">
+<div><div class="rk num">21</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/shiyu-coder/Kronos" target="_blank" rel="noopener noreferrer">Kronos</a></h3>
+<div class="who">shiyu-coder，Python</div>
+<div class="summary sum">把金融市場的 K 線當成「語言」來訓練的基礎模型，用於價格與波動預測等任務。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:81.91%;background:#3572A5" title="Python 81.9%"></span><span style="width:17.70%;background:#e34c26" title="HTML 17.7%"></span><span style="width:0.39%;background:#8c959f" title="其他 0.4%"></span></div><div class="legend"><span><i style="background:#3572A5"></i>Python 81.9%</span><span><i style="background:#e34c26"></i>HTML 17.7%</span><span><i style="background:#8c959f"></i>其他 0.4%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Kronos: A Foundation Model for the Language of Financial Markets</p><span class="lb">README 開頭</span><pre class="readme">Kronos: A Foundation Model for the Language of Financial Markets 
 
 
 
@@ -854,15 +875,18 @@ Blackbird integrates an AI engine that analyzes the sites where a username or em
 
 
 ## ✨ Live Demo 
-We have set up a live demo to visualize Kronos&#x27;s forecasting results. The webpage showcases a forecast for the **BTC/USDT** trading pair over the next 24 …</pre><a class="more" href="https://github.com/shiyu-coder/Kronos#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+We have set up a live demo to visualize Kronos&#x27;s forecasting results. The webpage showcases a forecast for the **BTC/USDT** trading pair over the next 24 …</pre><a href="https://github.com/shiyu-coder/Kronos" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+352</span><small>累計 49,264</small></div>
 </li>
-<li class="card" id="r22" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#4cadc9">22</span><div class="t"><span class="own">paperclipai /</span><h3 class="nm2"><a href="https://github.com/paperclipai/paperclip" target="_blank" rel="noopener noreferrer">paperclip</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">開源的 AI agent 管理平台，讓團隊在工作中分派、追蹤和管理多個 AI agent。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">The open-source app everyone uses to manage agents at work</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+352</b></div><div><span class="lb">總星數</span><b>121,916</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:92.43%;background:#3178c6" title="TypeScript 92.4%"></span><span style="width:3.60%;background:#f1e05a" title="JavaScript 3.6%"></span><span style="width:2.63%;background:#dea584" title="Rust 2.6%"></span><span style="width:1.33%;background:#5b6694" title="其他 1.3%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>92.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>3.6%</em></span><span><i class="dot" style="background:#dea584"></i>Rust <em>2.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">Quickstart &amp;middot;
+<li class="row" id="r22" data-lang-row="TypeScript">
+<div><div class="rk num">22</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/paperclipai/paperclip" target="_blank" rel="noopener noreferrer">paperclip</a></h3>
+<div class="who">paperclipai，TypeScript</div>
+<div class="summary sum">開源的 AI agent 管理平台，讓團隊在工作中分派、追蹤和管理多個 AI agent。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:92.43%;background:#3178c6" title="TypeScript 92.4%"></span><span style="width:3.60%;background:#f1e05a" title="JavaScript 3.6%"></span><span style="width:2.63%;background:#dea584" title="Rust 2.6%"></span><span style="width:1.33%;background:#8c959f" title="其他 1.3%"></span></div><div class="legend"><span><i style="background:#3178c6"></i>TypeScript 92.4%</span><span><i style="background:#f1e05a"></i>JavaScript 3.6%</span><span><i style="background:#dea584"></i>Rust 2.6%</span><span><i style="background:#8c959f"></i>其他 1.3%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>The open-source app everyone uses to manage agents at work</p><span class="lb">README 開頭</span><pre class="readme">Quickstart &amp;middot;
   Docs &amp;middot;
   GitHub &amp;middot;
   Discord &amp;middot;
@@ -894,15 +918,18 @@ It looks like a task manager. Under the hood: org charts, budgets, governance, g
     Claude Code
     Codex
     Cursor+ Cloud
-    &lt;img</pre><a class="more" href="https://github.com/paperclipai/paperclip#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+    &lt;img</pre><a href="https://github.com/paperclipai/paperclip" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+352</span><small>累計 121,916</small></div>
 </li>
-<li class="card" id="r23" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#49a2cb">23</span><div class="t"><span class="own">tashfeenahmed /</span><h3 class="nm2"><a href="https://github.com/tashfeenahmed/freellmapi" target="_blank" rel="noopener noreferrer">freellmapi</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">把 87 家 LLM 供應商的免費額度集中到一個 OpenAI 相容的 /v1 介面，會自動挑可用的模型、遇到限流就換下一家。作者註明只供個人實驗。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+340</b></div><div><span class="lb">總星數</span><b>65,568</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:98.65%;background:#3178c6" title="TypeScript 98.6%"></span><span style="width:1.35%;background:#5b6694" title="其他 1.4%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>98.6%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.4%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># FreeLLMAPI
+<li class="row" id="r23" data-lang-row="TypeScript">
+<div><div class="rk num">23</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/tashfeenahmed/freellmapi" target="_blank" rel="noopener noreferrer">freellmapi</a></h3>
+<div class="who">tashfeenahmed，TypeScript</div>
+<div class="summary sum">把 87 家 LLM 供應商的免費額度集中到一個 OpenAI 相容的 /v1 介面，會自動挑可用的模型、遇到限流就換下一家。作者註明只供個人實驗。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:98.65%;background:#3178c6" title="TypeScript 98.6%"></span><span style="width:1.35%;background:#8c959f" title="其他 1.4%"></span></div><div class="legend"><span><i style="background:#3178c6"></i>TypeScript 98.6%</span><span><i style="background:#8c959f"></i>其他 1.4%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.</p><span class="lb">README 開頭</span><pre class="readme"># FreeLLMAPI
 
 **10.1 billion tokens per month.  87 free LLM providers. 1,313 free model endpoints. One OpenAI-compatible endpoint.**
 
@@ -919,15 +946,18 @@ Your router updates its own model catalog from a signed feed: new free models, q
 
 ## Contents
 
-- [Why this exists](#why-this- …</pre><a class="more" href="https://github.com/tashfeenahmed/freellmapi#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+- [Why this exists](#why-this- …</pre><a href="https://github.com/tashfeenahmed/freellmapi" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+340</span><small>累計 65,568</small></div>
 </li>
-<li class="card" id="r24" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#4796cd">24</span><div class="t"><span class="own">arjun988 /</span><h3 class="nm2"><a href="https://github.com/arjun988/blender-skills" target="_blank" rel="noopener noreferrer">blender-skills</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">95 個 Blender 專用的 AI 技能，透過 MCP 讓 Cursor、Claude Code、Codex 等工具操作 Blender，從粗模一路做到匯出遊戲引擎。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+317</b></div><div><span class="lb">總星數</span><b>7,786</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:97.03%;background:#3178c6" title="TypeScript 97.0%"></span><span style="width:2.67%;background:#663399" title="CSS 2.7%"></span><span style="width:0.30%;background:#5b6694" title="其他 0.3%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>97.0%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>2.7%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.3%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># Blender Skills
+<li class="row" id="r24" data-lang-row="TypeScript">
+<div><div class="rk num">24</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/arjun988/blender-skills" target="_blank" rel="noopener noreferrer">blender-skills</a></h3>
+<div class="who">arjun988，TypeScript</div>
+<div class="summary sum">95 個 Blender 專用的 AI 技能，透過 MCP 讓 Cursor、Claude Code、Codex 等工具操作 Blender，從粗模一路做到匯出遊戲引擎。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:97.03%;background:#3178c6" title="TypeScript 97.0%"></span><span style="width:2.67%;background:#663399" title="CSS 2.7%"></span><span style="width:0.30%;background:#8c959f" title="其他 0.3%"></span></div><div class="legend"><span><i style="background:#3178c6"></i>TypeScript 97.0%</span><span><i style="background:#663399"></i>CSS 2.7%</span><span><i style="background:#8c959f"></i>其他 0.3%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.</p><span class="lb">README 開頭</span><pre class="readme"># Blender Skills
 
 **95 Specialized Skills for Blender Artists.**
 **Transform Cursor, Claude Code, Kiro, and Codex into your Senior Technical Art team — not a tutorial bot.**
@@ -974,15 +1004,18 @@ For all installation methods and first steps, see the **[Quick Start Guide](http
 
 ## Skills (95)
 
-95 specialized skills across modeling, production, technical, pipeline, art styles, horror packs, worlds, moods, and gameplay ge …</pre><a class="more" href="https://github.com/arjun988/blender-skills#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+95 specialized skills across modeling, production, technical, pipeline, art styles, horror packs, worlds, moods, and gameplay ge …</pre><a href="https://github.com/arjun988/blender-skills" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+317</span><small>累計 7,786</small></div>
 </li>
-<li class="card" id="r25" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#458acf">25</span><div class="t"><span class="own">MervinPraison /</span><h3 class="nm2"><a href="https://github.com/MervinPraison/PraisonAI" target="_blank" rel="noopener noreferrer">PraisonAI</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">開源的 Python AI agent 框架，可以完全離線、跑在自己的電腦上，主打給法規嚴格、資料不能外流的團隊使用。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+312</b></div><div><span class="lb">總星數</span><b>10,472</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:83.99%;background:#3572A5" title="Python 84.0%"></span><span style="width:11.97%;background:#3178c6" title="TypeScript 12.0%"></span><span style="width:2.37%;background:#dea584" title="Rust 2.4%"></span><span style="width:1.67%;background:#5b6694" title="其他 1.7%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>84.0%</em></span><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>12.0%</em></span><span><i class="dot" style="background:#dea584"></i>Rust <em>2.4%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.7%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># PraisonAI
+<li class="row" id="r25" data-lang-row="Python">
+<div><div class="rk num">25</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/MervinPraison/PraisonAI" target="_blank" rel="noopener noreferrer">PraisonAI</a></h3>
+<div class="who">MervinPraison，Python</div>
+<div class="summary sum">開源的 Python AI agent 框架，可以完全離線、跑在自己的電腦上，主打給法規嚴格、資料不能外流的團隊使用。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:83.99%;background:#3572A5" title="Python 84.0%"></span><span style="width:11.97%;background:#3178c6" title="TypeScript 12.0%"></span><span style="width:2.37%;background:#dea584" title="Rust 2.4%"></span><span style="width:1.67%;background:#8c959f" title="其他 1.7%"></span></div><div class="legend"><span><i style="background:#3572A5"></i>Python 84.0%</span><span><i style="background:#3178c6"></i>TypeScript 12.0%</span><span><i style="background:#dea584"></i>Rust 2.4%</span><span><i style="background:#8c959f"></i>其他 1.7%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.</p><span class="lb">README 開頭</span><pre class="readme"># PraisonAI
 
 **AI agents that run on your own computers, even fully offline.**
 
@@ -1023,15 +1056,18 @@ CLI, bots, dashboard and integrations in one install.
 pip install &quot;praisonai[dashboard]&quot;
 praisonai setup
 
-  A real run with pip install praisonai: a local Llama 3.2 model through Ollama, with no API …</pre><a class="more" href="https://github.com/MervinPraison/PraisonAI#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+  A real run with pip install praisonai: a local Llama 3.2 model through Ollama, with no API …</pre><a href="https://github.com/MervinPraison/PraisonAI" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+312</span><small>累計 10,472</small></div>
 </li>
-<li class="card" id="r26" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#437ed1">26</span><div class="t"><span class="own">zed-industries /</span><h3 class="nm2"><a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener noreferrer">gpui</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">Zed 編輯器團隊做的 Rust GPU 加速 UI 框架，支援 macOS、Windows、Linux 和瀏覽器（WebAssembly）。目前還在 1.0 前。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+310</b></div><div><span class="lb">總星數</span><b>6,699</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:94.41%;background:#dea584" title="Rust 94.4%"></span><span style="width:1.35%;background:#f1e05a" title="JavaScript 1.3%"></span><span style="width:4.24%;background:#5b6694" title="其他 4.2%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>94.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>1.3%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>4.2%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># GPUI
+<li class="row" id="r26" data-lang-row="Rust">
+<div><div class="rk num">26</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener noreferrer">gpui</a></h3>
+<div class="who">zed-industries，Rust</div>
+<div class="summary sum">Zed 編輯器團隊做的 Rust GPU 加速 UI 框架，支援 macOS、Windows、Linux 和瀏覽器（WebAssembly）。目前還在 1.0 前。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:94.41%;background:#dea584" title="Rust 94.4%"></span><span style="width:1.35%;background:#f1e05a" title="JavaScript 1.3%"></span><span style="width:4.24%;background:#8c959f" title="其他 4.2%"></span></div><div class="legend"><span><i style="background:#dea584"></i>Rust 94.4%</span><span><i style="background:#f1e05a"></i>JavaScript 1.3%</span><span><i style="background:#8c959f"></i>其他 4.2%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</p><span class="lb">README 開頭</span><pre class="readme"># GPUI
 
 ## What is GPUI?
 
@@ -1054,14 +1090,18 @@ GPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can in
 
 * **[Get Started Guide](https://gpui.rs/get-started):** Set up your platform toolchain and open your first interactive window.
 * **[Documentation](https://gpui.rs/docs/):** Guides on entities, contexts, views and elements, actions, async, accessibility, and testing.
-* * …</pre><a class="more" href="https://github.com/zed-industries/gpui#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+* * …</pre><a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+310</span><small>累計 6,699</small></div>
 </li>
-<li class="card" id="r27" data-lang="Python">
-<div class="ch"><span class="rk" style="color:#4172d2">27</span><div class="t"><span class="own">google-research /</span><h3 class="nm2"><a href="https://github.com/google-research/harness2" target="_blank" rel="noopener noreferrer">harness2</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">Google Research 的研究專案：讓 AI agent 遞迴地呼叫、組合其他 agent 來完成開放世界的任務，附帶 JobBench 評測。</div></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+304</b></div><div><span class="lb">總星數</span><b>28,796</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:99.18%;background:#3572A5" title="Python 99.2%"></span><span style="width:0.82%;background:#5b6694" title="其他 0.8%"></span></div><div class="legend"><span><i class="dot" style="background:#3572A5"></i>Python <em>99.2%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.8%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">Recursive Agent Harnessing for an Open World
+<li class="row" id="r27" data-lang-row="Python">
+<div><div class="rk num">27</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/google-research/harness2" target="_blank" rel="noopener noreferrer">harness2</a></h3>
+<div class="who">google-research，Python</div>
+<div class="summary sum">Google Research 的研究專案：讓 AI agent 遞迴地呼叫、組合其他 agent 來完成開放世界的任務，附帶 JobBench 評測。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:99.18%;background:#3572A5" title="Python 99.2%"></span><span style="width:0.82%;background:#8c959f" title="其他 0.8%"></span></div><div class="legend"><span><i style="background:#3572A5"></i>Python 99.2%</span><span><i style="background:#8c959f"></i>其他 0.8%</span></div></div>
+<details><summary>更多</summary><div class="more"><span class="lb">README 開頭</span><pre class="readme">Recursive Agent Harnessing for an Open World
 
 A **harness** is the system around a model that enables it to act as an agent:
 prompts, tools, memory, skills, orchestration, and more. **Harnessing** is the
@@ -1090,15 +1130,18 @@ Codex executors**, and **JobBench, LAB, and WorkBuddy-Bench**.
 
 ## Video overview
 
-https://github.com/user-attachments/assets/76 …</pre><a class="more" href="https://github.com/google-research/harness2#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+https://github.com/user-attachments/assets/76 …</pre><a href="https://github.com/google-research/harness2" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+304</span><small>累計 28,796</small></div>
 </li>
-<li class="card" id="r28" data-lang="TypeScript">
-<div class="ch"><span class="rk" style="color:#3f67d4">28</span><div class="t"><span class="own">spin311 /</span><h3 class="nm2"><a href="https://github.com/spin311/epic-free-games-claim" target="_blank" rel="noopener noreferrer">epic-free-games-claim</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">瀏覽器擴充功能，定時自動幫你領 Epic、Steam、GOG、IndieGala 和 Prime Gaming 的免費遊戲，支援 Chrome 和 Firefox。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome &amp; Firefox. Free and open source (GPL-3.0).</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+296</b></div><div><span class="lb">總星數</span><b>1,773</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:94.39%;background:#3178c6" title="TypeScript 94.4%"></span><span style="width:2.74%;background:#f1e05a" title="JavaScript 2.7%"></span><span style="width:1.87%;background:#663399" title="CSS 1.9%"></span><span style="width:1.01%;background:#5b6694" title="其他 1.0%"></span></div><div class="legend"><span><i class="dot" style="background:#3178c6"></i>TypeScript <em>94.4%</em></span><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>2.7%</em></span><span><i class="dot" style="background:#663399"></i>CSS <em>1.9%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>1.0%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># Free Game Claimer
+<li class="row" id="r28" data-lang-row="TypeScript">
+<div><div class="rk num">28</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/spin311/epic-free-games-claim" target="_blank" rel="noopener noreferrer">epic-free-games-claim</a></h3>
+<div class="who">spin311，TypeScript</div>
+<div class="summary sum">瀏覽器擴充功能，定時自動幫你領 Epic、Steam、GOG、IndieGala 和 Prime Gaming 的免費遊戲，支援 Chrome 和 Firefox。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:94.39%;background:#3178c6" title="TypeScript 94.4%"></span><span style="width:2.74%;background:#f1e05a" title="JavaScript 2.7%"></span><span style="width:1.87%;background:#663399" title="CSS 1.9%"></span><span style="width:1.01%;background:#8c959f" title="其他 1.0%"></span></div><div class="legend"><span><i style="background:#3178c6"></i>TypeScript 94.4%</span><span><i style="background:#f1e05a"></i>JavaScript 2.7%</span><span><i style="background:#663399"></i>CSS 1.9%</span><span><i style="background:#8c959f"></i>其他 1.0%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome &amp; Firefox. Free and open source (GPL-3.0).</p><span class="lb">README 開頭</span><pre class="readme"># Free Game Claimer
 
 A browser extension that claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. It checks the stores on a schedule and adds new free games to the accounts you are signed in to.
 
@@ -1116,15 +1159,18 @@ On a phone? On Android it runs in Firefox for Android: install it from the same 
 - Prime Gaming: claims offers and redeems the codes on Amazon Games, Epic Games, GOG, Microsoft Store or Legacy Games. Requires Amazon Prime.
 - Lists current and upcoming free games, filterable by store.
 - List-only mode: checks the stores and lists their free games without claiming any; claim the ones you want from their cards.
-- Keeps codes that …</pre><a class="more" href="https://github.com/spin311/epic-free-games-claim#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+- Keeps codes that …</pre><a href="https://github.com/spin311/epic-free-games-claim" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+296</span><small>累計 1,773</small></div>
 </li>
-<li class="card" id="r29" data-lang="Rust">
-<div class="ch"><span class="rk" style="color:#3d5bd6">29</span><div class="t"><span class="own">openai /</span><h3 class="nm2"><a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer">codex</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">OpenAI 的 Codex CLI：在終端機裡執行的 AI 寫程式助手，也可以接到 VS Code 等編輯器或桌面版 App 使用。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Lightweight coding agent that runs in your terminal</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+255</b></div><div><span class="lb">總星數</span><b>138,484</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:97.53%;background:#dea584" title="Rust 97.5%"></span><span style="width:1.86%;background:#3572A5" title="Python 1.9%"></span><span style="width:0.62%;background:#5b6694" title="其他 0.6%"></span></div><div class="legend"><span><i class="dot" style="background:#dea584"></i>Rust <em>97.5%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>1.9%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.6%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme">Codex CLI is a coding agent from OpenAI that runs locally on your computer.
+<li class="row" id="r29" data-lang-row="Rust">
+<div><div class="rk num">29</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer">codex</a></h3>
+<div class="who">openai，Rust</div>
+<div class="summary sum">OpenAI 的 Codex CLI：在終端機裡執行的 AI 寫程式助手，也可以接到 VS Code 等編輯器或桌面版 App 使用。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:97.53%;background:#dea584" title="Rust 97.5%"></span><span style="width:1.86%;background:#3572A5" title="Python 1.9%"></span><span style="width:0.62%;background:#8c959f" title="其他 0.6%"></span></div><div class="legend"><span><i style="background:#dea584"></i>Rust 97.5%</span><span><i style="background:#3572A5"></i>Python 1.9%</span><span><i style="background:#8c959f"></i>其他 0.6%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Lightweight coding agent that runs in your terminal</p><span class="lb">README 開頭</span><pre class="readme">Codex CLI is a coding agent from OpenAI that runs locally on your computer.
 
 If you want Codex in your code editor (VS Code, Cursor, Windsurf), install in your IDE.
 If you want the desktop app experience, run codex app or visit the Codex App page.
@@ -1172,15 +1218,18 @@ brew install --cask codex
 
 Then simply run `codex` to get started.
 
-You can also go to the latest GitHub Release and download the a …</pre><a class="more" href="https://github.com/openai/codex#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+You can also go to the latest GitHub Release and download the a …</pre><a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+255</span><small>累計 138,484</small></div>
 </li>
-<li class="card" id="r30" data-lang="JavaScript">
-<div class="ch"><span class="rk" style="color:#3b4fd8">30</span><div class="t"><span class="own">addyosmani /</span><h3 class="nm2"><a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">agent-skills</a></h3><div class="tags"><span class="tag sup">語言榜補充</span><span class="tag new">🆕 新上榜</span></div></div></div>
-<div class="blk"><span class="lb">這是什麼</span><div class="summary">Addy Osmani 整理的 AI 寫程式助手技能包，把資深工程師從規劃、實作、測試到上線的流程和品質關卡打包成 agent 照著做的步驟。</div></div>
-<div class="blk"><span class="lb">作者描述</span><p class="desc">Production-grade engineering skills for AI coding agents.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+237</b></div><div><span class="lb">總星數</span><b>124,761</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
-<div class="blk"><span class="lb">使用語言</span><div class="stack"><span style="width:77.19%;background:#f1e05a" title="JavaScript 77.2%"></span><span style="width:21.04%;background:#89e051" title="Shell 21.0%"></span><span style="width:1.13%;background:#3572A5" title="Python 1.1%"></span><span style="width:0.64%;background:#5b6694" title="其他 0.6%"></span></div><div class="legend"><span><i class="dot" style="background:#f1e05a"></i>JavaScript <em>77.2%</em></span><span><i class="dot" style="background:#89e051"></i>Shell <em>21.0%</em></span><span><i class="dot" style="background:#3572A5"></i>Python <em>1.1%</em></span><span><i class="dot" style="background:#5b6694"></i>其他 <em>0.6%</em></span></div></div>
-<details class="blk"><summary>README 節錄</summary><pre class="readme"># Agent Skills
+<li class="row" id="r30" data-lang-row="JavaScript">
+<div><div class="rk num">30</div><span class="mv new">NEW</span></div>
+<div>
+<h3 class="name"><a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">agent-skills</a></h3>
+<div class="who">addyosmani，JavaScript</div>
+<div class="summary sum">Addy Osmani 整理的 AI 寫程式助手技能包，把資深工程師從規劃、實作、測試到上線的流程和品質關卡打包成 agent 照著做的步驟。</div>
+<div class="langs" aria-label="使用語言比例"><div class="bar"><span style="width:77.19%;background:#f1e05a" title="JavaScript 77.2%"></span><span style="width:21.04%;background:#89e051" title="Shell 21.0%"></span><span style="width:1.13%;background:#3572A5" title="Python 1.1%"></span><span style="width:0.64%;background:#8c959f" title="其他 0.6%"></span></div><div class="legend"><span><i style="background:#f1e05a"></i>JavaScript 77.2%</span><span><i style="background:#89e051"></i>Shell 21.0%</span><span><i style="background:#3572A5"></i>Python 1.1%</span><span><i style="background:#8c959f"></i>其他 0.6%</span></div></div>
+<details><summary>更多</summary><div class="more"><p><span class="lb">作者描述</span>Production-grade engineering skills for AI coding agents.</p><span class="lb">README 開頭</span><pre class="readme"># Agent Skills
 
 **Production-grade engineering skills for AI coding agents.**
 
@@ -1210,26 +1259,61 @@ Skills encode the workflows, quality gates, and best practices that senior engin
 | Set the quality bar | `/constraints` | Decide it once, enforce it everywhere |
 | Review before merge | `/review` | Improve code health |
 | Audit web performance | `/webperf` | Measure before you optimize |
-| Audit accessibility | `/a11y` | Automation is a smoke test; manual ve …</pre><a class="more" href="https://github.com/addyosmani/agent-skills#readme" target="_blank" rel="noopener noreferrer">在 GitHub 看完整 README →</a></details>
+| Audit accessibility | `/a11y` | Automation is a smoke test; manual ve …</pre><a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">在 GitHub 開啟</a></div></details>
+</div>
+<div class="right"><span class="num">+237</span><small>累計 124,761</small></div>
 </li>
-</ol></section>
-<section class="chart"><h2>近 30 天上榜最多</h2><div class="scroll"><table><thead><tr><th>專案</th><th class="hide-sm">語言</th><th class="num">天數</th><th class="num">最佳</th><th>排名變化</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">heygen-com/hyperframes</a></td><td class="hide-sm">TypeScript</td><td class="num">1</td><td class="num">#1</td><td></td></tr>
-<tr><td><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">mksglu/context-mode</a></td><td class="hide-sm">JavaScript</td><td class="num">1</td><td class="num">#2</td><td></td></tr>
-<tr><td><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">abhinavxd/libredesk</a></td><td class="hide-sm">Go</td><td class="num">1</td><td class="num">#3</td><td></td></tr>
-<tr><td><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon-rust/horizon</a></td><td class="hide-sm">Rust</td><td class="num">1</td><td class="num">#4</td><td></td></tr>
-<tr><td><a href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">openai/skills</a></td><td class="hide-sm">Python</td><td class="num">1</td><td class="num">#5</td><td></td></tr>
-<tr><td><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">Alishahryar1/free-claude-code</a></td><td class="hide-sm">Python</td><td class="num">1</td><td class="num">#6</td><td></td></tr>
-<tr><td><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">twobirdsfly/Hentai-Park</a></td><td class="hide-sm">TypeScript</td><td class="num">1</td><td class="num">#7</td><td></td></tr>
-<tr><td><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">AlexsJones/llmfit</a></td><td class="hide-sm">Rust</td><td class="num">1</td><td class="num">#8</td><td></td></tr>
-<tr><td><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">KeygraphHQ/shannon</a></td><td class="hide-sm">TypeScript</td><td class="num">1</td><td class="num">#9</td><td></td></tr>
-<tr><td><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a></td><td class="hide-sm">Python</td><td class="num">1</td><td class="num">#10</td><td></td></tr>
-</tbody></table></div></section>
-<footer>資料來源 github.com/trending · 每天 08:00 更新 · 產生時間 2026-12-15 07:10</footer>
+</ol>
+<section class="sec"><h2>今天的熱度分布</h2><p>每個專案今天新增的星星數，依排名排列。點一列跳到該專案。</p><div class="heat">
+<a href="#r1"><span class="r">1</span><span class="n">heygen-com/hyperframes</span><span class="t"><span style="width:56.8%"></span></span><span class="s">+1,923</span></a>
+<a href="#r2"><span class="r">2</span><span class="n">mksglu/context-mode</span><span class="t"><span style="width:45.0%"></span></span><span class="s">+1,524</span></a>
+<a href="#r3"><span class="r">3</span><span class="n">abhinavxd/libredesk</span><span class="t"><span style="width:22.8%"></span></span><span class="s">+773</span></a>
+<a href="#r4"><span class="r">4</span><span class="n">horizon-rust/horizon</span><span class="t"><span style="width:3.9%"></span></span><span class="s">+131</span></a>
+<a href="#r5"><span class="r">5</span><span class="n">openai/skills</span><span class="t"><span style="width:5.5%"></span></span><span class="s">+185</span></a>
+<a href="#r6"><span class="r">6</span><span class="n">Alishahryar1/free-claude-code</span><span class="t"><span style="width:14.8%"></span></span><span class="s">+500</span></a>
+<a href="#r7"><span class="r">7</span><span class="n">twobirdsfly/Hentai-Park</span><span class="t"><span style="width:100.0%"></span></span><span class="s">+3,388</span></a>
+<a href="#r8"><span class="r">8</span><span class="n">AlexsJones/llmfit</span><span class="t"><span style="width:16.3%"></span></span><span class="s">+553</span></a>
+<a href="#r9"><span class="r">9</span><span class="n">KeygraphHQ/shannon</span><span class="t"><span style="width:19.8%"></span></span><span class="s">+672</span></a>
+<a href="#r10"><span class="r">10</span><span class="n">NousResearch/hermes-agent</span><span class="t"><span style="width:20.0%"></span></span><span class="s">+676</span></a>
+<a href="#r11"><span class="r">11</span><span class="n">qbittorrent/qBittorrent</span><span class="t"><span style="width:3.2%"></span></span><span class="s">+110</span></a>
+<a href="#r12"><span class="r">12</span><span class="n">openai/openai-cookbook</span><span class="t"><span style="width:2.1%"></span></span><span class="s">+70</span></a>
+<a href="#r13"><span class="r">13</span><span class="n">Genymobile/scrcpy</span><span class="t"><span style="width:9.1%"></span></span><span class="s">+310</span></a>
+<a href="#r14"><span class="r">14</span><span class="n">Ray-lea/Argus</span><span class="t"><span style="width:60.4%"></span></span><span class="s">+2,047</span></a>
+<a href="#r15"><span class="r">15</span><span class="n">DietrichGebert/ponytail</span><span class="t"><span style="width:49.9%"></span></span><span class="s">+1,692</span></a>
+<a href="#r16"><span class="r">16</span><span class="n">BaaRai/ARTEX</span><span class="t"><span style="width:38.3%"></span></span><span class="s">+1,296</span></a>
+<a href="#r17"><span class="r">17</span><span class="n">koala73/worldmonitor</span><span class="t"><span style="width:25.1%"></span></span><span class="s">+852</span></a>
+<a href="#r18"><span class="r">18</span><span class="n">cloudflare/security-audit-skill</span><span class="t"><span style="width:25.1%"></span></span><span class="s">+849</span></a>
+<a href="#r19"><span class="r">19</span><span class="n">tt-a1i/archify</span><span class="t"><span style="width:21.5%"></span></span><span class="s">+730</span></a>
+<a href="#r20"><span class="r">20</span><span class="n">antoniaci/blackbird</span><span class="t"><span style="width:17.8%"></span></span><span class="s">+604</span></a>
+<a href="#r21"><span class="r">21</span><span class="n">shiyu-coder/Kronos</span><span class="t"><span style="width:10.4%"></span></span><span class="s">+352</span></a>
+<a href="#r22"><span class="r">22</span><span class="n">paperclipai/paperclip</span><span class="t"><span style="width:10.4%"></span></span><span class="s">+352</span></a>
+<a href="#r23"><span class="r">23</span><span class="n">tashfeenahmed/freellmapi</span><span class="t"><span style="width:10.0%"></span></span><span class="s">+340</span></a>
+<a href="#r24"><span class="r">24</span><span class="n">arjun988/blender-skills</span><span class="t"><span style="width:9.4%"></span></span><span class="s">+317</span></a>
+<a href="#r25"><span class="r">25</span><span class="n">MervinPraison/PraisonAI</span><span class="t"><span style="width:9.2%"></span></span><span class="s">+312</span></a>
+<a href="#r26"><span class="r">26</span><span class="n">zed-industries/gpui</span><span class="t"><span style="width:9.1%"></span></span><span class="s">+310</span></a>
+<a href="#r27"><span class="r">27</span><span class="n">google-research/harness2</span><span class="t"><span style="width:9.0%"></span></span><span class="s">+304</span></a>
+<a href="#r28"><span class="r">28</span><span class="n">spin311/epic-free-games-claim</span><span class="t"><span style="width:8.7%"></span></span><span class="s">+296</span></a>
+<a href="#r29"><span class="r">29</span><span class="n">openai/codex</span><span class="t"><span style="width:7.5%"></span></span><span class="s">+255</span></a>
+<a href="#r30"><span class="r">30</span><span class="n">addyosmani/agent-skills</span><span class="t"><span style="width:7.0%"></span></span><span class="s">+237</span></a>
+</div></section>
+<section class="sec"><h2>近 30 天上榜最多</h2><p>依上榜天數排序。</p><table><thead><tr><th>專案</th><th class="hide-sm">語言</th><th class="n">天數</th><th class="n">最佳名次</th><th class="hide-sm">排名變化</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">heygen-com/hyperframes</a></td><td class="hide-sm">TypeScript</td><td class="n">1</td><td class="n">1</td><td class="hide-sm"></td></tr>
+<tr><td><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">mksglu/context-mode</a></td><td class="hide-sm">JavaScript</td><td class="n">1</td><td class="n">2</td><td class="hide-sm"></td></tr>
+<tr><td><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">abhinavxd/libredesk</a></td><td class="hide-sm">Go</td><td class="n">1</td><td class="n">3</td><td class="hide-sm"></td></tr>
+<tr><td><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon-rust/horizon</a></td><td class="hide-sm">Rust</td><td class="n">1</td><td class="n">4</td><td class="hide-sm"></td></tr>
+<tr><td><a href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">openai/skills</a></td><td class="hide-sm">Python</td><td class="n">1</td><td class="n">5</td><td class="hide-sm"></td></tr>
+<tr><td><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">Alishahryar1/free-claude-code</a></td><td class="hide-sm">Python</td><td class="n">1</td><td class="n">6</td><td class="hide-sm"></td></tr>
+<tr><td><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">twobirdsfly/Hentai-Park</a></td><td class="hide-sm">TypeScript</td><td class="n">1</td><td class="n">7</td><td class="hide-sm"></td></tr>
+<tr><td><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">AlexsJones/llmfit</a></td><td class="hide-sm">Rust</td><td class="n">1</td><td class="n">8</td><td class="hide-sm"></td></tr>
+<tr><td><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">KeygraphHQ/shannon</a></td><td class="hide-sm">TypeScript</td><td class="n">1</td><td class="n">9</td><td class="hide-sm"></td></tr>
+<tr><td><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a></td><td class="hide-sm">Python</td><td class="n">1</td><td class="n">10</td><td class="hide-sm"></td></tr>
+</tbody></table></section>
+<footer>資料來自 github.com/trending，每天早上 8 點更新。這一頁產生於 2026-12-15 07:17。</footer>
 </div><script>
-{const chips=document.querySelectorAll('.chip');
-chips.forEach(c=>c.addEventListener('click',()=>{
-chips.forEach(x=>{x.classList.remove('on');x.setAttribute('aria-pressed','false')});c.classList.add('on');c.setAttribute('aria-pressed','true');
-const v=c.dataset.lang;
-document.querySelectorAll('li.card').forEach(li=>{li.hidden=!(v==='*'||li.dataset.lang===v)});}));}
+{const bs=document.querySelectorAll('.filter button');
+bs.forEach(b=>b.addEventListener('click',()=>{
+bs.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+const v=b.dataset.lang;
+document.querySelectorAll('[data-lang-row]').forEach(li=>{li.hidden=!(v==='*'||li.dataset.langRow===v)});
+document.querySelectorAll('.split').forEach(s=>{s.hidden=v!=='*'});}));}
 </script></body></html>
