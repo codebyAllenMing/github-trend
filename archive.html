@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>GitHub Trending 歷史</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1d1d1f;--muted:#6b6b70;--line:#e3e3e0;
+--accent:#2f6fde;--chip:#efefec;--new:#1f7a3d;--newbg:#e3f4e8;--hot:#b4461b;--hotbg:#fbe9e0;
+--ok:#1f7a3d;--bad:#b42318}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1d1d20;--fg:#ececef;
+--muted:#9a9aa2;--line:#2e2e33;--accent:#7aa7ff;--chip:#2a2a2f;--new:#7fd99a;--newbg:#1d3326;
+--hot:#ff9f73;--hotbg:#3a2419;--ok:#7fd99a;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 14px 60px}
+header h1{font-size:1.35rem;margin:0 0 4px}
+.meta{color:var(--muted);font-size:.88rem}
+.st-ok{color:var(--ok)}.st-warn{color:var(--bad)}.st-failed{color:var(--bad)}.st-running{color:var(--muted)}
+.err{color:var(--bad);font-size:.85rem;margin-top:4px;white-space:pre-wrap;word-break:break-word}
+h2{font-size:1.05rem;margin:28px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 8px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:999px;
+padding:3px 11px;font-size:.82rem;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+ol.list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.top{display:flex;gap:10px;align-items:baseline}
+.rank{color:var(--muted);font-variant-numeric:tabular-nums;min-width:1.8em;text-align:right;font-weight:600}
+.name{font-weight:600;word-break:break-all}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.badge{display:inline-block;font-size:.75rem;border-radius:6px;padding:0 6px;margin-left:6px;
+white-space:nowrap;font-weight:500}
+.b-new{color:var(--new);background:var(--newbg)}.b-hot{color:var(--hot);background:var(--hotbg)}
+.desc{margin:4px 0 0 2.6em;color:var(--fg)}
+.summary{margin:6px 0 0 2.6em;padding:6px 10px;border-left:3px solid var(--accent);background:var(--chip);
+border-radius:4px;font-size:.92rem}
+.stats{margin:6px 0 0 2.6em;color:var(--muted);font-size:.85rem;display:flex;flex-wrap:wrap;
+gap:4px 14px;align-items:center;font-variant-numeric:tabular-nums}
+details{margin:6px 0 0 2.6em}
+summary{cursor:pointer;color:var(--muted);font-size:.85rem}
+pre.readme{white-space:pre-wrap;word-break:break-word;font-size:.8rem;max-height:340px;overflow:auto;
+background:var(--chip);padding:10px;border-radius:6px;margin:6px 0 0}
+svg.spark{vertical-align:middle;overflow:visible}
+svg.spark polyline{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+svg.spark circle{fill:var(--accent);stroke:var(--card);stroke-width:1}
+svg.spark line.base{stroke:var(--line);stroke-width:1;stroke-dasharray:2 3}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);
+border-radius:10px;overflow:hidden;font-size:.88rem}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{color:var(--muted);font-weight:500;font-size:.8rem}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.empty{color:var(--muted);padding:20px 0}
+footer{color:var(--muted);font-size:.78rem;margin-top:30px}
+nav.days{display:flex;justify-content:space-between;margin-top:10px;font-size:.88rem}
+ul.archive{list-style:none;padding:0;margin:0}ul.archive li{padding:6px 0;border-bottom:1px solid var(--line)}
+@media (max-width:560px){.desc,.stats,details,.summary{margin-left:0}.hide-sm{display:none}}
+</style></head><body><main>
+<header><h1>GitHub Trending · 歷史</h1><nav class="days"><a href="index.html">← 今天</a></nav></header>
+<ul class="archive">
+<li><a href="2026-12-15.html">2026-12-15</a> <span class="meta">· 13 個 · 第 1 名 heygen-com/hyperframes</span></li>
+</ul></main></body></html>

@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>GitHub Trending 2026-12-15</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1d1d1f;--muted:#6b6b70;--line:#e3e3e0;
+--accent:#2f6fde;--chip:#efefec;--new:#1f7a3d;--newbg:#e3f4e8;--hot:#b4461b;--hotbg:#fbe9e0;
+--ok:#1f7a3d;--bad:#b42318}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1d1d20;--fg:#ececef;
+--muted:#9a9aa2;--line:#2e2e33;--accent:#7aa7ff;--chip:#2a2a2f;--new:#7fd99a;--newbg:#1d3326;
+--hot:#ff9f73;--hotbg:#3a2419;--ok:#7fd99a;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 14px 60px}
+header h1{font-size:1.35rem;margin:0 0 4px}
+.meta{color:var(--muted);font-size:.88rem}
+.st-ok{color:var(--ok)}.st-warn{color:var(--bad)}.st-failed{color:var(--bad)}.st-running{color:var(--muted)}
+.err{color:var(--bad);font-size:.85rem;margin-top:4px;white-space:pre-wrap;word-break:break-word}
+h2{font-size:1.05rem;margin:28px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 8px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:999px;
+padding:3px 11px;font-size:.82rem;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+ol.list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.top{display:flex;gap:10px;align-items:baseline}
+.rank{color:var(--muted);font-variant-numeric:tabular-nums;min-width:1.8em;text-align:right;font-weight:600}
+.name{font-weight:600;word-break:break-all}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.badge{display:inline-block;font-size:.75rem;border-radius:6px;padding:0 6px;margin-left:6px;
+white-space:nowrap;font-weight:500}
+.b-new{color:var(--new);background:var(--newbg)}.b-hot{color:var(--hot);background:var(--hotbg)}
+.desc{margin:4px 0 0 2.6em;color:var(--fg)}
+.summary{margin:6px 0 0 2.6em;padding:6px 10px;border-left:3px solid var(--accent);background:var(--chip);
+border-radius:4px;font-size:.92rem}
+.stats{margin:6px 0 0 2.6em;color:var(--muted);font-size:.85rem;display:flex;flex-wrap:wrap;
+gap:4px 14px;align-items:center;font-variant-numeric:tabular-nums}
+details{margin:6px 0 0 2.6em}
+summary{cursor:pointer;color:var(--muted);font-size:.85rem}
+pre.readme{white-space:pre-wrap;word-break:break-word;font-size:.8rem;max-height:340px;overflow:auto;
+background:var(--chip);padding:10px;border-radius:6px;margin:6px 0 0}
+svg.spark{vertical-align:middle;overflow:visible}
+svg.spark polyline{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+svg.spark circle{fill:var(--accent);stroke:var(--card);stroke-width:1}
+svg.spark line.base{stroke:var(--line);stroke-width:1;stroke-dasharray:2 3}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);
+border-radius:10px;overflow:hidden;font-size:.88rem}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{color:var(--muted);font-weight:500;font-size:.8rem}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.empty{color:var(--muted);padding:20px 0}
+footer{color:var(--muted);font-size:.78rem;margin-top:30px}
+nav.days{display:flex;justify-content:space-between;margin-top:10px;font-size:.88rem}
+ul.archive{list-style:none;padding:0;margin:0}ul.archive li{padding:6px 0;border-bottom:1px solid var(--line)}
+@media (max-width:560px){.desc,.stats,details,.summary{margin-left:0}.hide-sm{display:none}}
+</style></head><body><main>
+<header><h1>GitHub Trending · 2026-12-15</h1>
+<div class="meta"><span class="st-ok">完成</span> · 開始 2026-12-15T05:43:43+08:00 · 結束 2026-12-15T05:44:00+08:00 · 13 個 repo · README 成功 13／失敗 0</div><nav class="days"><span></span><a href="archive.html">歷史</a><span></span></nav></header>
+<div class="chips" role="group" aria-label="語言篩選"><button class="chip on" data-lang="*">全部 13</button>
+<button class="chip" data-lang="Python">Python 3</button>
+<button class="chip" data-lang="TypeScript">TypeScript 3</button>
+<button class="chip" data-lang="Rust">Rust 2</button>
+<button class="chip" data-lang="C">C 1</button>
+<button class="chip" data-lang="C++">C++ 1</button>
+<button class="chip" data-lang="Go">Go 1</button>
+<button class="chip" data-lang="JavaScript">JavaScript 1</button>
+<button class="chip" data-lang="Jupyter Notebook">Jupyter Notebook 1</button>
+</div>
+<ol class="list">
+<li class="card" data-lang="TypeScript">
+<div class="top"><span class="rank">1</span><span><a class="name" href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">heygen-com/hyperframes</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</div>
+<div class="stats"><span>TypeScript</span><span>⭐ 今日 +1,923</span><span>總星數 103,917</span></div>
+<details><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/logo/dark.svg&quot;&gt;
+    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;docs/logo/light.svg&quot;&gt;
+    &lt;img alt=&quot;HyperFrames&quot; src=&quot;docs/logo/light.svg&quot; width=&quot;300&quot;&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://skills.sh/heygen-com/hyperframes&quot;&gt;&lt;img src=&quot;https://img.shields.io/endpoint?style=flat&amp;url=https%3A%2F%2Fskills.sh%2Fapi%2Fbadge%2Fheygen-com%2Fhyperframes&quot; alt=&quot;Skills downloads&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://www.star-history.com/heygen-com/hyperframes&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/badge?repo=heygen-com/hyperframes&amp;type=rank&amp;theme=dark&quot;&gt;&lt;img alt=&quot;GitHub top repository global rank&quot; src=&quot;https://api.star-history.com/badge?repo=heygen-com/hyperframes&amp;type=rank&quot; height=&quot;36&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://www.npmjs.com/package/hyperframes&quot;&gt;&lt;img src=&quot;https://img.shields.io/npm/v/hyperframes.svg?style=flat&quot; alt=&quot;npm version&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://www.npmjs.com/package/hyperframes&quot;&gt;&lt;img src=&quot;https://img.shields.io/npm/dm/hyperframes.svg?style=flat&quot; alt=&quot;npm downloads&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-Apache%202.0-blue.svg&quot; alt=&quot;License&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://nodejs.org&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/node-%3E%3D22.19-brightgreen&quot; alt=&quot;Node.js&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://discord.gg/fzbdWyjphr&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&amp;logoColor=white&quot; alt=&quot;Discord&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;&lt;b&gt;The open-source AI video editor: create, edit, remake.&lt;/b&gt;&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;Write HTML. Render video. Built for agents.&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://hyperframes.studio/agent?src=github-readme-top&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=top&quot;&gt;&lt;img src=&quot;docs/readme/try-in-browser.svg&quot; height=&quot;56&quot; alt=&quot;Try it free in your browser&quot;&gt;&lt;/a&gt;&amp;nbsp;&amp;nbsp;
+  &lt;a href=&quot;https://hyperframes.studio/studio/download?src=github-readme-download-top&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=download-top&quot;&gt;&lt;img src=&quot;docs/readme/download-app.svg&quot; height=&quot;56&quot; alt=&quot;Download for Mac, Windows and Linux&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://hyperframes.heygen.com/quickstart?utm_source=github&amp;utm_medium=readme&quot;&gt;Quickstart&lt;/a&gt; ·
+  &lt;a href=&quot;https://hyperframes.heygen.com/examples?utm_source=github&amp;utm_medium=readme&quot;&gt;Showcase&lt;/a&gt; ·
+  &lt;a href=&quot;https://hyperframes.heygen.com/catalog/blocks/data-chart?utm_source=github&amp;utm_medium=readme&quot;&gt;Catalog&lt;/a&gt; ·
+  &lt;a href=&quot;https://hyperframes.heygen.com/introduction?utm_source=github&amp;utm_medium=readme&quot;&gt;Docs&lt;/a&gt; ·
+  &lt;a href=&quot;https://discord.gg/fzbdWyjphr&quot;&gt;Discord&lt;/a&gt; ·
+  &lt;a href=&quot;https://x.com/HyperFrames_&quot;&gt;X&lt;/a&gt; ·
+  &lt;a href=&quot;https://www.youtube.com/@HyperFrames_Official&quot;&gt;YouTube&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;https://static.heygen.ai/hyperframes-oss/site/studio-launch-nib-sf-audio.mp4&quot;&gt;&lt;picture&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-26s-v3.avif&quot;&gt;&lt;img src=&quot;https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp&quot; width=&quot;800&quot; alt=&quot;HyperFrames Studio, the AI video editor: ask for a launch video, get an editable project, then mark one word and the agent changes just that&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/p&gt;
+
+HyperFrames is HeyGen&#x27;s AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that.
+
+Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring workflows. No React required.
+
+## Four ways to use it
+
+|                                        |</pre></details>
+</li>
+<li class="card" data-lang="JavaScript">
+<div class="top"><span class="rank">2</span><span><a class="name" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">mksglu/context-mode</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</div>
+<div class="stats"><span>JavaScript</span><span>⭐ 今日 +1,524</span><span>總星數 40,230</span></div>
+<details><summary>README 節錄</summary><pre class="readme"># Context Mode
+
+**A free, local plugin for 11 coding agents. It keeps tool output out of your agent&#x27;s context window and keeps all usage data on your machine. The plugin is free forever.**
+
+[![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&amp;color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&amp;logo=discord&amp;color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)
+
+**39K GitHub stars · 1.1M npm downloads** (read 2026-12-14, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)
+
+&gt; The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&amp;utm_medium=readme&amp;utm_content=quote)
+
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/hero-dark.png&quot;&gt;
+  &lt;img src=&quot;docs/assets/readme/hero-light.png&quot; alt=&quot;Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of output bytes saved (median of 36 rows with 10 KB or more of raw output). A full debugging session (row g-session-total): 281,261 B raw to 3,266 B in context, about 70K to 817 tokens (an estimate at 4 B per token). Resume after compaction (row e-long-session): a 442,893 B transcript to a 2,019 B block, about 111K to 505 tokens (an estimate). Runs in 10 coding agents with 9 MCP tools.&quot;&gt;
+&lt;/picture&gt;
+
+**Contents:** [Why](#why) · [Adoption](#adoption-stars-and-npm-downloads) · [Install](#install) · [Try it](#try-it) · [Use cases](#use-cases) · [Benchmarks](#benchmarks) · [How it works](#how-it-works) · [Tools](#tools) · [Security and privacy](#security-and-privacy) · [Context Mode Gateway](#context-mode-gateway) · [License](#license) · [Community](#community)
+
+## Why
+
+A coding agent reads files, runs commands and fetches pages, and every result goes into its context window.
+The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.
+
+- **The plugin is free forever.** Use it at home and at work, free of charge, under a source-available license.
+- **Runs on your machine.** The hooks, the sandbox and search run as local processes next to your agent.
+- **The plugin keeps your data on your machine.** Every index lives in `~/.context-mode`: one `context.db` per project.
+- **Zero telemetry.** The plugin keeps all usage data on your machine. [Security and privacy](#security-and-privacy) lists each network call it makes.
+- **Works offline after install.** Sandbox runs, file indexing and search use local SQLite and your own runtimes.
+- **Code Mode.** The agent writes a short script instead of reading the data, and only what the script prints reaches the context: see [How it works, step 5](#code-mode).
+- **Small replies.** On the 36 bench rows with 10 KB or more of raw output, the plugin&#x27;s median reply is 99.4% smaller than the raw output.
+
+## Adoption: stars and npm downloads
+
+&lt;table&gt;&lt;tr&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;https://contextmode.ai/open-source/stats?utm_source=github&amp;utm_medium=readme&amp;utm_content=adoption#stars&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/star-history-dark.png&quot;&gt;&lt;img src=&quot;docs/assets/readme/star-history-light.png&quot; alt=&quot;Line chart of cumulative GitHub stars for mksglu/context-mode sin</pre></details>
+</li>
+<li class="card" data-lang="Go">
+<div class="top"><span class="rank">3</span><span><a class="name" href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">abhinavxd/libredesk</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</div>
+<div class="stats"><span>Go</span><span>⭐ 今日 +773</span><span>總星數 4,891</span></div>
+<details><summary>README 節錄</summary><pre class="readme">&lt;a href=&quot;https://zerodha.tech&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/github-badge.svg&quot; align=&quot;right&quot; alt=&quot;Zerodha Tech Badge&quot; /&gt;&lt;/a&gt;
+
+&lt;br&gt;
+&lt;picture&gt;
+  &lt;source
+    media=&quot;(prefers-color-scheme: dark)&quot;
+    srcset=&quot;https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_white.png?v=2&quot;&gt;
+  &lt;source
+    media=&quot;(prefers-color-scheme: light)&quot;
+    srcset=&quot;https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_black.png?v=3&quot;&gt;
+  &lt;img
+    alt=&quot;LibreDesk&quot;
+    src=&quot;https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_white.png?v=4&quot;
+    width=&quot;250&quot;&gt;
+&lt;/picture&gt;
+
+&lt;br&gt; Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.
+
+![image](https://libredesk.io/hero-dark.png?v=1)
+
+
+Visit [libredesk.io](https://libredesk.io) for more info. Check out the [**live demo**](https://demo.libredesk.io/).
+
+## Features
+
+### Inbox and channels
+
+- **Shared inbox:** Handle email, live chat, and WhatsApp conversations in one place.
+- **Live chat:** Add a real-time chat widget to your website.
+- **WhatsApp:** Connect a number through the Meta Cloud API.
+- **Inbox organization:** Use teams, tags, custom statuses, custom attributes, snoozing, and search.
+
+### Help center and AI
+
+- **Help center:** Publish a searchable, multilingual knowledge base.
+- **AI assistant:** Answer live chat questions using your knowledge base and hand conversations to an agent when needed.
+- **Agent copilot:** Draft replies, summarize conversations, and find answers without leaving the inbox.
+
+### Workflow and reporting
+
+- **Automations:** Tag, assign, and route conversations using rules you define.
+- **Macros:** Send saved replies and apply conversation actions in one step.
+- **Auto assignment:** Distribute incoming conversations by agent capacity or your own criteria.
+- **SLA management:** Set response targets and get notified about conversations at risk of breaching them.
+- **CSAT and analytics:** Collect customer ratings and track response times, resolution rates, and agent activity.
+
+### Administration and integrations
+
+- **Permissions and SSO:** Create roles with per-action permissions and sign in through Google, Microsoft, or another OIDC provider.
+- **Activity logs:** Review actions performed by agents and admins.
+- **API and webhooks:** Connect LibreDesk to other systems and workflows.
+
+See [libredesk.io](https://libredesk.io) for the full feature set, or try the [live demo](https://demo.libredesk.io/).
+
+
+## Installation
+
+### Railway (1-click deploy)
+
+The fastest way to get a libredesk instance running. Railway provisions the app, Postgres, and Redis for you.
+
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/libredesk?referralCode=4gdm5b&amp;utm_medium=integration&amp;utm_source=template&amp;utm_campaign=generic)
+
+__________________
+
+### Docker
+
+The latest image is available on DockerHub at [`libredesk/libredesk:latest`](https://hub.docker.com/r/libredesk/libredesk/tags?page=1&amp;ordering=last_updated&amp;name=latest)
+
+```shell
+# Download the compose file and sample config file in the current directory.
+curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml
+curl -LO https://github.com/abhinavxd/libredesk/raw/main/config.sample.toml
+
+# Copy the config.sample.toml to config.toml and edit it as needed.
+cp config.sample.toml config.toml
+
+# Run the services in the background.
+docker compose up -d
+
+# Setting System user password.
+docker exec -it libredesk_app ./libredesk --set-system-user-password
+```
+
+Go to `http://localhost:9000` and login with username `System` and the password you set using the `--set-system-user-password` command.
+
+See [installation docs](https://docs.libredesk.io/getting-started/installation)
+
+__________________
+
+### Binary
+- Download the [latest release](https://github.com/abhinavxd/libredesk/releases) and extract the libredesk binary.
+- Edit config.toml as needed.
+- `./libredesk --install` to setup the Postgres DB.
+- Run `./libredesk --set-system-us</pre></details>
+</li>
+<li class="card" data-lang="Rust">
+<div class="top"><span class="rank">4</span><span><a class="name" href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon-rust/horizon</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Minecraft 26.3 rewritten in Rust.</div>
+<div class="stats"><span>Rust</span><span>⭐ 今日 +131</span><span>總星數 12,779</span></div>
+<details><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/media/readme/title-dark.png&quot;&gt;
+    &lt;img src=&quot;docs/media/readme/title-light.png&quot; alt=&quot;Horizon&quot; width=&quot;320&quot;&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;b&gt;Minecraft 26.3, rewritten from scratch in Rust.&lt;/b&gt;&lt;br&gt;
+  Play on existing worlds and servers.
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://playhorizon.dev/download&quot;&gt;&lt;img src=&quot;docs/media/readme/download-button.png&quot; alt=&quot;Download the Horizon launcher for Windows, macOS and Linux&quot; width=&quot;400&quot;&gt;&lt;/a&gt;&lt;br&gt;
+  &lt;sub&gt;You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository&#x27;s &lt;a href=&quot;https://github.com/horizon-rust/horizon/releases&quot;&gt;Releases&lt;/a&gt;. Other sources are not Horizon. See &lt;a href=&quot;docs/security.md#official-download-sources&quot;&gt;official download sources&lt;/a&gt;.&lt;/sub&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://playhorizon.dev/docs/install&quot;&gt;&lt;b&gt;Install guide&lt;/b&gt;&lt;/a&gt; ·
+  &lt;a href=&quot;https://playhorizon.dev/docs/&quot;&gt;&lt;b&gt;Docs&lt;/b&gt;&lt;/a&gt; ·
+  &lt;a href=&quot;https://playhorizon.dev/mods&quot;&gt;&lt;b&gt;Mods&lt;/b&gt;&lt;/a&gt; ·
+  &lt;a href=&quot;https://discord.gg/playhorizon&quot;&gt;&lt;b&gt;Discord&lt;/b&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;docs/media/readme/hero-lookout.webp&quot; alt=&quot;A player&#x27;s view from a wooden lookout over a village: a friend in diamond armour sneaks at the edge while a creeper flashes white behind her, another friend rides a horse between the houses below, and forest, snowy peaks and the sea run to the horizon&quot; width=&quot;100%&quot;&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;docs/media/readme/signs.webp&quot; alt=&quot;Three wooden signs: 3.5x faster start than modded Java, 38 percent more FPS than Java with Sodium, and a mod API to port your mods to Rust&quot; width=&quot;100%&quot;&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;sub&gt;*Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the &lt;a href=&quot;https://playhorizon.dev/benchmarks&quot;&gt;benchmarks page&lt;/a&gt;.&lt;/sub&gt;
+&lt;/p&gt;
+
+&lt;h2 align=&quot;center&quot;&gt;What you get&lt;/h2&gt;
+
+- **Vanilla Minecraft:** survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are.
+- **Multiplayer:** play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can [host a server](https://playhorizon.dev/docs/hosting) too.
+- **Mods:** Horizon&#x27;s own mod system, with mods like zoom and a minimap, and shader packs. Browse the [catalogue](https://playhorizon.dev/mods) or [make a mod](https://playhorizon.dev/docs/make-a-mod).
+- **Beyond vanilla:** terrain up to 1,024 chunks away, HDR, controller support, graphics presets and dynamic lights.
+- **Dedicated server:** Server software for high performance, low memory usage, and near instant startup. See [the server benchmark](docs/performance/server-benchmarks.md).
+
+&lt;h2 align=&quot;center&quot;&gt;What you need&lt;/h2&gt;
+
+- **Your own copy of Minecraft: Java Edition.** Horizon ships no Minecraft files. It builds them from the game you bought, so install version 26.3 and start it once.
+- **Windows, macOS or Linux:** Windows on x64 or ARM64, macOS 12 or later, Linux on x86-64.
+
+&lt;h2 align=&quot;center&quot;&gt;Made by the Horizon Team&lt;/h2&gt;
+
+&lt;table align=&quot;center&quot;&gt;
+  &lt;tr&gt;
+    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/kacpherek&quot;&gt;&lt;img src=&quot;https://github.com/kacpherek.png?size=160&quot; width=&quot;80&quot; alt=&quot;Kacper&quot;&gt;&lt;br&gt;&lt;b&gt;Kacper&lt;/b&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/Online5277&quot;&gt;&lt;img src=&quot;https://github.com/Online5277.png?size=160&quot; width=&quot;80&quot; alt=&quot;Cosmic&quot;&gt;&lt;br&gt;&lt;b&gt;Cosmic&lt;/b&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/levzzz5154&quot;&gt;&lt;img src=&quot;https://github.com/levzzz5154.png?size=160&quot; width=&quot;80&quot; alt=&quot;levzzz&quot;&gt;&lt;br&gt;&lt;b&gt;levzzz&lt;/b&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/rdbtCVS&quot;&gt;&lt;img src=&quot;https://github.com/rdbtCVS.png?size=160&quot; width=&quot;80&quot; alt=&quot;rdbt&quot;&gt;&lt;br&gt;&lt;b&gt;rdbt&lt;/b&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;140&quot;&gt;&lt;a href=&quot;https://github.com/dezer-x&quot;&gt;&lt;img </pre></details>
+</li>
+<li class="card" data-lang="Python">
+<div class="top"><span class="rank">5</span><span><a class="name" href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">openai/skills</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Skills Catalog for Codex</div>
+<div class="stats"><span>Python</span><span>⭐ 今日 +185</span><span>總星數 29,812</span></div>
+<details><summary>README 節錄</summary><pre class="readme">&gt; [!IMPORTANT]
+&gt; **This repository is deprecated.** For current Codex skill and plugin examples, use the [OpenAI Plugins repository](https://github.com/openai/plugins). If you want to add your own skills to Codex, follow the [Build plugins](https://developers.openai.com/codex/plugins/build) guide, which includes instructions for creating a skill-only plugin.
+
+# Agent Skills
+
+Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere.
+
+Codex uses skills to help package capabilities that teams and individuals can use to complete specific tasks in a repeatable way. This repository catalogs skills for use and distribution with Codex.
+
+Learn more:
+- [Using skills in Codex](https://developers.openai.com/codex/skills)
+- [Create custom skills in Codex](https://developers.openai.com/codex/skills/create-skill)
+- [Agent Skills open standard](https://agentskills.io)
+
+## Installing a skill
+
+Skills in [`.system`](skills/.system/) are automatically installed in the latest version of Codex.
+
+To install [curated](skills/.curated/) or [experimental](skills/.experimental/) skills, you can use the `$skill-installer` inside Codex.
+
+Curated skills can be installed by name (defaults to `skills/.curated`):
+
+```
+$skill-installer gh-address-comments
+```
+
+For experimental skills, specify the skill folder. For example:
+
+```
+$skill-installer install the create-plan skill from the .experimental folder
+```
+
+Or provide the GitHub directory URL:
+
+```
+$skill-installer install https://github.com/openai/skills/tree/main/skills/.experimental/create-plan
+```
+
+After installing a skill, restart Codex to pick up new skills.
+
+## License
+
+The license of an individual skill can be found directly inside the skill&#x27;s directory inside the `LICENSE.txt` file.
+</pre></details>
+</li>
+<li class="card" data-lang="Python">
+<div class="top"><span class="rank">6</span><span><a class="name" href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">Alishahryar1/free-claude-code</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</div>
+<div class="stats"><span>Python</span><span>⭐ 今日 +500</span><span>總星數 79,948</span></div>
+<details><summary>README 節錄</summary><pre class="readme">&lt;div align=&quot;center&quot;&gt;
+
+&lt;h1&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;assets/free-claude-code-wordmark-light.svg&quot;&gt;
+    &lt;img src=&quot;assets/free-claude-code-wordmark-dark.svg&quot; alt=&quot;Free Claude Code&quot; width=&quot;610&quot;&gt;
+  &lt;/picture&gt;
+&lt;/h1&gt;
+
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-2e7d32.svg?style=for-the-badge)](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE)
+[![Python 3.14](https://img.shields.io/badge/python-3.14-3776ab.svg?style=for-the-badge&amp;logo=python&amp;logoColor=white)](https://www.python.org/downloads/)
+[![Package Manager: uv](assets/package-manager-uv.svg)](https://github.com/astral-sh/uv)
+[![Testing: Pytest](https://img.shields.io/badge/Testing-Pytest-ad1457.svg?style=for-the-badge)](https://github.com/pytest-dev/pytest)
+[![Type Checker: Pyrefly](https://img.shields.io/badge/Type%20Checker-pyrefly-fdd835.svg?style=for-the-badge)](https://github.com/pyrefly-org/pyrefly)
+[![Formatter: Ruff](https://img.shields.io/badge/Formatter-ruff-bf4b00.svg?style=for-the-badge)](https://github.com/astral-sh/ruff)
+[![Logging: Loguru](https://img.shields.io/badge/logging-loguru-00695c.svg?style=for-the-badge)](https://github.com/Delgan/loguru)
+
+[Quick Start](#quick-start) · [Providers](#choose-a-provider) · [Integrations](#integrations) · [API](#use-the-api-directly) · [Phone](#use-from-your-phone) · [Manage](#manage-your-installation)
+
+&lt;/div&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;em&gt;Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.&lt;/em&gt;
+&lt;/p&gt;
+
+## Features
+
+- Route any supported harness to models from any supported provider.
+- 12 supported harnesses: [Claude Code](https://code.claude.com/docs/en/overview), [Codex](https://github.com/openai/codex), [Pi](https://github.com/earendil-works/pi), [OpenCode](https://github.com/anomalyco/opencode), [Cline](https://github.com/cline/cline), [Hermes](https://github.com/NousResearch/hermes-agent), [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [Grok Build](https://github.com/xai-org/grok-build), [Muse Code](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2/), [Aider](https://aider.chat/), [Antigravity CLI](https://antigravity.google/docs/getting-started/), or [VS Code Chat](https://code.visualstudio.com/).
+  - Preserved native streaming, tool use, and interleaved thinking for maximum performance.
+  - For Claude Code, route [Fable](https://www.anthropic.com/claude/fable), [Opus](https://www.anthropic.com/claude/opus), [Sonnet](https://www.anthropic.com/claude/sonnet), and [Haiku](https://www.anthropic.com/claude/haiku) to supported models.
+- Use any model through any of four APIs: [Anthropic Messages](https://platform.claude.com/docs/en/api/messages) (`/v1/messages`), [OpenAI Chat Completions](https://platform.openai.com/docs/api-reference/chat/create) (`/v1/chat/completions`), [OpenAI Responses](https://platform.openai.com/docs/api-reference/responses/create) (`/v1/responses`), or [Gemini](https://ai.google.dev/api/generate-content) (`generateContent`). See [Use The API Directly](#use-the-api-directly).
+- 61 supported providers, including free, paid, subscription, and local providers.
+  - 1.3B+ free tokens per month.
+  - FCC follows provider TOS and removes integrations if they stop being allowed.
+- Use through the terminal, desktop apps ([Codex App](https://learn.chatgpt.com/docs/app), [Claude Desktop](https://claude.ai/download), and [DeepSeek Desktop](https://github.com/deepseek-ai/deepseek-harness)), IDE extensions ([VS Code](https://code.visualstudio.com/) and [JetBrains](https://www.jetbrains.com/)), [your phone](#use-from-your-phone) ([Discord](https://discord.com/) and [Telegram](https://telegram.org/)), or your browser through native Code sessions.
+  - Voice notes supported for Discord and Telegram using local [Whisper](https://github.com/openai/whisper) or [NVIDIA NIM](https://docs.nvidia.com/nim/speech/latest/asr/deploy-a</pre></details>
+</li>
+<li class="card" data-lang="TypeScript">
+<div class="top"><span class="rank">7</span><span><a class="name" href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">twobirdsfly/Hentai-Park</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</div>
+<div class="stats"><span>TypeScript</span><span>⭐ 今日 +3,388</span><span>總星數 14,837</span></div>
+<details><summary>README 節錄</summary><pre class="readme">[简体中文](README.md) · [繁體中文](docs/i18n/zh-Hant/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Español](docs/i18n/es/README.md) · [Русский](docs/i18n/ru/README.md) · [العربية](docs/i18n/ar/README.md)
+
+&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;docs/images/banner.svg&quot; alt=&quot;HentaiPark · 18+&quot; width=&quot;100%&quot;&gt;&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://github.com/twobirdsfly/Hentai-Park/releases/latest&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/v/release/twobirdsfly/Hentai-Park?label=Download&amp;amp;color=C96442&quot; alt=&quot;Download&quot;&gt;&lt;/a&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/18%2B-Adult_content-C96442&quot; alt=&quot;18+&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Android_7.0%2B-333333&quot; alt=&quot;Android 7.0+&quot;&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;https://github.com/twobirdsfly/Hentai-Park/releases/latest&quot;&gt;下载&lt;/a&gt; · &lt;a href=&quot;#screenshots&quot;&gt;产品演示&lt;/a&gt; · &lt;a href=&quot;#features&quot;&gt;功能&lt;/a&gt; · &lt;a href=&quot;#faq&quot;&gt;常见问题&lt;/a&gt; · &lt;a href=&quot;https://github.com/twobirdsfly/Hentai-Park/issues&quot;&gt;反馈&lt;/a&gt;&lt;/p&gt;
+
+&gt; **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。
+
+## 下载与平台
+
+**[下载](https://github.com/twobirdsfly/Hentai-Park/releases/latest)**
+
+HentaiPark 最初只为 Android 手机开发。**目前唯一推荐日常使用的是 Android 手机版。** 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。
+
+- **Android 手机、Android 平板**：均可安装 Android 7.0+ APK，多数设备选 `arm64-v8a`。平板的大屏布局与交互仍在验证中。
+- **iPhone、iPad**：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。
+- **Windows**：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。
+- **macOS**：原生客户端仍在开发，当前发布页暂无 macOS 安装包。
+- **Linux** 可在 Ubuntu 26.04 x86_64 上[本地构建和安装](docs/linux/DEVELOPMENT.md)原生预览版，发布页暂未提供安装包。
+- **Web**：可[自行部署](clients/web/DEPLOYMENT.md)供一人使用，远程访问需要实例凭据，建议使用 HTTPS，可信私网也可用 HTTP 直连。各端之间没有自动同步。
+
+[平台说明与安装方法](docs/PLATFORMS.md)
+
+&lt;a id=&quot;screenshots&quot;&gt;&lt;/a&gt;
+
+## 产品演示
+
+https://github.com/user-attachments/assets/165f1524-9084-4437-bebb-fa9e23ebd316
+
+## 快速上手
+
+1. 在「发现」选择内容分类，浏览站点，或搜索作品、标签、链接与番号。
+2. 打开作品阅读或播放；将作品加入「收藏」，需要离线时选择下载。
+3. 从主页「继续看 → 全部」接着看，在「收藏 → 更新」查看新章节。
+
+需要登录或代理的站点，可在「我的 → 站点」与「我的 → 网络」中设置。
+
+&lt;a id=&quot;features&quot;&gt;&lt;/a&gt;
+
+## 功能概览
+
+| 功能 | 使用体验 |
+| --- | --- |
+| 跨站检索 | 按二次元、三次元和媒体类型筛选，多站搜索；粘贴链接或番号直达作品。 |
+| 阅读与观看 | 吃瓜图文与视频；漫画滚动、翻页与双页阅读；视频选集、倍速和续播；小说书签、标注与朗读。 |
+| 收藏与追更 | 分组整理收藏，保留阅读进度，查看新章节，订阅作者、频道与关键词。 |
+| 在线游戏 | 免下载安装包游玩网页游戏，可切换全屏与虚拟按键。 |
+| 离线与导出 | 下载漫画、视频、音声、小说、帖子与文章附件和游戏资源；导入导出 CBZ，将已完成的图集章节导出 PDF。 |
+| 榜单与反搜 | 浏览本子、里番与 JAV 榜单，用图片查找作品线索。 |
+| 作品资料 | 浏览、搜索与筛选作品资料，查看榜单原站详情，选择详情与搜索站点。 |
+| 原站互动信息 | 查看支持站点的评论、回复与图片，在支持的直播间显示弹幕。 |
+| 翻译与过滤 | 翻译标题、章节名、简介、标签、评论、正文、文本字幕和弹幕；当前语言词包优先，按标签屏蔽内容。 |
+| 隐私与备份 | 应用锁、无痕浏览、封面模糊，以及支持平台上的防截屏；备份收藏、进度、订阅与设置。 |
+
+## 支持的站点与服务
+
+[查看完整站点清单、排行榜与图片反搜服务](docs/SITES.md)
+
+**第三方插件**由各自的作者独立发布和维护。README 中的仓库推荐仅供参考，安装插件或更新前，请自行判断其安全性。
+
+&lt;a id=&quot;faq&quot;&gt;&lt;/a&gt;
+
+## 必要限制与常见问题
+
+酒馆会把消息、对话历史、角色设定、用户人格及匹配的世界书内容发送给所选 AI 服务，可能产生费用。无痕对话不自动保存，生成回复时仍会发送这些内容。参见[酒馆与世界书](docs/SITES.md)。
+
+在线搜索联想默认关闭。开启后，站点可能在你提交搜索前收到输入内容。无痕模式会关闭在线联想，暂停自动检查订阅、书库、应用和插件更新。
+
+不同站点提供的阅读、播放、评论、订阅和下载能力各不相同，以应用内实际显示为准。站点更新可能要求先升级应用。
+
+图片反搜会将图片发送至所选服务；本机反搜历史未加密。手动登录时密码与 Cookie 可见，请留意屏幕分享。
+
+**站点打不开或内容不可用？**
+
+先检查网络，再按应用提示登录、完成年龄确认或站点验证。部分地区可能需要 VPN 或代理；内容与权限由原站决定。 可自动处理的生日验证只在本机已确认成年后填写固定日期 1999-12-31，不读取真实生日。
+
+**评论和弹幕可以发送吗？**
+
+评论、回复与直播弹幕仅供阅读。部分游戏资源站需要回复解锁时，会先显示回复内容，经你确认后才发送。
+
+**如何保留收藏和进度？**
+
+在「我的 → 备份」导出或恢复 .parkbak。恢复时会合并数据。备份不含下载文件，可选择携带 Cookie 等站点登录与确认状态，供其他设备复用，过期或绑定设备的会话可能需要重新验证。含站点账号或 Cookie 的备份必须加密。
+
+手动备份默认使用密码加密。仅在不含凭据时才可选择明文，备份仍可能包含角色和聊天记录。自动备份使用本机密钥加密。旧版明文文件不会随升级加密，请妥善保管。
+
+Web 备份默认包含模型连接设置和参数。导出模型 API 密钥需明确勾选并加密。原生端的书库备份不包含模型密钥。
+
+在线游戏存档不包含在 .parkbak 中；游戏内单独导入导出仅覆盖 localStorage，不含 IndexedDB，导出文件未加密。
+
+**如何反馈问题？**
+
+通过 Issues 提供应用版本、站点名称和复现步骤。请隐藏账号、Cookie、Token、备份文件与完整签名链接。
+
+[日志说明](docs/DIAGNOSTICS.md)
+
+## Star History
+
+&lt;a href=&quot;https://www.star-history.com/#twobirdsfly/Hentai-Park&amp;amp;Date&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;amp;type=Date&amp;amp;theme=dark&quot;&gt;
+    &lt;source media=&quot;(prefers-color-sc</pre></details>
+</li>
+<li class="card" data-lang="Rust">
+<div class="top"><span class="rank">8</span><span><a class="name" href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">AlexsJones/llmfit</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Hundreds of models &amp; providers. One command to find what runs on your hardware.</div>
+<div class="stats"><span>Rust</span><span>⭐ 今日 +553</span><span>總星數 40,703</span></div>
+<details><summary>README 節錄</summary><pre class="readme"># llmfit
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;assets/icon.svg&quot; alt=&quot;llmfit icon&quot; width=&quot;128&quot; height=&quot;128&quot;&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;b&gt;English&lt;/b&gt; ·
+  &lt;a href=&quot;README.zh.md&quot;&gt;中文&lt;/a&gt; ·
+  &lt;a href=&quot;README.ja.md&quot;&gt;日本語&lt;/a&gt; ·
+  &lt;a href=&quot;README.de.md&quot;&gt;Deutsch&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://github.com/AlexsJones/llmfit/actions/workflows/ci.yml&quot;&gt;&lt;img src=&quot;https://github.com/AlexsJones/llmfit/actions/workflows/ci.yml/badge.svg&quot; alt=&quot;CI&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://crates.io/crates/llmfit&quot;&gt;&lt;img src=&quot;https://img.shields.io/crates/v/llmfit.svg&quot; alt=&quot;Crates.io&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-MIT-blue.svg&quot; alt=&quot;License&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://about.signpath.io&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/SignPath-signed-brightgreen?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0id2hpdGUiIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHBhdGggZD0iTTEwLjA2NyA0LjU2N2wtNC43MzQgNC43MzMtMS40LTEuNGExIDEgMCAwIDAtMS40MTQgMS40MTRsMi4xIDIuMWExIDEgMCAwIDAgMS40MTQgMGw1LjQ0LTUuNDRhMSAxIDAgMCAwLTEuNDE0LTEuNDE0eiIvPjwvc3ZnPg==&quot; alt=&quot;Signed with SignPath&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://trendshift.io/repositories/21325?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-21325&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/21325&quot; alt=&quot;AlexsJones%2Fllmfit | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. `llmfit` inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations.
+
+**🖧 New: cluster mode — plan what your GPU cluster serves, before you launch it.** Point llmfit at a Kubernetes cluster (`llmfit cluster init --kubernetes`), a Ray dashboard, or a hand-written `cluster.toml`. It ranks a model family&#x27;s vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the same nodes, and shows which GPUs each one takes with an estimate of concurrent sessions. Press `K` in the TUI, or run `llmfit cluster plan &lt;family&gt;` or `llmfit cluster place -w &lt;model&gt; -w &lt;model&gt;`. [Read the cluster guide →](docs/cluster.md)
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;assets/cluster.gif&quot; alt=&quot;Cluster Plan: searching for GLM-5.3, ranking its variants across an 8-node B200 pool, laying them out as replicas, then adding two more models to share the GPUs&quot;&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;assets/cluster-plan-several.png&quot; alt=&quot;Cluster Plan page: three models sharing one cluster, each GPU in the grid carrying its model letter and replica number&quot; width=&quot;900&quot;&gt;
+&lt;/p&gt;
+
+**📊 New: benchmark &amp; share — real numbers from your machine, better estimates for everyone.** Download a model, serve it, and measure real tok/s on your hardware — then contribute the results back to the project as a PR, straight from the TUI. No `gh` CLI, no third-party account. Every run is saved locally first, your own measurements replace estimates in the fit table, and each merged submission ships in the next release: anyone on identical hardware gets measured `✓` numbers before they ever run a benchmark. [Follow the step-by-step benchmarking guide →](docs/benchmarking.md)
+
+![llmfit demo: searching for a model, simulating different hardware, and planning a deployment](assets/demo.gif)
+
+## Features
+
+- **Hardware Auto-Detection**: Detects CPU cores, system RAM, available discrete/integrated GPUs, VRAM, and unified memory architecture (NVIDIA CUDA, Apple Silicon, AMD ROCm, Intel OneAPI).
+- **Model Compatibility Engine**: Analyzes model parameter counts, context lengths, and quantization formats (GGUF, AWQ, GPTQ, EXL2) to project memory footprints and tokens-per-second performance.
+- **Interactive TUI &amp; Web Dashboard**: Choose between a lightweight, zero-dependency terminal interface or a feature-rich web dashboa</pre></details>
+</li>
+<li class="card" data-lang="TypeScript">
+<div class="top"><span class="rank">9</span><span><a class="name" href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">KeygraphHQ/shannon</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</div>
+<div class="stats"><span>TypeScript</span><span>⭐ 今日 +672</span><span>總星數 54,005</span></div>
+<details><summary>README 節錄</summary><pre class="readme">&gt; [!NOTE]
+&gt; **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.
+
+&lt;div align=&quot;center&quot;&gt;
+
+&lt;picture&gt;
+&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/github-banner-dark.png&quot;&gt;
+&lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/github-banner-light.png&quot;&gt;
+&lt;img src=&quot;./assets/github-banner-light.png&quot; alt=&quot;Shannon, AI Pentester for Web Apps and APIs, by Keygraph&quot; width=&quot;100%&quot;&gt;
+&lt;/picture&gt;
+
+&lt;a href=&quot;https://trendshift.io/repositories/15604&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/15604&quot; alt=&quot;KeygraphHQ%2Fshannon | Trendshift&quot; style=&quot;width: 250px; height: 55px;&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
+
+### Shannon is an autonomous, AI pentester for web applications and APIs.
+
+It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.**
+
+**This repository is Shannon: the full open-source agent, run locally from your command line.**
+
+&lt;p&gt;&lt;strong&gt;Launch Shannon&lt;/strong&gt;&lt;/p&gt;
+
+```bash
+npx @keygraph/shannon@latest
+```
+
+&lt;sub&gt;The interactive launcher will guide you through setup and your first pentest.&lt;/sub&gt;
+
+---
+
+&lt;a href=&quot;https://discord.gg/9ZqQPuhJB7&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/discord_button_dark.png&quot;&gt;&lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/discord_button_light.png&quot;&gt;&lt;img src=&quot;./assets/discord_button_light.png&quot; height=&quot;40&quot; alt=&quot;Join Discord&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;a href=&quot;https://keygraph.io/?utm_source=github&amp;amp;utm_medium=referral&amp;amp;utm_campaign=shannon_oss_2026q4&amp;amp;utm_content=readme_header_button&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/keygraph_button_dark.png&quot;&gt;&lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/keygraph_button_light.png&quot;&gt;&lt;img src=&quot;./assets/keygraph_button_light.png&quot; height=&quot;40&quot; alt=&quot;Visit Keygraph.io&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
+
+---
+
+&lt;/div&gt;
+
+&gt; [!TIP]
+&gt; **AI agents and LLMs:** start with [llms.txt](llms.txt) for a concise map of this repository, or use [llms-full.txt](llms-full.txt) for the README and docs combined into one file.
+
+
+
+## Table of Contents
+
+- [Table of Contents](#table-of-contents)
+- [What is Shannon?](#what-is-shannon)
+  - [Why Shannon Exists](#why-shannon-exists)
+  - [Why &quot;Shannon&quot;?](#why-shannon)
+  - [Not a replacement for human pentesters](#not-a-replacement-for-human-pentesters)
+- [Shannon in Action](#shannon-in-action)
+- [Quick Start](#quick-start)
+  - [Prerequisites](#prerequisites)
+  - [Run Shannon](#run-shannon)
+- [Key Capabilities](#key-capabilities)
+- [CI/CD Integrations](#cicd-integrations)
+  - [GitHub Actions](#github-actions)
+- [Editions](#editions)
+- [Architecture](#architecture)
+- [Documentation](#documentation)
+- [Safety, Scope, and Limitations](#safety-scope-and-limitations)
+- [License](#license)
+- [Acknowledgements](#acknowledgements)
+- [About Keygraph](#about-keygraph)
+- [Community and Support](#community-and-support)
+- [Common Questions](#common-questions)
+  - [Can I self-host Shannon?](#can-i-self-host-shannon)
+  - [Does Shannon support bring your own key (BYOK)?](#does-shannon-support-bring-your-own-key-byok)
+  - [Does Shannon output SARIF?](#does-shannon-output-sarif)
+  - [Which AI providers does Shannon support?](#which-ai-providers-does-shannon-support)
+  - [Can I run Shannon on a local or self-hosted model?](#can-i-run-shannon-on-a-local-or-self-hosted-model)
+  - [Does Shannon actually exploit vulnerabilities, or just scan?](#does-shannon-actually-exploit-vulnerabilities-or-just-scan)
+
+
+
+## What is Shannon?
+
+Shannon is an autonomous AI pentester developed by [Keygraph](https://keygraph.io/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=shannon_oss_2026q4&amp;utm_content=readme_intro). It performs security testing of web application</pre></details>
+</li>
+<li class="card" data-lang="Python">
+<div class="top"><span class="rank">10</span><span><a class="name" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">The agent that grows with you</div>
+<div class="stats"><span>Python</span><span>⭐ 今日 +676</span><span>總星數 272,242</span></div>
+<details><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;assets/banner.png&quot; alt=&quot;Hermes Agent&quot; width=&quot;100%&quot;&gt;
+&lt;/p&gt;
+
+# Hermes Agent ☤
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://hermes-agent.nousresearch.com/&quot;&gt;Hermes Agent&lt;/a&gt; | &lt;a href=&quot;https://hermes-agent.nousresearch.com/&quot;&gt;Hermes Desktop&lt;/a&gt;
+&lt;/p&gt;
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://hermes-agent.nousresearch.com/docs/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge&quot; alt=&quot;Documentation&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://discord.gg/NousResearch&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&quot; alt=&quot;Discord&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/NousResearch/hermes-agent/blob/main/LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/License-MIT-green?style=for-the-badge&quot; alt=&quot;License: MIT&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://nousresearch.com&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Built%20by-Nous%20Research-blueviolet?style=for-the-badge&quot; alt=&quot;Built by Nous Research&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;README.zh-CN.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Lang-中文-red?style=for-the-badge&quot; alt=&quot;中文&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;README.ur-pk.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Lang-اردو-green?style=for-the-badge&quot; alt=&quot;اردو&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;README.es.md&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Lang-Español-orange?style=for-the-badge&quot; alt=&quot;Español&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+**The self-improving AI agent built by [Nous Research](https://nousresearch.com).** It&#x27;s the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It&#x27;s not tied to your laptop — talk to it from Telegram while it works on a cloud VM.
+
+Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://hermes-agent.nousresearch.com/docs/integrations/providers). Switch with `hermes model` — no code changes, no lock-in.
+
+&lt;table&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;A real terminal interface&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Lives where you do&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;A closed learning loop&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. &lt;a href=&quot;https://github.com/plastic-labs/honcho&quot;&gt;Honcho&lt;/a&gt; dialectic user modeling. Compatible with the &lt;a href=&quot;https://agentskills.io&quot;&gt;agentskills.io&lt;/a&gt; open standard.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Scheduled automations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Built-in cron scheduler with delivery to any platform. Daily reports, nightly backups, weekly audits — all in natural language, running unattended.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Delegates and parallelizes&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Spawn isolated subagents for parallel workstreams. In Desktop, choose their provider, model, and limits under Settings → Model → Subagents, then Apply the complete route. Write Python scripts that call tools via RPC, collapsing multi-step pipelines into zero-context-cost turns.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Runs anywhere, not just your laptop&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Six built-in terminal backends — local, Docker, SSH, Modal, Daytona, and Vercel Sandbox — plus plugin backends such as Singularity/Apptainer. Daytona and Modal offer serverless persistence — your agent&#x27;s environment hibernates when idle and wakes on demand, costing nearly nothing between sessions. Run it on a $5 VPS or a GPU cluster.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;b&gt;Research-ready&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Batch trajectory generation, trajectory compression for training</pre></details>
+</li>
+<li class="card" data-lang="C++">
+<div class="top"><span class="rank">11</span><span><a class="name" href="https://github.com/qbittorrent/qBittorrent" target="_blank" rel="noopener noreferrer">qbittorrent/qBittorrent</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">qBittorrent BitTorrent client</div>
+<div class="stats"><span>C++</span><span>⭐ 今日 +110</span><span>總星數 42,570</span></div>
+<details><summary>README 節錄</summary><pre class="readme"># qBittorrent - A BitTorrent client in Qt
+
+[![GitHub Actions CI Status](https://github.com/qbittorrent/qBittorrent/actions/workflows/ci_ubuntu.yaml/badge.svg)](https://github.com/qbittorrent/qBittorrent/actions)
+
+qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses
+[libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg.
+
+It aims to be a good alternative to all other BitTorrent clients
+out there. qBittorrent is fast, stable and provides Unicode
+support as well as many features.
+
+The free [IP to Country Lite database] by [DB-IP] is used for resolving the countries of peers.
+The database is licensed under the [Creative Commons Attribution 4.0 International License].
+
+[BitTorrent]: https://en.wikipedia.org/wiki/BitTorrent
+[Creative Commons Attribution 4.0 International License]: https://creativecommons.org/licenses/by/4.0/
+[DB-IP]: https://db-ip.com/
+[IP to Country Lite database]: https://db-ip.com/db/download/ip-to-country-lite
+[libtorrent]: https://libtorrent.org/
+
+## Installation
+
+Refer to the [INSTALL] file.
+
+[INSTALL]: INSTALL
+
+## License
+
+Refer to the [COPYING] file.
+
+[COPYING]: COPYING
+
+## PGP Public Key
+
+Starting from v3.3.4 all source tarballs and binaries are signed. \
+The key currently used is 4096R/[5B7CC9A2](https://pgp.mit.edu/pks/lookup?op=get&amp;search=0x6E4A2D025B7CC9A2) with fingerprint `D8F3DA77AAC6741053599C136E4A2D025B7CC9A2`. \
+You can also [download it](https://github.com/qbittorrent/qBittorrent/raw/master/5B7CC9A2.asc). \
+**PREVIOUSLY** the following key was used to sign the v3.3.4 source tarballs and v3.3.4 Windows installer **only**: 4096R/[520EC6F6](https://pgp.mit.edu/pks/lookup?op=get&amp;search=0xA1ACCAE4520EC6F6) with fingerprint `F4A5FD201B117B1C2AB590E2A1ACCAE4520EC6F6`.
+
+## Misc
+
+For more information please visit:
+&lt;https://www.qbittorrent.org&gt;
+
+Check out our wiki at:
+&lt;https://wiki.qbittorrent.org&gt;
+
+Use the forum for troubleshooting before reporting bugs:
+&lt;https://forum.qbittorrent.org&gt;
+
+Please report any bug (or feature request) to:
+&lt;https://bugs.qbittorrent.org&gt;
+
+Official IRC channel:
+[#qbittorrent on irc.libera.chat](ircs://irc.libera.chat:6697/qbittorrent)
+
+-----------------------------------------------------
+
+sledgehammer999 \&lt;&lt;sledgehammer999@qbittorrent.org&gt;\&gt;
+</pre></details>
+</li>
+<li class="card" data-lang="Jupyter Notebook">
+<div class="top"><span class="rank">12</span><span><a class="name" href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">openai/openai-cookbook</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Examples and guides for using the OpenAI API</div>
+<div class="stats"><span>Jupyter Notebook</span><span>⭐ 今日 +70</span><span>總星數 78,079</span></div>
+<details><summary>README 節錄</summary><pre class="readme">&lt;a href=&quot;https://cookbook.openai.com/#gh-dark-mode-only&quot;&gt;&lt;img alt=&quot;OpenAI Cookbook Logo&quot; src=&quot;/images/openai-cookbook-white.png&quot; width=&quot;400&quot;&gt;&lt;/a&gt;
+&lt;a href=&quot;https://cookbook.openai.com/#gh-light-mode-only&quot;&gt;&lt;img alt=&quot;OpenAI Cookbook Logo&quot; src=&quot;/images/openai-cookbook.png&quot; width=&quot;400&quot;&gt;&lt;/a&gt;
+
+&lt;h3&gt;&lt;/h3&gt;
+ 
+&gt; ✨ Navigate at [cookbook.openai.com](https://cookbook.openai.com)
+
+Example code and guides for accomplishing common tasks with the [OpenAI API](https://platform.openai.com/docs/introduction). To run these examples, you&#x27;ll need an OpenAI account and associated API key ([create a free account here](https://platform.openai.com/signup)). Set an environment variable called `OPENAI_API_KEY` with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an `.env` file at the root of your repo containing `OPENAI_API_KEY=&lt;your API key&gt;`, which will be picked up by the notebooks.
+
+Most code examples are written in Python, though the concepts can be applied in any language.
+
+For other useful tools, guides and courses, check out these [related resources from around the web](https://cookbook.openai.com/related_resources).
+
+## License
+
+MIT License
+</pre></details>
+</li>
+<li class="card" data-lang="C">
+<div class="top"><span class="rank">13</span><span><a class="name" href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">Genymobile/scrcpy</a><span class="badge b-new">🆕 新上榜</span></span></div>
+<div class="desc">Display and control your Android device</div>
+<div class="stats"><span>C</span><span>⭐ 今日 +310</span><span>總星數 157,725</span></div>
+<details><summary>README 節錄</summary><pre class="readme">&gt; [!WARNING]
+&gt; **This GitHub repo (&lt;https://github.com/Genymobile/scrcpy&gt;) is the only official
+source for the project. Do not download releases from random websites, even if
+their name contains `scrcpy`.**
+
+# scrcpy (v5.1)
+
+&lt;img src=&quot;app/data/scrcpy.svg&quot; width=&quot;128&quot; height=&quot;128&quot; alt=&quot;scrcpy&quot; align=&quot;right&quot; /&gt;
+
+_pronounced &quot;**scr**een **c**o**py**&quot;_
+
+This application mirrors Android devices (video and audio) connected via USB or
+[TCP/IP](doc/connection.md#tcpip-wireless) and allows control using the
+computer&#x27;s keyboard and mouse. It does not require _root_ access or an app
+installed on the device. It works on _Linux_, _Windows_, and _macOS_.
+
+[![Linux](https://img.shields.io/badge/Linux-download-orange?style=for-the-badge&amp;logo=linux)](doc/linux.md)&amp;nbsp;
+[![Windows](https://img.shields.io/badge/Windows-download-blue?style=for-the-badge&amp;logo=windows)](doc/windows.md)&amp;nbsp;
+[![macOS](https://img.shields.io/badge/macOS-download-brightgreen?style=for-the-badge&amp;logo=apple)](doc/macos.md)&amp;nbsp;
+
+![screenshot](assets/screenshot-debian-600.jpg)
+
+It focuses on:
+
+ - **lightness**: native, displays only the device screen
+ - **performance**: 30~120fps, depending on the device
+ - **quality**: 1920×1080 or above
+ - **low latency**: [35~70ms][lowlatency]
+ - **low startup time**: ~1 second to display the first image
+ - **non-intrusiveness**: nothing is left installed on the Android device
+ - **user benefits**: no account, no ads, no internet required
+ - **freedom**: free and open source software
+
+[lowlatency]: https://github.com/Genymobile/scrcpy/pull/646
+
+Its features include:
+ - [audio forwarding](doc/audio.md) (Android 11+)
+ - [recording](doc/recording.md)
+ - [virtual display](doc/virtual-display.md)
+ - mirroring with [Android device screen off](doc/device.md#turn-screen-off)
+ - [copy-paste](doc/control.md#copy-paste) in both directions
+ - [configurable quality](doc/video.md)
+ - [camera mirroring](doc/camera.md) (Android 12+)
+ - [mirroring as a webcam (V4L2)](doc/v4l2.md) (Linux-only)
+ - physical [keyboard][hid-keyboard] and [mouse][hid-mouse] simulation (HID)
+ - [gamepad](doc/gamepad.md) support
+ - [OTG mode](doc/otg.md)
+ - and more…
+
+[hid-keyboard]: doc/keyboard.md#physical-keyboard-simulation
+[hid-mouse]: doc/mouse.md#physical-mouse-simulation
+
+## Prerequisites
+
+The Android device requires at least API 21 (Android 5.0).
+
+[Audio forwarding](doc/audio.md) is supported for API &gt;= 30 (Android 11+).
+
+Make sure you [enabled USB debugging][enable-adb] on your device(s).
+
+[enable-adb]: https://developer.android.com/studio/debug/dev-options#enable
+
+On some devices (especially Xiaomi), you might get the following error:
+
+```
+Injecting input events requires the caller (or the source of the instrumentation, if any) to have the INJECT_EVENTS permission.
+```
+
+In that case, you need to enable [an additional option][control] `USB debugging
+(Security Settings)` (this is an item different from `USB debugging`) to control
+it using a keyboard and mouse. Rebooting the device is necessary once this
+option is set.
+
+[control]: https://github.com/Genymobile/scrcpy/issues/70#issuecomment-373286323
+
+Note that USB debugging is not required to run scrcpy in [OTG mode](doc/otg.md).
+
+
+## Get the app
+
+ - [Linux](doc/linux.md)
+ - [Windows](doc/windows.md) (read [how to run](doc/windows.md#run))
+ - [macOS](doc/macos.md)
+
+
+## Must-know tips
+
+ - [Reducing resolution](doc/video.md#size) may greatly improve performance
+   (`scrcpy -m1024`)
+ - [_Right-click_](doc/mouse.md#mouse-bindings) triggers `BACK`
+ - [_Middle-click_](doc/mouse.md#mouse-bindings) triggers `HOME`
+ - &lt;kbd&gt;Alt&lt;/kbd&gt;+&lt;kbd&gt;f&lt;/kbd&gt; toggles [fullscreen](doc/window.md#fullscreen)
+ - There are many other [shortcuts](doc/shortcuts.md)
+
+
+## Usage examples
+
+There are a lot of options, [documented](#user-documentation) in separate pages.
+Here are just some common examples.
+
+ - Capture the screen in H.265 (better quality), limit the size to 1920, limit
+   the frame rate to 60fps, disable audio, and control the device </pre></details>
+</li>
+</ol>
+<h2>近 30 天上榜最多</h2>
+<table><thead><tr><th>Repo</th><th class="hide-sm">語言</th><th>天數</th><th>最佳</th><th>排名變化</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">heygen-com/hyperframes</a></td><td class="hide-sm">TypeScript</td><td class="num">1</td><td class="num">#1</td><td></td></tr>
+<tr><td><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">mksglu/context-mode</a></td><td class="hide-sm">JavaScript</td><td class="num">1</td><td class="num">#2</td><td></td></tr>
+<tr><td><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">abhinavxd/libredesk</a></td><td class="hide-sm">Go</td><td class="num">1</td><td class="num">#3</td><td></td></tr>
+<tr><td><a href="https://github.com/horizon-rust/horizon" target="_blank" rel="noopener noreferrer">horizon-rust/horizon</a></td><td class="hide-sm">Rust</td><td class="num">1</td><td class="num">#4</td><td></td></tr>
+<tr><td><a href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">openai/skills</a></td><td class="hide-sm">Python</td><td class="num">1</td><td class="num">#5</td><td></td></tr>
+<tr><td><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">Alishahryar1/free-claude-code</a></td><td class="hide-sm">Python</td><td class="num">1</td><td class="num">#6</td><td></td></tr>
+<tr><td><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">twobirdsfly/Hentai-Park</a></td><td class="hide-sm">TypeScript</td><td class="num">1</td><td class="num">#7</td><td></td></tr>
+<tr><td><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener noreferrer">AlexsJones/llmfit</a></td><td class="hide-sm">Rust</td><td class="num">1</td><td class="num">#8</td><td></td></tr>
+<tr><td><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">KeygraphHQ/shannon</a></td><td class="hide-sm">TypeScript</td><td class="num">1</td><td class="num">#9</td><td></td></tr>
+<tr><td><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a></td><td class="hide-sm">Python</td><td class="num">1</td><td class="num">#10</td><td></td></tr>
+<tr><td><a href="https://github.com/qbittorrent/qBittorrent" target="_blank" rel="noopener noreferrer">qbittorrent/qBittorrent</a></td><td class="hide-sm">C++</td><td class="num">1</td><td class="num">#11</td><td></td></tr>
+<tr><td><a href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">openai/openai-cookbook</a></td><td class="hide-sm">Jupyter Notebook</td><td class="num">1</td><td class="num">#12</td><td></td></tr>
+<tr><td><a href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">Genymobile/scrcpy</a></td><td class="hide-sm">C</td><td class="num">1</td><td class="num">#13</td><td></td></tr>
+</tbody></table>
+<footer>產生時間 2026-12-15 06:02 · TrendDigest</footer>
+</main><script>
+(function(){var chips=document.querySelectorAll('.chip');
+chips.forEach(function(c){c.addEventListener('click',function(){
+chips.forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+var v=c.getAttribute('data-lang');
+document.querySelectorAll('li.card').forEach(function(li){
+li.style.display=(v==='*'||li.getAttribute('data-lang')===v)?'':'none';});});});})();
+</script></body></html>
