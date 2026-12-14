@@ -1,63 +1,103 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<title>GitHub Trending 歷史</title>
+<title>GitHub Trending · 歷史</title>
+<meta name="description" content="每日 GitHub Trending 排行：今日新增星數、新上榜與連續上榜天數。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap">
 <style>
-:root{--bg:#f7f7f5;--card:#fff;--fg:#1d1d1f;--muted:#6b6b70;--line:#e3e3e0;
---accent:#2f6fde;--chip:#efefec;--new:#1f7a3d;--newbg:#e3f4e8;--hot:#b4461b;--hotbg:#fbe9e0;
---ok:#1f7a3d;--bad:#b42318}
-@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1d1d20;--fg:#ececef;
---muted:#9a9aa2;--line:#2e2e33;--accent:#7aa7ff;--chip:#2a2a2f;--new:#7fd99a;--newbg:#1d3326;
---hot:#ff9f73;--hotbg:#3a2419;--ok:#7fd99a;--bad:#ff8a80}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);
-font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Segoe UI",sans-serif}
-main{max-width:860px;margin:0 auto;padding:20px 14px 60px}
-header h1{font-size:1.35rem;margin:0 0 4px}
-.meta{color:var(--muted);font-size:.88rem}
-.st-ok{color:var(--ok)}.st-warn{color:var(--bad)}.st-failed{color:var(--bad)}.st-running{color:var(--muted)}
-.err{color:var(--bad);font-size:.85rem;margin-top:4px;white-space:pre-wrap;word-break:break-word}
-h2{font-size:1.05rem;margin:28px 0 10px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 8px}
-.chip{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:999px;
-padding:3px 11px;font-size:.82rem;cursor:pointer}
-.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
-ol.list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
-.top{display:flex;gap:10px;align-items:baseline}
-.rank{color:var(--muted);font-variant-numeric:tabular-nums;min-width:1.8em;text-align:right;font-weight:600}
-.name{font-weight:600;word-break:break-all}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.badge{display:inline-block;font-size:.75rem;border-radius:6px;padding:0 6px;margin-left:6px;
-white-space:nowrap;font-weight:500}
-.b-new{color:var(--new);background:var(--newbg)}.b-hot{color:var(--hot);background:var(--hotbg)}
-.desc{margin:4px 0 0 2.6em;color:var(--fg)}
-.summary{margin:6px 0 0 2.6em;padding:6px 10px;border-left:3px solid var(--accent);background:var(--chip);
-border-radius:4px;font-size:.92rem}
-.stats{margin:6px 0 0 2.6em;color:var(--muted);font-size:.85rem;display:flex;flex-wrap:wrap;
-gap:4px 14px;align-items:center;font-variant-numeric:tabular-nums}
-details{margin:6px 0 0 2.6em}
-summary{cursor:pointer;color:var(--muted);font-size:.85rem}
-pre.readme{white-space:pre-wrap;word-break:break-word;font-size:.8rem;max-height:340px;overflow:auto;
-background:var(--chip);padding:10px;border-radius:6px;margin:6px 0 0}
+:root{color-scheme:dark;--bg:#0b1433;--panel:#121c44;--panel2:#18245a;--ink:#eef1fb;--muted:#9ba5cc;
+--line:#26326a;--c1:#3b4fd8;--c2:#4fc1c6;--c3:#f7e463;--c4:#e8452c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:clip;
+font:16px/1.55 "Red Hat Text","PingFang TC","Noto Sans TC",-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+h1,h2,.fig b,.rk,.n{font-family:"Red Hat Display","PingFang TC","Noto Sans TC",sans-serif}
+header{padding:26px 0 8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.top a{color:var(--ink)}.top a:hover{color:var(--c3)}
+.days{display:flex;gap:16px}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.05;font-weight:800;margin:18px 0 8px;overflow-wrap:anywhere}
+.lede{color:var(--muted);margin:0 0 20px;max-width:70ch}
+.lede b{color:var(--ink);font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);
+border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:22px}
+.fig{background:var(--panel);padding:14px 16px}
+.fig b{display:block;font-size:clamp(22px,3vw,30px);font-weight:700;line-height:1.1}
+.fig span{color:var(--muted);font-size:13px}
+.fig.hot b{color:var(--c3)}
+.run{font-size:13px;color:var(--muted);margin:-8px 0 18px}
+.run .warn,.run .failed{color:var(--c4)}
+.err{color:var(--c4);font-size:13px;margin:-10px 0 18px;white-space:pre-wrap;overflow-wrap:anywhere}
+.chart{background:var(--panel);border-radius:14px;padding:18px 18px 12px;margin-bottom:34px}
+.chart h2{margin:0 0 12px}
+.bar{display:grid;grid-template-columns:2.2em minmax(0,15em) minmax(0,1fr) 4.6em;gap:10px;align-items:center;
+padding:4px 0;font-size:14px}
+.bar:hover .nm{color:var(--c3)}
+.bar .rk{color:var(--muted);text-align:right;font-weight:700}
+.bar .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .tr{height:14px;border-radius:7px;background:var(--panel2);overflow:hidden}
+.bar .fl{height:100%;border-radius:7px}
+.bar .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.note{color:var(--muted);font-size:13px;margin:8px 0 0}
+h2{font-size:22px;font-weight:700;margin:0 0 14px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.head h2{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:14px;color:var(--ink);background:transparent;border:1px solid var(--line);
+border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}
+.chip:hover{border-color:var(--muted)}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible{outline:2px solid var(--c3);outline-offset:2px}
+.grid{list-style:none;padding:0;margin:0 0 40px;display:flex;flex-direction:column;gap:16px}
+.card{background:var(--panel);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px}
+.card:target{outline:2px solid var(--c3)}
+.ch{display:flex;gap:14px;align-items:flex-start}
+.ch .rk{font-size:30px;font-weight:800;line-height:1;min-width:1.3em}
+.ch .t{flex:1}
+.own{color:var(--muted);font-size:14px;display:block}
+.nm2{font-size:19px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.nm2:hover{color:var(--c3)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tag{font-size:12px;font-weight:600;border-radius:6px;padding:1px 8px}
+.tag.new{background:var(--c4);color:#fff}
+.tag.hot{background:var(--c3);color:#231d00}
+.blk{background:var(--panel2);border-radius:10px;padding:10px 14px}
+.lb{display:block;color:var(--muted);font-size:13px;margin-bottom:2px}
+.summary{font-size:16px;line-height:1.6}
+.desc{margin:0;color:#c3c9e4;font-size:14px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-radius:10px;overflow:hidden}
+.nums div{background:var(--panel2);padding:8px 12px}
+.nums b{font-family:"Red Hat Display","PingFang TC",sans-serif;font-weight:700;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.nums b.up{color:var(--c3)}
+.stats{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;color:var(--muted);font-size:14px;
+font-variant-numeric:tabular-nums;margin-top:auto}
+.stats .up{color:var(--ink);font-weight:600}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
+details summary{cursor:pointer;color:var(--muted);font-size:14px;min-height:24px}
+details summary:hover{color:var(--ink)}
+pre.readme{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.5;max-height:320px;overflow:auto;
+background:var(--bg);padding:12px;border-radius:8px;margin:8px 0 0;color:#c9cfe8}
 svg.spark{vertical-align:middle;overflow:visible}
-svg.spark polyline{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-svg.spark circle{fill:var(--accent);stroke:var(--card);stroke-width:1}
+svg.spark polyline{fill:none;stroke:var(--c2);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+svg.spark circle{fill:var(--c3)}
 svg.spark line.base{stroke:var(--line);stroke-width:1;stroke-dasharray:2 3}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);
-border-radius:10px;overflow:hidden;font-size:.88rem}
-th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
-th{color:var(--muted);font-weight:500;font-size:.8rem}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{color:var(--muted);font-weight:500;font-size:13px}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
-tr:last-child td{border-bottom:0}
-.empty{color:var(--muted);padding:20px 0}
-footer{color:var(--muted);font-size:.78rem;margin-top:30px}
-nav.days{display:flex;justify-content:space-between;margin-top:10px;font-size:.88rem}
-ul.archive{list-style:none;padding:0;margin:0}ul.archive li{padding:6px 0;border-bottom:1px solid var(--line)}
-@media (max-width:560px){.desc,.stats,details,.summary{margin-left:0}.hide-sm{display:none}}
-</style></head><body><main>
-<header><h1>GitHub Trending · 歷史</h1><nav class="days"><a href="index.html">← 今天</a></nav></header>
-<ul class="archive">
-<li><a href="2026-12-15.html">2026-12-15</a> <span class="meta">· 13 個 · 第 1 名 heygen-com/hyperframes</span></li>
-</ul></main></body></html>
+td a:hover{color:var(--c3)}
+.empty{color:var(--muted);padding:30px 0}
+footer{color:var(--muted);font-size:13px;padding:30px 0 50px}
+ul.archive{list-style:none;padding:0;margin:0 0 40px}
+ul.archive li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;flex-wrap:wrap}
+ul.archive a{font-weight:600}ul.archive a:hover{color:var(--c3)}
+ul.archive span{color:var(--muted)}
+@media(max-width:600px){.figs,.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bar{grid-template-columns:1.8em minmax(0,1fr) 4.2em;row-gap:2px}.bar .tr{grid-column:2/4;grid-row:2}
+.bar .n{grid-column:3;grid-row:1}.hide-sm{display:none}}
+</style></head><body>
+<div class="wrap"><header><div class="top"><span>GitHub Trending</span><nav class="days"><a href="index.html">回到今天 →</a></nav></div><h1>歷史排行</h1><p class="lede">共 1 天的紀錄。</p></header><ul class="archive">
+<li><a href="2026-12-15.html">2026-12-15</a><span>13 個專案 · 第 1 名 heygen-com/hyperframes</span></li>
+</ul></div></body></html>
