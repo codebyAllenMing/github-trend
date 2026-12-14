@@ -40,6 +40,14 @@ padding:4px 0;font-size:14px}
 .bar .fl{height:100%;border-radius:7px}
 .bar .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
 .note{color:var(--muted);font-size:13px;margin:8px 0 0}
+.stack{display:flex;height:22px;border-radius:8px;overflow:hidden;gap:2px;margin-bottom:12px}
+.stack span{display:block;height:100%}
+.langs{display:flex;flex-direction:column}
+.lr{display:grid;grid-template-columns:minmax(0,1fr) 4em 4em 7em;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);
+font-size:14px;font-variant-numeric:tabular-nums}
+.lr:last-child{border-bottom:0}
+.lr.lh{color:var(--muted);font-size:13px}
+.lr .num{text-align:right}
 h2{font-size:22px;font-weight:700;margin:0 0 14px}
 .head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .head h2{margin:0}
@@ -96,7 +104,7 @@ ul.archive a{font-weight:600}ul.archive a:hover{color:var(--c3)}
 ul.archive span{color:var(--muted)}
 @media(max-width:600px){.figs,.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
 .bar{grid-template-columns:1.8em minmax(0,1fr) 4.2em;row-gap:2px}.bar .tr{grid-column:2/4;grid-row:2}
-.bar .n{grid-column:3;grid-row:1}.hide-sm{display:none}}
+.bar .n{grid-column:3;grid-row:1}.hide-sm{display:none}.lr{grid-template-columns:minmax(0,1fr) 3.5em 3.5em}}
 </style></head><body>
 <div class="wrap"><header><div class="top"><span>GitHub Trending</span><nav class="days"><a href="index.html">回到今天 →</a></nav></div><h1>歷史排行</h1><p class="lede">共 1 天的紀錄。</p></header><ul class="archive">
 <li><a href="2026-12-15.html">2026-12-15</a><span>13 個專案 · 第 1 名 heygen-com/hyperframes</span></li>

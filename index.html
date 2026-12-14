@@ -40,6 +40,14 @@ padding:4px 0;font-size:14px}
 .bar .fl{height:100%;border-radius:7px}
 .bar .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
 .note{color:var(--muted);font-size:13px;margin:8px 0 0}
+.stack{display:flex;height:22px;border-radius:8px;overflow:hidden;gap:2px;margin-bottom:12px}
+.stack span{display:block;height:100%}
+.langs{display:flex;flex-direction:column}
+.lr{display:grid;grid-template-columns:minmax(0,1fr) 4em 4em 7em;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);
+font-size:14px;font-variant-numeric:tabular-nums}
+.lr:last-child{border-bottom:0}
+.lr.lh{color:var(--muted);font-size:13px}
+.lr .num{text-align:right}
 h2{font-size:22px;font-weight:700;margin:0 0 14px}
 .head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .head h2{margin:0}
@@ -96,7 +104,7 @@ ul.archive a{font-weight:600}ul.archive a:hover{color:var(--c3)}
 ul.archive span{color:var(--muted)}
 @media(max-width:600px){.figs,.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
 .bar{grid-template-columns:1.8em minmax(0,1fr) 4.2em;row-gap:2px}.bar .tr{grid-column:2/4;grid-row:2}
-.bar .n{grid-column:3;grid-row:1}.hide-sm{display:none}}
+.bar .n{grid-column:3;grid-row:1}.hide-sm{display:none}.lr{grid-template-columns:minmax(0,1fr) 3.5em 3.5em}}
 </style></head><body>
 <div class="wrap"><header>
 <div class="top"><span>GitHub Trending · 2026 年 12 月 15 日（二）</span><nav class="days"><a href="archive.html">歷史</a></nav></div>
@@ -120,6 +128,25 @@ ul.archive span{color:var(--muted)}
 <a class="bar" href="#r12"><span class="rk">12</span><span class="nm">openai/openai-cookbook</span><span class="tr"><span class="fl" style="display:block;width:2.1%;background:#3c56d7"></span></span><span class="n">+70</span></a>
 <a class="bar" href="#r13"><span class="rk">13</span><span class="nm">Genymobile/scrcpy</span><span class="tr"><span class="fl" style="display:block;width:9.1%;background:#406ed3"></span></span><span class="n">+310</span></a>
 <p class="note">依 GitHub Trending 排名排列；點一列跳到該專案。</p></section>
+<section class="chart"><h2>語言分布</h2><p class="note" style="margin:-6px 0 12px">今天 13 個專案用了 8 種語言</p><div class="stack" role="img" aria-label="各語言專案數占比">
+<span style="width:23.08%;background:#4fc1c6" title="TypeScript 23%"></span>
+<span style="width:23.08%;background:#f7e463" title="Python 23%"></span>
+<span style="width:15.38%;background:#e8452c" title="Rust 15%"></span>
+<span style="width:7.69%;background:#7d8cff" title="JavaScript 8%"></span>
+<span style="width:7.69%;background:#62d48a" title="Go 8%"></span>
+<span style="width:7.69%;background:#ff9bd2" title="C 8%"></span>
+<span style="width:7.69%;background:#ffb057" title="C++ 8%"></span>
+<span style="width:7.69%;background:#b59cff" title="Jupyter Notebook 8%"></span>
+</div><div class="langs"><div class="lr lh"><span>語言</span><span class="num">專案</span><span class="num">占比</span><span class="num hide-sm">今日增星占比</span></div>
+<div class="lr"><span><i class="dot" style="background:#4fc1c6"></i>TypeScript</span><span class="num">3</span><span class="num">23%</span><span class="num hide-sm">55%</span></div>
+<div class="lr"><span><i class="dot" style="background:#f7e463"></i>Python</span><span class="num">3</span><span class="num">23%</span><span class="num hide-sm">13%</span></div>
+<div class="lr"><span><i class="dot" style="background:#e8452c"></i>Rust</span><span class="num">2</span><span class="num">15%</span><span class="num hide-sm">6%</span></div>
+<div class="lr"><span><i class="dot" style="background:#7d8cff"></i>JavaScript</span><span class="num">1</span><span class="num">8%</span><span class="num hide-sm">14%</span></div>
+<div class="lr"><span><i class="dot" style="background:#62d48a"></i>Go</span><span class="num">1</span><span class="num">8%</span><span class="num hide-sm">7%</span></div>
+<div class="lr"><span><i class="dot" style="background:#ff9bd2"></i>C</span><span class="num">1</span><span class="num">8%</span><span class="num hide-sm">3%</span></div>
+<div class="lr"><span><i class="dot" style="background:#ffb057"></i>C++</span><span class="num">1</span><span class="num">8%</span><span class="num hide-sm">1%</span></div>
+<div class="lr"><span><i class="dot" style="background:#b59cff"></i>Jupyter Notebook</span><span class="num">1</span><span class="num">8%</span><span class="num hide-sm">1%</span></div>
+</div></section>
 <section><div class="head"><h2>今日排行</h2><div class="chips" role="group" aria-label="語言篩選"><button class="chip on" data-lang="*">全部 13</button>
 <button class="chip" data-lang="Python">Python 3</button>
 <button class="chip" data-lang="TypeScript">TypeScript 3</button>
@@ -134,7 +161,7 @@ ul.archive span{color:var(--muted)}
 <div class="ch"><span class="rk" style="color:#e8452c">1</span><div class="t"><span class="own">heygen-com /</span><a class="nm2" href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">hyperframes</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">HeyGen 開源的 AI 影片編輯器：用 HTML 寫畫面、直接輸出 MP4，可以剪自己的素材，也能讓 Claude Code、Codex 幫你生成或重做影片。大廠開源加上「用寫網頁的方式做影片」，很受開發者注目。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,923</b></div><div><span class="lb">總星數</span><b>103,917</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#f7e463"></i>TypeScript</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,923</b></div><div><span class="lb">總星數</span><b>103,917</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#4fc1c6"></i>TypeScript</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
   &lt;picture&gt;
     &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/logo/dark.svg&quot;&gt;
@@ -186,7 +213,7 @@ Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turnin
 <div class="ch"><span class="rk" style="color:#ec6d3a">2</span><div class="t"><span class="own">mksglu /</span><a class="nm2" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">給 Claude Code、Codex 等 AI 寫程式助手用的免費本機外掛：把工具執行結果先存進本機 SQLite、只把需要的部分放回對話，大幅節省 context。AI agent 很容易被長輸出塞爆，這個痛點正熱門。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,524</b></div><div><span class="lb">總星數</span><b>40,230</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#ffb057"></i>JavaScript</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+1,524</b></div><div><span class="lb">總星數</span><b>40,230</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#7d8cff"></i>JavaScript</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme"># Context Mode
 
 **A free, local plugin for 11 coding agents. It keeps tool output out of your agent&#x27;s context window and keeps all usage data on your machine. The plugin is free forever.**
@@ -226,7 +253,7 @@ The Context Mode plugin runs that work in a local sandbox, keeps the full output
 <div class="ch"><span class="rk" style="color:#f09448">3</span><div class="t"><span class="own">abhinavxd /</span><a class="nm2" href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener noreferrer">libredesk</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">可以自己架設的開源客服系統，單一執行檔就能跑，整合 Email、網站即時聊天和 WhatsApp 到同一個收件匣。定位是 Intercom、Zendesk 的免費替代品。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+773</b></div><div><span class="lb">總星數</span><b>4,891</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#ff9bd2"></i>Go</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+773</b></div><div><span class="lb">總星數</span><b>4,891</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#62d48a"></i>Go</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;a href=&quot;https://zerodha.tech&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/github-badge.svg&quot; align=&quot;right&quot; alt=&quot;Zerodha Tech Badge&quot; /&gt;&lt;/a&gt;
 
 &lt;br&gt;
@@ -391,7 +418,7 @@ __________________
 <div class="ch"><span class="rk" style="color:#f7e463">5</span><div class="t"><span class="own">openai /</span><a class="nm2" href="https://github.com/openai/skills" target="_blank" rel="noopener noreferrer">skills</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">OpenAI 為 Codex 整理的「技能」目錄：把指令、腳本和資源打包成資料夾，讓 AI agent 需要時自己取用。README 已標示停止維護，新內容移到 openai/plugins。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Skills Catalog for Codex</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+185</b></div><div><span class="lb">總星數</span><b>29,812</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#4fc1c6"></i>Python</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+185</b></div><div><span class="lb">總星數</span><b>29,812</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#f7e463"></i>Python</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; [!IMPORTANT]
 &gt; **This repository is deprecated.** For current Codex skill and plugin examples, use the [OpenAI Plugins repository](https://github.com/openai/plugins). If you want to add your own skills to Codex, follow the [Build plugins](https://developers.openai.com/codex/plugins/build) guide, which includes instructions for creating a skill-only plugin.
 
@@ -441,7 +468,7 @@ The license of an individual skill can be found directly inside the skill&#x27;s
 <div class="ch"><span class="rk" style="color:#cddb7c">6</span><div class="t"><span class="own">Alishahryar1 /</span><a class="nm2" href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">free-claude-code</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">宣稱能讓 Claude Code、Codex、OpenCode 等十多種 AI 寫程式工具免費使用的轉接工具，可在終端機、IDE、手機和瀏覽器操作。「免費用付費 AI 工具」話題性高；使用前請自行確認是否符合各服務條款。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+500</b></div><div><span class="lb">總星數</span><b>79,948</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#4fc1c6"></i>Python</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+500</b></div><div><span class="lb">總星數</span><b>79,948</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#f7e463"></i>Python</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;div align=&quot;center&quot;&gt;
 
 &lt;h1&gt;
@@ -484,7 +511,7 @@ The license of an individual skill can be found directly inside the skill&#x27;s
 <div class="ch"><span class="rk" style="color:#a3d294">7</span><div class="t"><span class="own">twobirdsfly /</span><a class="nm2" href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener noreferrer">Hentai-Park</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">跨平台的成人內容聚合客戶端，整合圖集、影片、小說等多個來源，提供搜尋、排行、訂閱與離線下載。（成人內容）</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+3,388</b></div><div><span class="lb">總星數</span><b>14,837</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#f7e463"></i>TypeScript</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+3,388</b></div><div><span class="lb">總星數</span><b>14,837</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#4fc1c6"></i>TypeScript</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">[简体中文](README.md) · [繁體中文](docs/i18n/zh-Hant/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Español](docs/i18n/es/README.md) · [Русский](docs/i18n/ru/README.md) · [العربية](docs/i18n/ar/README.md)
 
 &lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;docs/images/banner.svg&quot; alt=&quot;HentaiPark · 18+&quot; width=&quot;100%&quot;&gt;&lt;/p&gt;
@@ -652,7 +679,7 @@ Find out which open-source Large Language Models (LLMs) your hardware can comfor
 <div class="ch"><span class="rk" style="color:#4fc1c6">9</span><div class="t"><span class="own">KeygraphHQ /</span><a class="nm2" href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">shannon</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">AI 自動滲透測試工具：讀你的網站和 API 原始碼、找出攻擊路徑，並實際執行攻擊來證明漏洞存在，「沒打進去就不報告」。AI 資安是近期熱門方向。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+672</b></div><div><span class="lb">總星數</span><b>54,005</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#f7e463"></i>TypeScript</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+672</b></div><div><span class="lb">總星數</span><b>54,005</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#4fc1c6"></i>TypeScript</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; [!NOTE]
 &gt; **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.
 
@@ -733,7 +760,7 @@ Shannon is an autonomous AI pentester developed by [Keygraph](https://keygraph.i
 <div class="ch"><span class="rk" style="color:#4aa4ca">10</span><div class="t"><span class="own">NousResearch /</span><a class="nm2" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">hermes-agent</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">Nous Research 的開源 AI agent，主打「跟著你一起成長」，會累積對使用者的記憶與技能，並有桌面版。來自知名開源模型團隊，關注度一直很高。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">The agent that grows with you</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+676</b></div><div><span class="lb">總星數</span><b>272,242</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#4fc1c6"></i>Python</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+676</b></div><div><span class="lb">總星數</span><b>272,242</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#f7e463"></i>Python</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">&lt;p align=&quot;center&quot;&gt;
   &lt;img src=&quot;assets/banner.png&quot; alt=&quot;Hermes Agent&quot; width=&quot;100%&quot;&gt;
 &lt;/p&gt;
@@ -769,7 +796,7 @@ Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenR
 <div class="ch"><span class="rk" style="color:#4588cf">11</span><div class="t"><span class="own">qbittorrent /</span><a class="nm2" href="https://github.com/qbittorrent/qBittorrent" target="_blank" rel="noopener noreferrer">qBittorrent</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">老牌開源 BitTorrent 下載軟體，用 C++ 和 Qt 寫成，跨平台、無廣告，常被當成 µTorrent 的替代品。長年穩定，偶爾因新版本或功能更新回到榜上。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">qBittorrent BitTorrent client</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+110</b></div><div><span class="lb">總星數</span><b>42,570</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#62d48a"></i>C++</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+110</b></div><div><span class="lb">總星數</span><b>42,570</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#ffb057"></i>C++</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme"># qBittorrent - A BitTorrent client in Qt
 
 [![GitHub Actions CI Status](https://github.com/qbittorrent/qBittorrent/actions/workflows/ci_ubuntu.yaml/badge.svg)](https://github.com/qbittorrent/qBittorrent/actions)
@@ -858,7 +885,7 @@ MIT License
 <div class="ch"><span class="rk" style="color:#3b4fd8">13</span><div class="t"><span class="own">Genymobile /</span><a class="nm2" href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">scrcpy</a><div class="tags"><span class="tag new">🆕 新上榜</span></div></div></div>
 <div class="blk"><span class="lb">這是什麼</span><div class="summary">把 Android 手機畫面和聲音投到電腦上，並用鍵盤滑鼠直接操作，不需要 root 也不用在手機裝 App，支援 USB 和無線。輕量、延遲低，是長青的熱門工具。</div></div>
 <div class="blk"><span class="lb">作者描述</span><p class="desc">Display and control your Android device</p></div>
-<div class="nums"><div><span class="lb">今日增星</span><b class="up">+310</b></div><div><span class="lb">總星數</span><b>157,725</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#7d8cff"></i>C</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
+<div class="nums"><div><span class="lb">今日增星</span><b class="up">+310</b></div><div><span class="lb">總星數</span><b>157,725</b></div><div><span class="lb">語言</span><b><i class="dot" style="background:#ff9bd2"></i>C</b></div><div><span class="lb">上榜</span><b>第 1 天</b></div></div>
 <details class="blk"><summary>README 節錄</summary><pre class="readme">&gt; [!WARNING]
 &gt; **This GitHub repo (&lt;https://github.com/Genymobile/scrcpy&gt;) is the only official
 source for the project. Do not download releases from random websites, even if
@@ -978,7 +1005,7 @@ Here are just some common examples.
 <tr><td><a href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">openai/openai-cookbook</a></td><td class="hide-sm">Jupyter Notebook</td><td class="num">1</td><td class="num">#12</td><td></td></tr>
 <tr><td><a href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer">Genymobile/scrcpy</a></td><td class="hide-sm">C</td><td class="num">1</td><td class="num">#13</td><td></td></tr>
 </tbody></table></div></section>
-<footer>資料來源 github.com/trending · 每天 08:00 更新 · 產生時間 2026-12-15 06:12</footer>
+<footer>資料來源 github.com/trending · 每天 08:00 更新 · 產生時間 2026-12-15 06:13</footer>
 </div><script>
 {const chips=document.querySelectorAll('.chip');
 chips.forEach(c=>c.addEventListener('click',()=>{
